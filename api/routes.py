@@ -68,9 +68,14 @@ def calculate():
     carbs_g = round((cal_target - protein * 4 - fat_g * 9) / 4)
 
     # ML fitness level prediction
-    activity_num = {"sedentary": 0, "light": 1, "moderate": 2, "active": 3, "very active": 3}
+    workouts_per_week = data.get("workouts_per_week")
     try:
-        fitness_level = predict_fitness_level(age, bmi, activity_num.get(activity, 2), 3)
+        fitness_level = predict_fitness_level(
+            age,
+            bmi,
+            activity,
+            int(workouts_per_week) if workouts_per_week is not None else None,
+        )
     except Exception:
         fitness_level = _heuristic_fitness_level(bmi, bf, experience, activity)
 
@@ -120,7 +125,12 @@ def calorie_burn():
     try:
         cals = predict_calories(weight, activity, duration)
     except Exception:
-        cals = round(weight * 0.1 * duration * {"Walking": 0.5, "Running": 1.0, "Cycling": 0.75}.get(activity, 0.8))
+        activity_rates = {
+            "Yoga": 0.35, "Walking": 0.5, "Weight Training": 0.55,
+            "Dancing": 0.65, "Hiking": 0.7, "Swimming": 0.85,
+            "Cycling": 0.85, "Running": 1.0, "HIIT": 1.05, "Jump Rope": 1.1,
+        }
+        cals = round(weight * 0.1 * duration * activity_rates.get(activity, 0.8))
     return jsonify({"calories": cals})
 
 

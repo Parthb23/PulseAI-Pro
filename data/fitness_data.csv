@@ -1,16 +1,5001 @@
 age,bmi,activity,workouts_per_week,fitness_level
-22,21.5,2,4,1
-35,27.3,1,2,0
-28,23.1,3,5,2
-45,30.2,0,1,0
-30,22.8,2,3,1
-25,19.5,3,6,2
-40,28.7,1,2,0
-27,24.3,2,4,1
-32,25.6,2,3,1
-21,20.1,3,5,2
-50,31.4,0,1,0
-38,26.8,1,2,0
-29,22.5,2,4,1
-24,21.0,3,6,2
-36,23.9,2,3,1
+57,25.2,Swimming,0,Beginner
+41,25.9,Running,6,Advanced
+55,21.8,Cycling,4,Intermediate
+32,20.9,Weight Training,1,Beginner
+19,31.8,Running,4,Intermediate
+30,26.3,Hiking,3,Intermediate
+64,27.7,Walking,7,Intermediate
+65,29.1,Cycling,5,Intermediate
+51,27.1,Walking,1,Beginner
+28,25.3,Weight Training,6,Advanced
+42,22.9,Weight Training,2,Intermediate
+19,24.2,Yoga,3,Beginner
+26,26.6,Cycling,4,Intermediate
+59,21.2,Dancing,4,Intermediate
+51,27.1,Running,3,Beginner
+26,23.8,HIIT,6,Advanced
+58,23.1,Cycling,2,Beginner
+58,15.5,Yoga,4,Intermediate
+27,21.8,Cycling,0,Beginner
+52,25.7,Cycling,5,Intermediate
+27,23.3,Dancing,2,Intermediate
+21,32.9,Walking,5,Intermediate
+27,21.1,Cycling,3,Intermediate
+22,21.7,Dancing,1,Beginner
+57,30.7,Running,3,Intermediate
+39,28.3,Yoga,1,Beginner
+40,32.6,Yoga,3,Beginner
+53,26.0,Dancing,3,Beginner
+45,31.1,Hiking,3,Beginner
+23,23.9,HIIT,1,Beginner
+37,30.0,Swimming,3,Beginner
+26,27.5,Cycling,5,Advanced
+53,18.8,Walking,5,Intermediate
+55,24.9,Weight Training,4,Intermediate
+46,20.9,Running,0,Beginner
+33,21.2,Dancing,3,Intermediate
+33,26.1,Walking,2,Beginner
+56,18.1,Swimming,2,Intermediate
+39,24.5,Dancing,4,Intermediate
+23,26.0,Walking,7,Intermediate
+27,15.5,Dancing,6,Advanced
+63,22.7,Cycling,0,Beginner
+56,22.4,Running,1,Beginner
+18,19.9,Hiking,4,Intermediate
+51,22.3,Running,6,Intermediate
+25,22.8,Cycling,5,Intermediate
+56,29.5,Weight Training,2,Intermediate
+21,23.9,Yoga,2,Beginner
+20,24.4,Cycling,4,Intermediate
+50,20.6,Swimming,1,Beginner
+25,27.8,HIIT,1,Beginner
+60,20.1,Swimming,4,Intermediate
+28,24.3,Cycling,2,Intermediate
+21,30.4,Running,5,Intermediate
+35,25.9,Yoga,1,Intermediate
+37,17.8,Cycling,1,Intermediate
+43,27.1,Dancing,2,Beginner
+59,25.0,Cycling,1,Beginner
+63,28.2,Walking,3,Beginner
+20,22.9,Swimming,5,Advanced
+20,31.6,Dancing,6,Intermediate
+34,28.4,Running,2,Intermediate
+49,31.0,Swimming,3,Intermediate
+37,36.8,Yoga,3,Beginner
+28,23.2,HIIT,2,Intermediate
+37,24.8,Walking,4,Beginner
+29,21.3,Running,3,Intermediate
+62,23.9,Weight Training,3,Intermediate
+49,30.8,Walking,3,Beginner
+57,25.8,Walking,3,Intermediate
+27,23.4,Yoga,4,Intermediate
+65,27.8,Walking,3,Intermediate
+28,20.4,Swimming,4,Intermediate
+20,30.5,Swimming,2,Beginner
+39,24.8,Running,7,Advanced
+39,27.8,Cycling,0,Intermediate
+47,15.5,Hiking,3,Beginner
+52,23.9,Weight Training,1,Beginner
+20,20.0,Cycling,7,Advanced
+51,28.6,Swimming,3,Intermediate
+20,15.5,Swimming,3,Advanced
+62,26.7,Weight Training,2,Intermediate
+29,15.5,Walking,3,Intermediate
+44,30.7,Running,7,Advanced
+28,27.5,Yoga,6,Intermediate
+25,22.3,Walking,4,Intermediate
+45,25.5,Yoga,2,Intermediate
+35,20.9,Walking,2,Beginner
+51,23.5,Weight Training,4,Intermediate
+26,25.4,Dancing,1,Beginner
+40,26.5,Walking,0,Beginner
+21,25.0,Yoga,3,Intermediate
+59,23.2,Swimming,9,Advanced
+63,28.6,HIIT,3,Intermediate
+30,25.5,HIIT,6,Intermediate
+42,28.8,Running,1,Beginner
+61,24.9,Running,3,Intermediate
+31,22.0,Walking,4,Intermediate
+52,26.7,Walking,3,Beginner
+49,27.6,Running,7,Intermediate
+37,24.1,Yoga,3,Intermediate
+38,26.0,Cycling,0,Intermediate
+28,27.6,Running,2,Intermediate
+65,33.4,Running,4,Intermediate
+24,17.5,Yoga,4,Advanced
+26,22.8,HIIT,1,Intermediate
+18,25.6,Weight Training,5,Intermediate
+33,27.3,Weight Training,6,Intermediate
+57,25.8,Weight Training,2,Intermediate
+29,27.5,Swimming,4,Intermediate
+35,29.6,Running,2,Intermediate
+49,29.3,HIIT,2,Intermediate
+41,33.8,Weight Training,2,Beginner
+23,18.4,Walking,3,Intermediate
+45,21.0,Swimming,1,Intermediate
+56,26.4,Weight Training,1,Beginner
+51,24.2,HIIT,2,Intermediate
+46,24.7,Dancing,5,Intermediate
+28,18.0,Walking,2,Intermediate
+39,24.7,Hiking,2,Beginner
+31,29.6,Running,5,Intermediate
+39,23.8,Walking,2,Beginner
+18,31.3,Running,3,Intermediate
+19,23.0,Dancing,2,Intermediate
+34,22.7,Dancing,1,Beginner
+43,20.1,Weight Training,3,Advanced
+34,21.3,Cycling,2,Intermediate
+37,31.4,Dancing,6,Intermediate
+41,35.8,Cycling,2,Beginner
+60,29.3,Dancing,3,Beginner
+63,23.1,Running,4,Intermediate
+40,26.2,Dancing,3,Beginner
+20,18.5,Running,4,Intermediate
+28,19.4,Hiking,2,Intermediate
+33,24.5,Walking,4,Intermediate
+63,26.5,Walking,6,Intermediate
+32,30.8,Weight Training,3,Intermediate
+27,25.7,Walking,1,Beginner
+34,23.0,Walking,3,Beginner
+54,26.9,Dancing,3,Beginner
+55,27.5,Weight Training,0,Beginner
+46,32.0,Walking,3,Beginner
+65,30.2,Swimming,3,Beginner
+58,27.4,Cycling,2,Beginner
+56,20.8,Running,3,Intermediate
+48,22.8,Swimming,5,Advanced
+53,23.5,Walking,3,Intermediate
+59,22.2,Cycling,5,Intermediate
+43,27.8,Weight Training,4,Intermediate
+36,26.3,Weight Training,5,Intermediate
+43,20.0,Walking,1,Beginner
+37,21.2,Hiking,2,Intermediate
+55,22.6,Running,3,Intermediate
+45,33.2,Running,0,Beginner
+20,29.7,Hiking,0,Beginner
+62,32.1,Walking,1,Beginner
+64,23.2,Walking,5,Intermediate
+19,25.1,Weight Training,1,Beginner
+48,29.0,Weight Training,4,Intermediate
+45,27.3,Yoga,3,Beginner
+29,23.8,HIIT,1,Intermediate
+65,23.7,Hiking,3,Beginner
+65,26.0,Running,4,Intermediate
+47,34.5,Weight Training,2,Beginner
+62,32.9,Cycling,3,Beginner
+58,26.4,Cycling,5,Intermediate
+45,21.2,Running,3,Intermediate
+28,25.0,Hiking,3,Intermediate
+47,19.4,Yoga,2,Intermediate
+50,18.9,Cycling,5,Intermediate
+36,22.3,Running,5,Advanced
+63,26.7,Hiking,3,Beginner
+31,27.4,Yoga,1,Beginner
+41,34.7,Running,5,Intermediate
+59,24.6,Yoga,3,Beginner
+58,23.4,Walking,1,Beginner
+55,28.8,Weight Training,7,Advanced
+46,27.0,HIIT,3,Intermediate
+34,25.2,Weight Training,3,Intermediate
+24,26.7,Cycling,3,Intermediate
+48,27.4,Cycling,2,Beginner
+28,23.1,Walking,3,Intermediate
+34,21.3,Running,2,Intermediate
+34,26.9,Walking,2,Intermediate
+45,22.2,Cycling,4,Advanced
+32,23.3,Cycling,4,Intermediate
+54,22.5,Yoga,1,Beginner
+29,28.7,Walking,1,Beginner
+43,22.1,Cycling,1,Beginner
+42,22.5,Hiking,2,Intermediate
+32,22.2,Weight Training,4,Intermediate
+18,25.5,Walking,4,Intermediate
+29,23.6,HIIT,4,Intermediate
+64,27.6,Yoga,3,Beginner
+37,32.4,Weight Training,1,Intermediate
+62,18.2,Yoga,1,Beginner
+20,24.2,Walking,4,Intermediate
+63,22.6,Hiking,7,Intermediate
+60,21.6,Cycling,2,Beginner
+56,21.4,Walking,8,Intermediate
+40,22.4,Walking,3,Beginner
+33,27.0,Dancing,7,Intermediate
+61,26.4,Hiking,2,Beginner
+30,21.8,Walking,7,Intermediate
+64,24.4,Running,2,Intermediate
+30,31.6,Yoga,2,Beginner
+56,24.2,Running,4,Intermediate
+30,22.4,Walking,5,Intermediate
+33,20.1,Hiking,1,Intermediate
+18,18.2,Weight Training,1,Intermediate
+33,22.4,HIIT,2,Intermediate
+58,21.2,Running,1,Beginner
+39,20.7,Running,2,Intermediate
+56,21.5,Swimming,5,Intermediate
+50,24.2,HIIT,1,Intermediate
+33,22.2,Walking,3,Intermediate
+19,24.4,Cycling,1,Beginner
+23,31.9,Weight Training,5,Intermediate
+42,28.8,Walking,5,Beginner
+31,32.1,Cycling,6,Advanced
+32,22.0,Swimming,1,Beginner
+59,22.4,Cycling,2,Beginner
+24,20.1,Running,2,Intermediate
+42,25.9,Dancing,4,Intermediate
+56,27.8,Hiking,1,Beginner
+25,24.8,Walking,3,Beginner
+51,25.8,HIIT,5,Intermediate
+56,27.8,Cycling,4,Intermediate
+48,21.1,Cycling,2,Beginner
+61,19.4,Yoga,4,Intermediate
+22,25.3,Cycling,0,Beginner
+28,21.8,HIIT,6,Advanced
+58,25.4,Walking,4,Beginner
+25,20.4,Yoga,4,Intermediate
+23,31.3,Weight Training,5,Advanced
+24,21.4,Walking,4,Intermediate
+65,27.4,Walking,4,Beginner
+34,23.8,Hiking,1,Beginner
+56,31.7,Yoga,2,Beginner
+35,19.9,Weight Training,2,Intermediate
+30,25.0,Walking,8,Intermediate
+29,28.1,Walking,1,Beginner
+48,24.5,Swimming,0,Beginner
+31,24.4,Cycling,4,Advanced
+49,24.3,Walking,4,Intermediate
+29,28.8,HIIT,5,Advanced
+34,25.7,Running,1,Intermediate
+35,27.4,Swimming,4,Intermediate
+59,19.7,Running,1,Intermediate
+22,31.3,Running,3,Intermediate
+63,25.6,Swimming,3,Intermediate
+28,17.0,Walking,0,Beginner
+40,19.1,Dancing,2,Intermediate
+54,21.8,Dancing,2,Beginner
+49,17.7,Yoga,6,Intermediate
+25,29.3,Cycling,1,Beginner
+21,22.3,Walking,1,Beginner
+49,15.5,Running,4,Intermediate
+44,25.2,Walking,7,Intermediate
+23,24.5,Weight Training,2,Intermediate
+46,18.8,Yoga,2,Intermediate
+64,25.6,Weight Training,5,Intermediate
+21,22.7,Swimming,3,Intermediate
+38,21.0,Hiking,5,Advanced
+34,28.6,Yoga,2,Beginner
+43,23.0,Walking,5,Intermediate
+27,25.8,Weight Training,2,Intermediate
+63,33.0,Running,1,Beginner
+58,24.3,Running,2,Beginner
+36,21.3,Weight Training,4,Intermediate
+34,18.4,Cycling,5,Intermediate
+20,20.8,HIIT,6,Advanced
+59,26.1,Dancing,5,Intermediate
+32,25.5,Hiking,2,Intermediate
+61,27.9,Hiking,0,Beginner
+49,30.4,Walking,5,Intermediate
+62,31.0,Running,6,Intermediate
+54,25.8,Yoga,2,Beginner
+34,23.4,Weight Training,1,Intermediate
+57,24.5,Hiking,3,Intermediate
+42,27.6,Walking,1,Beginner
+35,22.1,Walking,6,Advanced
+52,26.6,Cycling,4,Intermediate
+63,30.6,Cycling,4,Intermediate
+20,20.1,Walking,4,Intermediate
+65,23.7,Weight Training,3,Intermediate
+30,22.0,Weight Training,2,Intermediate
+56,23.9,Cycling,2,Beginner
+52,26.2,Cycling,4,Intermediate
+51,27.1,Dancing,5,Advanced
+57,16.5,Swimming,2,Beginner
+44,24.3,Weight Training,6,Advanced
+41,27.0,Running,2,Beginner
+65,29.5,Walking,2,Beginner
+36,22.2,Walking,5,Intermediate
+52,21.3,Running,4,Intermediate
+64,23.8,Yoga,3,Beginner
+28,25.3,Yoga,4,Intermediate
+56,29.4,Dancing,2,Beginner
+24,21.8,Walking,4,Intermediate
+51,26.9,Swimming,2,Beginner
+36,28.7,Walking,5,Intermediate
+64,29.9,Running,1,Beginner
+30,21.1,Swimming,2,Intermediate
+57,22.9,Walking,3,Intermediate
+50,28.3,HIIT,2,Intermediate
+55,29.1,HIIT,1,Beginner
+61,25.7,Running,2,Beginner
+49,27.8,Weight Training,4,Intermediate
+60,19.6,Cycling,3,Intermediate
+37,26.0,Weight Training,5,Intermediate
+45,32.6,Walking,3,Beginner
+47,23.0,Hiking,1,Beginner
+50,29.1,Walking,5,Intermediate
+55,27.8,Walking,4,Intermediate
+54,23.1,Cycling,4,Beginner
+28,25.0,Walking,6,Intermediate
+58,23.7,Dancing,2,Beginner
+27,21.7,HIIT,8,Advanced
+62,26.4,Swimming,7,Intermediate
+53,17.6,Running,6,Advanced
+49,21.0,Running,7,Advanced
+31,22.8,Yoga,5,Intermediate
+59,32.4,Walking,4,Beginner
+36,23.2,Cycling,0,Beginner
+32,23.7,Dancing,2,Intermediate
+57,23.3,HIIT,3,Intermediate
+41,28.9,Walking,3,Intermediate
+22,29.9,Walking,2,Intermediate
+62,26.3,Weight Training,3,Beginner
+64,30.1,Cycling,2,Beginner
+36,15.9,Weight Training,1,Beginner
+23,17.6,Hiking,5,Intermediate
+23,27.6,Weight Training,2,Beginner
+30,25.6,Cycling,1,Beginner
+27,26.2,HIIT,3,Intermediate
+49,30.5,Yoga,3,Beginner
+46,23.1,Weight Training,2,Intermediate
+18,20.1,Dancing,5,Intermediate
+62,25.8,Walking,2,Beginner
+36,27.4,HIIT,3,Intermediate
+28,30.2,HIIT,5,Intermediate
+62,23.6,HIIT,4,Intermediate
+65,25.9,Cycling,3,Beginner
+31,19.3,Weight Training,1,Intermediate
+60,23.2,Cycling,6,Advanced
+45,20.6,Yoga,6,Intermediate
+50,31.3,Running,4,Intermediate
+53,24.4,Swimming,4,Intermediate
+28,15.5,Weight Training,2,Intermediate
+41,22.8,Running,6,Advanced
+34,21.6,Weight Training,1,Intermediate
+39,22.1,Walking,1,Beginner
+28,25.3,HIIT,1,Intermediate
+46,22.4,Yoga,4,Intermediate
+43,22.7,Weight Training,3,Intermediate
+27,15.8,Walking,3,Intermediate
+56,25.0,Dancing,3,Beginner
+37,23.7,Swimming,3,Intermediate
+47,25.5,Weight Training,4,Intermediate
+46,20.4,Cycling,2,Intermediate
+46,27.7,Running,5,Intermediate
+22,28.1,Walking,1,Beginner
+29,28.4,Yoga,2,Intermediate
+38,31.6,Swimming,4,Intermediate
+40,19.8,Weight Training,4,Advanced
+46,22.0,HIIT,6,Advanced
+58,23.2,Weight Training,6,Advanced
+40,17.8,Swimming,1,Beginner
+28,22.6,HIIT,3,Advanced
+30,20.1,Hiking,2,Intermediate
+41,24.8,Hiking,3,Intermediate
+50,23.0,Yoga,5,Intermediate
+27,18.5,Cycling,2,Intermediate
+42,19.7,Swimming,0,Intermediate
+28,20.2,Walking,6,Intermediate
+26,33.7,Yoga,5,Intermediate
+54,28.3,Walking,2,Beginner
+29,25.0,Weight Training,4,Intermediate
+52,20.9,Weight Training,0,Beginner
+61,26.0,Swimming,4,Intermediate
+38,24.5,Weight Training,4,Intermediate
+19,27.5,Weight Training,4,Intermediate
+27,21.0,Running,5,Advanced
+44,23.4,Hiking,4,Intermediate
+38,16.9,Hiking,1,Beginner
+41,19.0,Cycling,4,Intermediate
+31,20.4,Walking,1,Beginner
+38,27.7,Walking,3,Beginner
+49,26.7,Running,2,Intermediate
+18,24.5,Weight Training,4,Intermediate
+30,29.1,Yoga,2,Intermediate
+58,26.6,Walking,6,Intermediate
+55,20.2,Weight Training,3,Intermediate
+52,26.6,Dancing,3,Intermediate
+44,15.5,HIIT,2,Intermediate
+41,22.9,Running,4,Intermediate
+46,27.6,Dancing,4,Intermediate
+42,28.6,Running,2,Intermediate
+26,32.2,Weight Training,3,Intermediate
+51,33.4,Hiking,0,Beginner
+37,20.8,Hiking,3,Intermediate
+52,27.0,Running,3,Intermediate
+64,26.7,Hiking,3,Beginner
+46,21.3,Dancing,4,Intermediate
+34,22.0,Hiking,1,Beginner
+54,32.9,Weight Training,1,Beginner
+54,20.3,Walking,5,Intermediate
+34,29.8,Yoga,3,Beginner
+20,24.2,Hiking,2,Intermediate
+40,20.9,Running,4,Advanced
+53,24.1,Running,2,Intermediate
+65,22.3,Running,7,Advanced
+59,25.6,Weight Training,5,Advanced
+52,24.7,HIIT,5,Intermediate
+55,25.0,Walking,2,Beginner
+44,26.1,Walking,5,Intermediate
+27,23.8,Weight Training,3,Intermediate
+21,19.9,Dancing,8,Advanced
+59,23.5,Running,3,Beginner
+47,25.3,Dancing,3,Intermediate
+26,24.8,HIIT,5,Advanced
+61,24.9,HIIT,4,Intermediate
+31,19.9,Swimming,2,Intermediate
+25,24.5,HIIT,5,Advanced
+47,26.7,Swimming,2,Beginner
+41,24.8,Weight Training,4,Intermediate
+22,23.2,Running,4,Intermediate
+26,25.6,Weight Training,2,Intermediate
+34,33.3,Cycling,3,Beginner
+27,27.0,Running,2,Intermediate
+53,29.7,Weight Training,0,Beginner
+63,22.1,Swimming,3,Intermediate
+26,27.8,Swimming,3,Intermediate
+60,20.3,HIIT,4,Advanced
+36,21.9,Yoga,4,Intermediate
+63,24.7,Weight Training,3,Intermediate
+28,25.6,Cycling,5,Intermediate
+61,30.3,Running,5,Advanced
+18,21.3,Running,2,Intermediate
+61,28.5,Weight Training,3,Intermediate
+29,21.7,Yoga,2,Beginner
+32,30.1,Weight Training,5,Advanced
+38,29.8,Dancing,4,Intermediate
+32,24.5,Running,1,Intermediate
+45,22.3,Dancing,3,Intermediate
+35,22.0,Swimming,2,Intermediate
+24,30.2,Cycling,4,Intermediate
+22,30.0,Cycling,2,Beginner
+58,25.1,Walking,2,Beginner
+38,28.5,Cycling,2,Beginner
+18,35.0,Walking,2,Beginner
+42,22.5,Weight Training,2,Beginner
+42,17.7,Dancing,3,Intermediate
+54,27.8,HIIT,4,Intermediate
+23,24.6,Hiking,0,Beginner
+23,27.6,Walking,4,Intermediate
+53,24.8,Running,4,Intermediate
+46,23.1,Weight Training,8,Advanced
+29,25.7,Walking,6,Intermediate
+31,15.5,Swimming,1,Intermediate
+41,18.2,Running,5,Intermediate
+58,22.3,Hiking,2,Beginner
+60,20.9,Hiking,8,Advanced
+63,29.2,Yoga,2,Beginner
+61,21.2,Running,4,Intermediate
+62,18.0,Swimming,3,Intermediate
+51,23.0,Swimming,5,Intermediate
+44,22.8,Cycling,1,Beginner
+57,19.0,Running,6,Advanced
+39,26.8,Cycling,3,Intermediate
+47,22.9,Walking,4,Intermediate
+40,21.4,HIIT,2,Intermediate
+37,22.3,HIIT,5,Advanced
+19,26.0,Walking,2,Beginner
+36,23.7,Weight Training,6,Advanced
+45,26.7,Swimming,3,Intermediate
+31,18.6,Dancing,4,Intermediate
+60,27.2,Weight Training,3,Intermediate
+48,32.2,Running,2,Beginner
+36,27.0,HIIT,2,Beginner
+22,24.3,Walking,1,Beginner
+31,22.9,Weight Training,5,Advanced
+55,37.2,Dancing,4,Beginner
+30,21.4,HIIT,5,Advanced
+46,23.6,Swimming,9,Advanced
+38,32.2,Walking,4,Beginner
+55,32.4,Walking,3,Beginner
+49,16.2,Yoga,7,Advanced
+54,26.1,Weight Training,1,Beginner
+37,26.7,Weight Training,3,Intermediate
+51,31.8,Walking,5,Intermediate
+39,26.2,Walking,4,Intermediate
+34,19.5,Running,2,Intermediate
+20,26.0,Weight Training,4,Advanced
+38,19.6,Dancing,3,Intermediate
+48,26.0,Weight Training,3,Intermediate
+34,28.7,Weight Training,4,Intermediate
+42,27.9,Weight Training,1,Beginner
+36,24.7,HIIT,4,Intermediate
+19,29.6,Cycling,4,Intermediate
+51,30.9,Running,2,Beginner
+39,30.9,Yoga,4,Intermediate
+36,22.4,Yoga,2,Intermediate
+47,18.0,Weight Training,2,Intermediate
+45,27.8,Weight Training,2,Beginner
+22,30.6,Weight Training,4,Intermediate
+40,19.9,Swimming,6,Advanced
+23,22.5,Cycling,2,Beginner
+30,25.4,Dancing,5,Advanced
+64,26.7,Yoga,2,Beginner
+30,20.8,Cycling,4,Advanced
+25,25.4,Weight Training,1,Intermediate
+33,27.8,Running,0,Beginner
+38,25.6,Running,2,Intermediate
+55,21.0,Weight Training,6,Intermediate
+33,26.8,Weight Training,2,Beginner
+59,19.8,Hiking,5,Intermediate
+43,21.6,Yoga,4,Intermediate
+19,20.4,Running,5,Advanced
+49,17.8,Cycling,1,Beginner
+25,18.5,Hiking,3,Intermediate
+37,26.9,Cycling,1,Beginner
+59,25.0,Weight Training,4,Intermediate
+38,25.8,Weight Training,3,Advanced
+63,15.5,Yoga,2,Intermediate
+55,23.9,Hiking,4,Intermediate
+32,29.4,Cycling,1,Beginner
+62,29.5,Yoga,2,Beginner
+44,19.3,Hiking,5,Advanced
+18,23.3,Walking,4,Intermediate
+57,27.1,Running,1,Beginner
+41,18.9,Running,6,Advanced
+20,30.8,Walking,3,Intermediate
+64,25.9,Running,4,Intermediate
+52,25.2,Walking,3,Intermediate
+27,22.6,Running,1,Intermediate
+21,25.3,Yoga,3,Intermediate
+56,24.9,Weight Training,6,Intermediate
+50,21.4,Running,4,Intermediate
+31,23.7,Dancing,1,Intermediate
+53,31.6,Dancing,2,Intermediate
+33,26.8,Cycling,2,Beginner
+38,34.8,Swimming,3,Intermediate
+41,19.8,Hiking,4,Intermediate
+58,25.1,Walking,2,Beginner
+23,21.2,Walking,4,Intermediate
+56,22.7,Yoga,2,Intermediate
+36,24.1,Walking,2,Intermediate
+24,22.8,Weight Training,7,Advanced
+36,23.6,Cycling,4,Intermediate
+33,23.6,Cycling,5,Advanced
+28,19.3,Hiking,5,Intermediate
+42,30.7,Walking,6,Intermediate
+60,33.0,Cycling,1,Beginner
+64,27.7,Weight Training,4,Intermediate
+53,35.9,Running,1,Beginner
+65,34.1,Dancing,1,Beginner
+37,21.4,Walking,5,Intermediate
+30,26.1,Running,2,Intermediate
+46,25.8,Dancing,4,Intermediate
+45,23.9,Yoga,3,Beginner
+42,19.7,Walking,3,Beginner
+33,22.6,Weight Training,5,Intermediate
+25,22.3,Hiking,3,Advanced
+21,25.9,Yoga,1,Beginner
+65,24.8,Running,3,Beginner
+29,25.3,Walking,2,Beginner
+24,31.6,Hiking,0,Beginner
+35,23.9,Cycling,3,Intermediate
+55,17.3,Weight Training,0,Beginner
+58,16.2,Dancing,2,Intermediate
+50,25.3,Hiking,1,Intermediate
+33,22.1,Running,3,Advanced
+58,20.3,Running,3,Intermediate
+21,30.6,Hiking,5,Intermediate
+34,28.2,Dancing,4,Intermediate
+52,18.4,Swimming,4,Intermediate
+35,30.3,Dancing,3,Intermediate
+61,28.8,Yoga,2,Beginner
+47,33.4,Walking,2,Beginner
+52,27.8,Cycling,6,Intermediate
+37,23.9,Weight Training,7,Advanced
+33,32.4,Yoga,3,Beginner
+20,15.8,Swimming,1,Intermediate
+30,21.2,Dancing,2,Intermediate
+29,27.2,Weight Training,3,Intermediate
+27,19.5,Weight Training,1,Beginner
+52,25.7,Yoga,7,Intermediate
+29,31.9,Running,5,Intermediate
+59,23.4,Yoga,5,Intermediate
+55,29.1,Running,3,Intermediate
+34,27.2,Yoga,6,Intermediate
+31,21.4,Walking,4,Intermediate
+59,25.2,Weight Training,4,Intermediate
+35,24.0,Weight Training,4,Advanced
+46,32.4,Cycling,2,Beginner
+56,18.7,Walking,3,Intermediate
+55,24.1,Swimming,1,Beginner
+24,19.5,Hiking,2,Intermediate
+52,21.5,Walking,4,Intermediate
+53,27.9,Weight Training,2,Beginner
+58,29.1,Weight Training,4,Intermediate
+34,18.4,Running,3,Intermediate
+48,16.7,HIIT,2,Intermediate
+26,21.6,Hiking,2,Intermediate
+34,17.8,HIIT,4,Intermediate
+30,27.0,Weight Training,3,Intermediate
+47,26.3,Yoga,3,Intermediate
+61,26.6,Yoga,3,Beginner
+43,16.4,Dancing,1,Beginner
+20,22.9,HIIT,4,Advanced
+33,21.9,Cycling,3,Intermediate
+25,26.0,Swimming,3,Intermediate
+37,22.8,Hiking,5,Intermediate
+40,21.8,Weight Training,3,Intermediate
+54,32.1,Hiking,3,Intermediate
+29,20.6,Dancing,8,Advanced
+28,24.5,Running,4,Intermediate
+46,22.0,Running,1,Intermediate
+37,22.4,Swimming,2,Intermediate
+27,28.5,Weight Training,4,Intermediate
+32,31.2,Swimming,6,Advanced
+42,27.8,Yoga,7,Intermediate
+21,30.5,Yoga,4,Intermediate
+18,26.4,Running,8,Advanced
+36,31.7,Dancing,3,Intermediate
+36,25.6,Dancing,2,Intermediate
+25,17.4,Cycling,4,Intermediate
+32,30.1,Weight Training,4,Intermediate
+34,24.6,Cycling,4,Advanced
+34,24.3,Running,2,Intermediate
+45,24.8,Cycling,6,Intermediate
+32,28.3,Running,4,Intermediate
+31,23.7,Yoga,2,Beginner
+18,22.2,Swimming,4,Intermediate
+23,21.0,HIIT,3,Intermediate
+64,31.3,Walking,5,Intermediate
+63,32.7,Cycling,3,Beginner
+49,24.3,Swimming,3,Beginner
+28,27.3,Cycling,1,Beginner
+65,25.7,Walking,4,Intermediate
+48,27.9,Walking,3,Beginner
+40,31.0,Weight Training,2,Beginner
+41,29.8,Swimming,3,Intermediate
+31,26.9,Weight Training,5,Intermediate
+37,27.2,Yoga,4,Intermediate
+28,24.2,HIIT,2,Intermediate
+43,26.8,Cycling,6,Intermediate
+46,23.1,Cycling,8,Advanced
+64,27.2,Cycling,4,Intermediate
+21,35.1,Weight Training,3,Intermediate
+25,30.0,Swimming,4,Intermediate
+28,28.4,Walking,3,Intermediate
+45,26.0,Swimming,6,Intermediate
+63,25.1,Weight Training,0,Beginner
+43,20.8,Dancing,3,Intermediate
+26,25.0,Running,1,Beginner
+28,20.2,Swimming,2,Intermediate
+22,24.1,Walking,3,Intermediate
+27,28.4,Walking,3,Beginner
+31,33.9,Running,3,Intermediate
+32,29.9,Weight Training,4,Intermediate
+55,20.2,Weight Training,4,Advanced
+42,20.2,Running,2,Intermediate
+45,27.4,Walking,5,Intermediate
+35,23.8,Dancing,2,Beginner
+33,24.2,Dancing,4,Intermediate
+32,28.5,Cycling,2,Intermediate
+38,33.7,Weight Training,4,Intermediate
+35,30.7,Weight Training,2,Intermediate
+62,20.6,Weight Training,3,Intermediate
+37,19.8,Weight Training,3,Intermediate
+32,27.7,Walking,5,Intermediate
+61,23.1,Weight Training,1,Beginner
+29,24.2,Yoga,2,Intermediate
+56,26.6,Cycling,4,Intermediate
+39,26.0,Yoga,3,Beginner
+31,23.1,Swimming,1,Intermediate
+39,24.4,Walking,6,Intermediate
+43,27.1,Running,3,Beginner
+62,18.7,Yoga,2,Intermediate
+45,22.1,Walking,1,Beginner
+57,20.7,Cycling,3,Intermediate
+20,21.7,Walking,2,Intermediate
+47,28.4,Walking,7,Advanced
+57,21.0,Yoga,1,Beginner
+22,25.3,Hiking,3,Intermediate
+63,26.7,Running,1,Beginner
+38,21.5,Dancing,3,Intermediate
+21,15.5,Walking,3,Intermediate
+23,23.5,Hiking,1,Intermediate
+19,22.2,Weight Training,2,Advanced
+34,25.5,Walking,7,Advanced
+35,22.9,Cycling,6,Advanced
+26,17.7,Cycling,5,Intermediate
+47,26.0,HIIT,2,Intermediate
+19,21.9,Dancing,2,Beginner
+20,20.6,Swimming,3,Intermediate
+47,19.5,Swimming,2,Beginner
+33,20.1,Cycling,1,Beginner
+31,24.9,HIIT,5,Intermediate
+48,31.0,Yoga,2,Intermediate
+34,24.1,Hiking,2,Intermediate
+65,20.5,HIIT,3,Intermediate
+46,17.2,HIIT,0,Beginner
+34,20.7,Walking,0,Beginner
+37,19.4,HIIT,3,Advanced
+65,28.0,HIIT,1,Beginner
+29,24.3,Weight Training,4,Intermediate
+27,20.2,Yoga,3,Intermediate
+56,23.2,HIIT,4,Intermediate
+46,27.2,Weight Training,4,Advanced
+46,22.1,Weight Training,1,Beginner
+32,23.6,Hiking,1,Beginner
+19,22.7,Cycling,2,Beginner
+19,23.4,Swimming,2,Intermediate
+60,31.2,HIIT,0,Beginner
+51,30.4,Running,4,Intermediate
+19,21.2,Swimming,4,Intermediate
+63,21.9,Cycling,3,Intermediate
+32,23.6,Running,2,Intermediate
+18,22.6,HIIT,1,Beginner
+60,30.5,Dancing,6,Intermediate
+54,23.4,Weight Training,2,Beginner
+20,25.1,Swimming,4,Intermediate
+22,26.5,Cycling,6,Intermediate
+32,24.9,Running,3,Intermediate
+50,22.9,Running,5,Advanced
+18,31.8,Walking,4,Intermediate
+64,25.0,Dancing,2,Intermediate
+18,26.5,Hiking,4,Intermediate
+55,20.0,Yoga,4,Intermediate
+44,22.0,Weight Training,2,Intermediate
+41,29.3,HIIT,1,Intermediate
+65,30.0,Walking,2,Beginner
+63,28.6,HIIT,3,Intermediate
+36,21.4,Dancing,5,Intermediate
+28,25.4,Swimming,3,Advanced
+41,26.4,Walking,0,Beginner
+51,27.5,Weight Training,2,Beginner
+51,29.3,Hiking,3,Intermediate
+51,25.4,Yoga,5,Intermediate
+55,26.2,Yoga,1,Beginner
+50,30.8,Walking,3,Intermediate
+40,26.2,Walking,3,Beginner
+65,27.9,Walking,4,Beginner
+51,24.0,HIIT,4,Intermediate
+41,31.2,Swimming,4,Intermediate
+41,26.9,Swimming,3,Intermediate
+55,27.5,Running,3,Intermediate
+64,38.7,Yoga,2,Beginner
+49,18.2,Swimming,2,Intermediate
+43,25.8,Hiking,5,Intermediate
+44,28.3,Hiking,3,Intermediate
+52,26.4,Running,2,Beginner
+24,21.2,Cycling,3,Intermediate
+37,19.2,Cycling,5,Intermediate
+61,22.8,Walking,4,Beginner
+37,25.0,Running,6,Advanced
+63,28.1,Running,6,Intermediate
+25,25.1,Walking,10,Advanced
+20,24.9,HIIT,2,Advanced
+37,32.2,Dancing,2,Beginner
+41,24.9,HIIT,5,Advanced
+27,25.6,Swimming,3,Intermediate
+50,21.2,Swimming,3,Beginner
+39,34.2,Yoga,3,Beginner
+35,25.9,Running,2,Intermediate
+29,17.6,Weight Training,1,Intermediate
+43,18.5,Cycling,6,Advanced
+52,23.1,Yoga,4,Intermediate
+22,26.9,Swimming,3,Intermediate
+42,24.9,Walking,2,Beginner
+64,29.0,Weight Training,5,Intermediate
+33,25.9,Running,4,Intermediate
+38,23.8,HIIT,3,Intermediate
+44,29.1,Weight Training,4,Intermediate
+40,18.7,Dancing,3,Intermediate
+43,20.1,Weight Training,8,Advanced
+56,19.1,Walking,3,Beginner
+46,17.1,Weight Training,5,Intermediate
+50,15.6,Walking,6,Intermediate
+19,23.1,Running,2,Intermediate
+30,21.2,Yoga,3,Intermediate
+56,27.9,Weight Training,6,Intermediate
+39,24.4,Yoga,2,Beginner
+61,29.1,Running,1,Beginner
+48,28.1,Walking,3,Beginner
+21,25.3,Hiking,2,Beginner
+32,30.4,Yoga,2,Beginner
+47,22.9,Walking,5,Intermediate
+65,23.8,Running,2,Beginner
+48,21.1,Walking,4,Intermediate
+35,25.5,Weight Training,5,Advanced
+28,20.8,Weight Training,1,Intermediate
+48,21.1,Walking,4,Intermediate
+43,25.3,Yoga,3,Intermediate
+27,31.9,Yoga,1,Beginner
+28,27.8,Weight Training,5,Intermediate
+46,29.3,Yoga,4,Intermediate
+40,27.8,Weight Training,4,Intermediate
+32,24.2,Yoga,3,Beginner
+45,29.9,Cycling,2,Beginner
+31,25.8,Weight Training,2,Intermediate
+64,18.2,Yoga,2,Beginner
+63,27.4,Cycling,3,Beginner
+65,22.1,HIIT,2,Intermediate
+28,29.2,HIIT,3,Intermediate
+49,24.3,Walking,3,Beginner
+26,30.7,Running,1,Beginner
+31,23.4,Walking,8,Advanced
+18,24.4,Running,1,Intermediate
+20,25.9,Swimming,2,Beginner
+41,19.2,Dancing,2,Beginner
+54,20.8,Running,2,Beginner
+44,23.9,Walking,1,Beginner
+51,26.3,Swimming,6,Advanced
+46,27.9,Weight Training,8,Advanced
+48,27.5,Cycling,5,Intermediate
+57,25.6,HIIT,2,Intermediate
+41,20.1,Dancing,3,Intermediate
+33,25.7,Cycling,4,Intermediate
+52,27.0,Weight Training,1,Beginner
+48,22.8,Cycling,1,Beginner
+31,29.4,Walking,4,Intermediate
+22,15.8,Cycling,0,Intermediate
+60,25.7,Yoga,4,Intermediate
+35,22.3,Swimming,5,Intermediate
+31,18.9,Cycling,2,Beginner
+46,26.0,Weight Training,1,Beginner
+26,19.3,Dancing,4,Intermediate
+61,23.2,Walking,3,Beginner
+45,20.8,HIIT,3,Intermediate
+51,29.9,Hiking,3,Intermediate
+31,20.8,Hiking,3,Beginner
+56,21.1,Weight Training,2,Beginner
+49,16.7,Running,4,Intermediate
+37,16.2,Weight Training,0,Intermediate
+43,22.3,Dancing,2,Intermediate
+32,23.3,Running,3,Intermediate
+21,25.7,Running,5,Intermediate
+37,24.1,Yoga,4,Intermediate
+22,23.2,Yoga,6,Advanced
+37,28.7,Hiking,1,Beginner
+26,16.2,Walking,4,Beginner
+20,20.0,Swimming,4,Advanced
+45,27.0,Walking,3,Intermediate
+19,24.8,Swimming,3,Intermediate
+63,27.3,Dancing,2,Intermediate
+48,25.0,Yoga,2,Beginner
+49,21.7,Cycling,1,Beginner
+26,30.3,Hiking,3,Beginner
+62,16.9,Yoga,2,Beginner
+62,23.1,Dancing,3,Beginner
+62,24.6,Weight Training,4,Intermediate
+31,22.0,Hiking,1,Beginner
+48,27.9,Dancing,2,Beginner
+58,18.9,Walking,4,Beginner
+28,23.1,Walking,3,Intermediate
+52,27.6,Weight Training,3,Intermediate
+23,25.8,Running,4,Advanced
+41,22.9,Yoga,5,Intermediate
+63,25.0,Running,5,Intermediate
+64,18.3,Weight Training,1,Beginner
+63,33.5,Running,1,Beginner
+37,23.2,Cycling,3,Intermediate
+41,25.1,Running,1,Beginner
+44,23.2,Walking,5,Intermediate
+44,31.4,Dancing,3,Beginner
+47,25.7,Hiking,2,Beginner
+46,29.9,Cycling,4,Intermediate
+37,27.7,Running,3,Intermediate
+44,31.9,HIIT,5,Advanced
+59,23.5,Swimming,4,Intermediate
+31,33.2,Walking,6,Advanced
+26,17.3,HIIT,2,Intermediate
+20,25.0,Cycling,4,Intermediate
+32,21.7,Running,1,Intermediate
+57,22.6,Walking,7,Intermediate
+51,18.2,HIIT,2,Beginner
+38,28.5,Walking,2,Beginner
+33,23.9,Walking,4,Intermediate
+34,29.2,Weight Training,3,Intermediate
+28,28.4,Walking,4,Beginner
+59,23.8,Running,4,Intermediate
+29,21.5,Dancing,3,Intermediate
+43,24.1,Running,3,Intermediate
+31,26.7,HIIT,1,Intermediate
+37,24.0,Weight Training,3,Intermediate
+56,23.9,Swimming,5,Intermediate
+30,21.3,Dancing,2,Intermediate
+38,27.5,Hiking,4,Intermediate
+18,28.6,Swimming,7,Advanced
+42,26.0,HIIT,1,Beginner
+58,26.4,Dancing,6,Intermediate
+40,22.2,Weight Training,3,Intermediate
+46,21.6,Yoga,5,Intermediate
+46,26.5,Weight Training,3,Beginner
+50,29.6,Walking,2,Beginner
+44,22.0,Dancing,4,Intermediate
+60,28.2,Running,3,Beginner
+48,24.9,Weight Training,4,Intermediate
+61,28.3,Weight Training,1,Beginner
+59,27.7,Dancing,1,Beginner
+60,23.2,Yoga,7,Intermediate
+18,21.3,Swimming,5,Advanced
+44,30.6,Weight Training,1,Intermediate
+56,21.0,Swimming,3,Intermediate
+38,22.9,Cycling,0,Beginner
+19,20.7,Cycling,4,Intermediate
+47,22.8,Walking,2,Beginner
+22,22.5,Running,4,Intermediate
+60,25.7,Walking,1,Beginner
+35,25.9,Cycling,3,Intermediate
+29,28.9,Yoga,4,Intermediate
+34,24.1,Running,3,Advanced
+45,26.0,Walking,2,Intermediate
+52,24.5,HIIT,6,Advanced
+21,16.7,Yoga,1,Beginner
+43,32.4,Swimming,2,Beginner
+41,19.9,Dancing,3,Intermediate
+26,30.7,Weight Training,2,Intermediate
+36,20.8,Swimming,2,Intermediate
+64,28.9,Running,3,Beginner
+37,15.5,Running,7,Advanced
+32,22.8,Swimming,3,Intermediate
+52,32.9,Walking,2,Beginner
+34,27.1,Weight Training,5,Advanced
+31,24.2,Weight Training,2,Beginner
+48,22.8,Walking,4,Intermediate
+50,22.6,Swimming,1,Intermediate
+40,23.1,HIIT,2,Intermediate
+33,18.6,Weight Training,4,Advanced
+19,19.6,Weight Training,1,Intermediate
+61,28.3,Weight Training,5,Intermediate
+23,16.3,Hiking,2,Intermediate
+52,20.5,Swimming,7,Advanced
+43,25.0,Hiking,0,Beginner
+18,24.2,Running,4,Intermediate
+48,26.6,Weight Training,6,Advanced
+42,26.5,Walking,1,Beginner
+37,18.9,Swimming,2,Intermediate
+43,24.0,Weight Training,1,Beginner
+53,29.6,Dancing,1,Intermediate
+22,34.5,Dancing,4,Intermediate
+48,23.5,Yoga,4,Intermediate
+51,18.1,Running,4,Beginner
+35,22.1,Weight Training,4,Advanced
+27,24.5,Swimming,4,Intermediate
+62,22.2,Weight Training,3,Beginner
+52,25.4,Swimming,2,Beginner
+56,26.2,Swimming,2,Beginner
+23,32.9,Dancing,3,Intermediate
+51,21.6,Dancing,1,Beginner
+57,29.2,Running,4,Intermediate
+54,28.1,Swimming,4,Intermediate
+57,20.4,Yoga,1,Beginner
+42,32.5,Running,3,Intermediate
+25,31.2,Cycling,4,Intermediate
+41,30.8,HIIT,3,Intermediate
+45,24.1,Weight Training,3,Intermediate
+19,22.7,Weight Training,2,Intermediate
+19,24.4,Weight Training,1,Intermediate
+57,22.2,Walking,0,Beginner
+61,29.2,Cycling,4,Intermediate
+50,22.3,Walking,3,Beginner
+35,22.8,Running,1,Beginner
+58,25.1,Weight Training,3,Intermediate
+50,28.5,Yoga,3,Beginner
+22,26.7,Cycling,3,Intermediate
+21,16.2,Cycling,4,Intermediate
+26,16.2,Hiking,6,Intermediate
+35,25.8,Weight Training,2,Intermediate
+52,22.5,Yoga,2,Beginner
+47,19.1,Yoga,1,Beginner
+49,22.6,Dancing,5,Intermediate
+60,24.7,Cycling,2,Beginner
+31,26.4,Dancing,3,Intermediate
+53,31.6,Swimming,3,Beginner
+53,25.3,Cycling,4,Intermediate
+44,25.9,Cycling,1,Beginner
+25,23.8,HIIT,9,Advanced
+64,31.3,Swimming,1,Beginner
+36,21.6,Walking,2,Beginner
+20,16.1,Walking,4,Intermediate
+20,23.4,Swimming,3,Intermediate
+31,23.0,Weight Training,2,Beginner
+25,26.7,Cycling,4,Intermediate
+62,18.1,Weight Training,2,Intermediate
+61,19.6,Walking,3,Beginner
+49,25.4,Cycling,3,Intermediate
+35,26.2,Cycling,3,Intermediate
+60,16.4,Walking,8,Intermediate
+46,22.6,Walking,5,Intermediate
+63,23.0,Hiking,4,Intermediate
+29,17.3,Weight Training,1,Beginner
+18,23.6,Yoga,1,Intermediate
+63,25.2,Cycling,6,Intermediate
+23,25.1,Weight Training,2,Beginner
+60,25.1,Weight Training,2,Beginner
+33,21.3,Walking,3,Intermediate
+46,27.5,Hiking,6,Advanced
+20,30.3,Dancing,2,Intermediate
+64,25.1,Cycling,3,Beginner
+27,26.8,Running,1,Beginner
+53,19.7,Running,4,Intermediate
+18,15.5,Weight Training,1,Intermediate
+32,22.7,Hiking,4,Intermediate
+30,26.5,Swimming,1,Intermediate
+65,23.6,Swimming,1,Intermediate
+36,30.2,Walking,2,Intermediate
+22,29.0,Yoga,2,Beginner
+53,25.8,Yoga,3,Intermediate
+45,26.2,Walking,1,Beginner
+56,24.6,Yoga,5,Intermediate
+56,27.8,Swimming,3,Beginner
+65,23.9,Hiking,4,Intermediate
+50,19.6,Weight Training,2,Intermediate
+45,29.6,Running,3,Intermediate
+25,15.5,Weight Training,6,Advanced
+32,30.6,Running,3,Intermediate
+27,26.6,Swimming,3,Intermediate
+24,21.5,Running,4,Advanced
+28,22.0,Walking,1,Beginner
+51,27.6,Cycling,4,Advanced
+18,24.3,Hiking,3,Intermediate
+64,25.2,Walking,2,Beginner
+35,30.8,Swimming,5,Advanced
+38,23.8,Walking,4,Intermediate
+48,33.0,Swimming,3,Intermediate
+41,23.8,Running,4,Intermediate
+50,24.8,Yoga,1,Beginner
+33,26.7,Weight Training,6,Advanced
+31,17.9,Cycling,3,Intermediate
+56,19.7,Hiking,5,Intermediate
+19,29.4,Swimming,5,Intermediate
+19,22.7,Weight Training,9,Advanced
+27,31.9,Walking,4,Beginner
+44,26.8,Cycling,3,Intermediate
+51,27.0,Running,4,Intermediate
+53,29.9,Weight Training,2,Beginner
+49,23.4,Running,8,Advanced
+54,30.0,Walking,3,Beginner
+53,31.9,Running,4,Intermediate
+61,26.4,Cycling,1,Beginner
+50,25.3,Yoga,3,Intermediate
+65,23.0,Swimming,2,Intermediate
+39,28.2,Walking,2,Intermediate
+53,29.1,Walking,2,Beginner
+44,26.6,Weight Training,3,Intermediate
+22,28.2,Weight Training,6,Advanced
+32,23.4,Walking,4,Beginner
+43,21.0,Running,3,Intermediate
+57,31.7,Running,1,Beginner
+18,24.3,Swimming,2,Beginner
+23,25.0,Walking,1,Beginner
+45,25.1,Dancing,3,Intermediate
+51,26.4,Running,3,Intermediate
+61,25.4,Swimming,2,Intermediate
+41,23.0,Walking,3,Beginner
+36,18.5,Running,5,Advanced
+35,28.1,Running,2,Intermediate
+54,23.2,Dancing,1,Beginner
+56,23.5,Dancing,5,Intermediate
+61,23.1,Weight Training,5,Intermediate
+48,23.5,Dancing,0,Beginner
+18,28.1,Walking,4,Intermediate
+65,32.7,Dancing,3,Beginner
+42,26.2,Weight Training,0,Beginner
+49,18.7,Walking,2,Intermediate
+53,22.8,Running,7,Advanced
+36,23.9,Swimming,3,Intermediate
+21,26.1,Walking,3,Beginner
+61,21.6,Weight Training,6,Advanced
+48,21.8,Weight Training,7,Advanced
+61,27.9,Hiking,4,Beginner
+43,27.1,Swimming,5,Advanced
+54,22.4,Swimming,4,Intermediate
+65,30.6,Cycling,1,Beginner
+28,15.5,HIIT,3,Intermediate
+57,22.3,Weight Training,6,Advanced
+44,25.4,Cycling,1,Beginner
+36,25.1,Weight Training,2,Beginner
+36,17.4,Walking,2,Beginner
+33,22.0,Swimming,2,Intermediate
+58,31.8,Walking,2,Beginner
+57,21.3,Running,5,Advanced
+19,32.0,Weight Training,4,Intermediate
+37,19.0,Cycling,1,Intermediate
+58,22.4,Walking,3,Beginner
+48,27.0,Weight Training,4,Intermediate
+50,25.5,Dancing,5,Intermediate
+51,26.6,Walking,4,Intermediate
+19,25.7,Running,1,Beginner
+34,24.3,Walking,4,Intermediate
+25,32.8,Swimming,3,Beginner
+27,26.5,Hiking,5,Advanced
+27,21.5,HIIT,2,Intermediate
+44,23.6,Hiking,3,Intermediate
+64,25.3,Weight Training,6,Intermediate
+24,28.5,Swimming,2,Intermediate
+24,26.3,Walking,4,Intermediate
+18,16.8,Walking,3,Intermediate
+40,25.1,Walking,3,Beginner
+26,20.1,Cycling,2,Intermediate
+38,27.2,Cycling,2,Intermediate
+50,16.8,Swimming,2,Beginner
+61,22.1,Yoga,1,Beginner
+57,24.1,Yoga,3,Beginner
+49,27.3,Dancing,3,Intermediate
+36,17.9,Walking,6,Advanced
+46,29.3,Weight Training,1,Beginner
+24,22.7,Hiking,2,Intermediate
+18,15.5,Yoga,3,Intermediate
+25,17.5,Walking,2,Beginner
+40,19.3,Walking,1,Beginner
+59,28.4,Walking,3,Intermediate
+32,25.5,Swimming,1,Beginner
+62,25.4,Swimming,1,Beginner
+35,25.1,Walking,9,Advanced
+55,19.1,Running,4,Intermediate
+64,19.1,Cycling,1,Beginner
+50,26.1,Walking,0,Beginner
+34,27.4,Weight Training,4,Advanced
+33,23.3,Swimming,4,Intermediate
+49,31.9,HIIT,0,Beginner
+24,34.7,Weight Training,3,Intermediate
+29,26.1,Dancing,2,Intermediate
+36,33.4,Hiking,3,Beginner
+34,22.7,Running,6,Intermediate
+61,34.0,Hiking,3,Beginner
+63,17.1,Hiking,3,Beginner
+57,27.6,HIIT,2,Beginner
+25,20.0,HIIT,4,Intermediate
+56,24.9,Running,3,Intermediate
+32,15.5,Walking,1,Beginner
+35,30.6,Dancing,1,Beginner
+49,19.7,Yoga,4,Intermediate
+29,22.7,Cycling,4,Intermediate
+65,28.2,Weight Training,5,Advanced
+30,15.5,Yoga,0,Beginner
+62,20.2,Weight Training,6,Advanced
+18,23.6,Cycling,2,Intermediate
+49,24.6,Walking,1,Beginner
+63,21.8,HIIT,3,Beginner
+18,26.9,Running,2,Intermediate
+53,21.4,Running,3,Intermediate
+24,26.3,Yoga,4,Intermediate
+42,17.6,Weight Training,4,Intermediate
+35,25.1,Cycling,4,Intermediate
+50,25.9,Walking,4,Intermediate
+50,30.6,Walking,4,Beginner
+47,16.6,Cycling,0,Beginner
+43,35.0,Walking,5,Intermediate
+34,28.5,Weight Training,4,Intermediate
+36,22.0,Weight Training,3,Advanced
+36,23.6,Weight Training,0,Intermediate
+38,17.9,Cycling,4,Intermediate
+18,24.5,Cycling,2,Beginner
+32,23.3,Walking,4,Intermediate
+62,29.8,Running,3,Intermediate
+22,24.5,Weight Training,2,Intermediate
+29,28.0,Walking,4,Intermediate
+43,24.8,Cycling,1,Beginner
+20,18.3,Cycling,8,Advanced
+39,15.5,Weight Training,4,Intermediate
+54,31.1,Cycling,2,Intermediate
+38,22.6,Walking,2,Beginner
+65,25.1,Dancing,1,Beginner
+23,30.5,Yoga,4,Beginner
+53,20.6,Walking,4,Intermediate
+30,15.6,Walking,2,Beginner
+62,32.5,Walking,4,Beginner
+54,28.3,Weight Training,3,Intermediate
+26,23.9,Weight Training,1,Intermediate
+46,25.7,Yoga,2,Beginner
+25,25.6,Walking,4,Intermediate
+39,30.0,Walking,3,Beginner
+49,26.0,Cycling,1,Intermediate
+29,26.7,Yoga,0,Beginner
+45,29.9,HIIT,4,Advanced
+54,24.7,Cycling,2,Intermediate
+24,29.0,Hiking,1,Intermediate
+31,32.3,Dancing,3,Intermediate
+50,23.9,HIIT,4,Advanced
+40,26.9,Swimming,4,Intermediate
+18,25.4,Dancing,6,Intermediate
+54,17.0,Cycling,4,Intermediate
+52,25.1,Walking,3,Intermediate
+58,30.2,Running,2,Intermediate
+47,21.7,Swimming,0,Beginner
+57,24.6,HIIT,3,Intermediate
+58,29.0,Swimming,2,Intermediate
+59,26.0,Walking,2,Beginner
+23,19.8,Cycling,4,Intermediate
+34,29.4,Swimming,5,Intermediate
+22,19.9,Walking,2,Beginner
+29,28.2,Weight Training,1,Beginner
+64,20.3,HIIT,1,Beginner
+61,26.8,Hiking,2,Intermediate
+49,18.6,Hiking,0,Beginner
+53,27.0,Swimming,4,Intermediate
+39,21.7,Running,2,Intermediate
+30,35.8,Hiking,2,Intermediate
+22,22.8,Running,4,Advanced
+47,32.8,Dancing,1,Intermediate
+34,28.2,Cycling,3,Intermediate
+44,21.1,Walking,2,Beginner
+49,27.1,Walking,0,Beginner
+65,31.0,Running,2,Intermediate
+48,26.1,Cycling,1,Beginner
+35,27.3,Dancing,6,Intermediate
+58,22.9,Running,5,Intermediate
+28,24.1,Cycling,2,Intermediate
+35,24.1,Walking,3,Intermediate
+50,20.8,Yoga,6,Intermediate
+18,27.0,Dancing,2,Beginner
+23,25.2,Weight Training,4,Intermediate
+61,23.8,Cycling,3,Intermediate
+62,28.3,Cycling,1,Beginner
+61,22.9,Cycling,4,Intermediate
+31,23.5,Yoga,3,Intermediate
+63,25.2,Weight Training,4,Beginner
+28,28.2,Running,2,Intermediate
+46,21.3,Yoga,3,Intermediate
+28,19.2,Dancing,1,Intermediate
+63,23.4,Yoga,2,Beginner
+31,17.0,Walking,6,Intermediate
+46,17.1,Walking,4,Intermediate
+37,21.2,Cycling,3,Intermediate
+38,25.4,HIIT,1,Beginner
+25,30.4,Walking,1,Beginner
+50,22.3,Walking,4,Intermediate
+44,20.0,Walking,2,Beginner
+23,26.9,HIIT,1,Intermediate
+63,19.6,Walking,4,Intermediate
+64,29.1,Running,1,Beginner
+18,25.6,Weight Training,3,Intermediate
+23,24.2,Weight Training,2,Intermediate
+20,26.1,Running,4,Intermediate
+31,25.5,Swimming,3,Intermediate
+30,20.5,HIIT,3,Intermediate
+55,28.1,Running,3,Beginner
+38,29.2,Weight Training,1,Beginner
+56,25.2,Weight Training,3,Beginner
+51,25.2,HIIT,2,Intermediate
+38,24.0,Walking,1,Beginner
+41,27.1,HIIT,3,Advanced
+29,24.7,Dancing,6,Advanced
+40,28.1,Weight Training,2,Intermediate
+42,24.5,Running,4,Intermediate
+58,29.9,Swimming,6,Intermediate
+61,18.8,Swimming,5,Intermediate
+60,21.4,Running,5,Intermediate
+37,24.7,Walking,4,Intermediate
+45,27.9,Walking,4,Beginner
+50,27.4,HIIT,3,Intermediate
+57,21.3,Dancing,2,Beginner
+29,20.1,Weight Training,3,Intermediate
+23,20.2,Weight Training,3,Intermediate
+18,24.6,Running,3,Intermediate
+49,24.5,HIIT,1,Beginner
+32,30.7,Running,3,Intermediate
+42,25.8,Walking,2,Beginner
+63,20.5,Running,6,Intermediate
+38,23.7,Cycling,4,Intermediate
+48,26.3,Running,3,Intermediate
+22,16.3,Walking,6,Intermediate
+34,23.7,Weight Training,6,Advanced
+44,26.4,Walking,1,Beginner
+60,19.6,Hiking,0,Beginner
+23,23.4,Weight Training,2,Intermediate
+62,22.8,HIIT,3,Intermediate
+49,16.4,Walking,2,Beginner
+55,26.2,Cycling,5,Intermediate
+39,27.7,Walking,2,Intermediate
+23,25.4,Cycling,3,Intermediate
+58,32.0,Hiking,5,Intermediate
+36,23.9,Weight Training,1,Intermediate
+42,22.8,Yoga,1,Beginner
+54,34.4,Hiking,1,Beginner
+40,21.8,HIIT,6,Intermediate
+45,23.6,Running,1,Beginner
+59,23.7,Hiking,2,Beginner
+60,32.4,Dancing,3,Beginner
+44,21.5,Cycling,0,Beginner
+48,28.4,Walking,0,Beginner
+48,25.9,Dancing,3,Beginner
+25,19.7,Walking,1,Beginner
+39,22.0,Yoga,4,Intermediate
+59,28.5,Running,4,Intermediate
+44,19.5,Hiking,2,Intermediate
+54,27.5,Cycling,3,Intermediate
+29,25.9,Running,3,Intermediate
+50,25.0,Yoga,1,Beginner
+42,16.4,Cycling,3,Intermediate
+20,24.5,Cycling,2,Intermediate
+63,29.5,Swimming,7,Advanced
+47,27.2,Running,4,Intermediate
+43,25.7,Cycling,3,Beginner
+42,24.8,Cycling,3,Intermediate
+52,21.7,Walking,6,Intermediate
+18,25.5,Hiking,4,Intermediate
+64,26.3,Dancing,4,Intermediate
+18,25.2,Cycling,3,Beginner
+65,24.0,Weight Training,1,Beginner
+53,18.5,Walking,1,Beginner
+25,24.4,Running,6,Advanced
+33,24.2,Yoga,3,Intermediate
+30,24.6,Walking,4,Intermediate
+21,26.2,Yoga,4,Intermediate
+33,16.2,Running,7,Advanced
+59,33.5,Cycling,5,Intermediate
+39,28.0,Yoga,6,Intermediate
+19,19.9,Dancing,2,Intermediate
+30,24.0,Running,2,Beginner
+31,25.6,Running,1,Beginner
+38,25.5,Running,1,Intermediate
+21,25.0,Yoga,3,Beginner
+40,18.6,Dancing,3,Intermediate
+36,25.1,Swimming,4,Intermediate
+19,23.8,Yoga,3,Beginner
+18,27.7,Swimming,6,Intermediate
+50,19.5,Walking,3,Beginner
+38,30.3,Walking,1,Beginner
+45,22.8,Running,3,Intermediate
+18,29.4,HIIT,3,Intermediate
+59,22.6,Dancing,1,Beginner
+36,24.0,Yoga,2,Intermediate
+46,24.8,Walking,3,Beginner
+49,19.4,Weight Training,1,Beginner
+60,20.3,Swimming,3,Intermediate
+57,25.0,Walking,2,Beginner
+42,26.5,Dancing,1,Beginner
+38,28.1,Weight Training,3,Intermediate
+44,25.4,Cycling,2,Intermediate
+54,26.1,Cycling,1,Beginner
+52,18.3,Walking,3,Beginner
+39,26.5,Walking,4,Intermediate
+44,20.1,Dancing,5,Intermediate
+44,24.1,Weight Training,1,Beginner
+35,23.3,Walking,2,Beginner
+23,19.2,Weight Training,0,Intermediate
+31,26.1,Walking,1,Beginner
+50,26.6,Swimming,2,Intermediate
+40,25.3,Swimming,2,Intermediate
+33,22.8,Walking,4,Intermediate
+44,32.7,Walking,5,Intermediate
+46,27.2,Weight Training,1,Beginner
+42,25.1,Walking,1,Beginner
+32,21.8,Weight Training,2,Beginner
+47,22.5,Cycling,5,Intermediate
+46,24.4,Walking,0,Beginner
+40,22.0,Cycling,0,Beginner
+24,27.3,Weight Training,5,Intermediate
+23,20.6,Dancing,6,Intermediate
+53,26.9,Cycling,1,Beginner
+54,20.5,Walking,1,Beginner
+55,25.6,Yoga,6,Intermediate
+27,30.0,Weight Training,5,Intermediate
+54,23.8,Walking,2,Beginner
+27,26.9,Walking,3,Intermediate
+30,15.5,Cycling,3,Beginner
+34,25.0,Walking,3,Beginner
+62,24.8,Cycling,4,Intermediate
+42,24.6,Swimming,4,Intermediate
+57,20.4,Dancing,6,Intermediate
+63,25.4,Walking,3,Beginner
+39,27.9,Yoga,3,Beginner
+38,27.7,Running,5,Intermediate
+19,29.7,Running,2,Beginner
+51,19.6,Running,5,Advanced
+44,27.2,Running,6,Advanced
+21,30.0,HIIT,8,Advanced
+29,23.7,Swimming,4,Intermediate
+58,22.7,Walking,5,Intermediate
+26,20.6,Running,6,Advanced
+60,21.6,Yoga,3,Intermediate
+19,29.9,Yoga,5,Intermediate
+30,29.7,Dancing,0,Beginner
+18,24.1,Walking,1,Beginner
+31,27.6,Running,3,Intermediate
+28,34.1,Dancing,3,Beginner
+28,15.5,Cycling,2,Beginner
+31,28.4,Walking,1,Beginner
+18,27.9,Hiking,2,Intermediate
+61,30.4,Swimming,2,Beginner
+25,23.3,Weight Training,2,Intermediate
+40,18.0,Yoga,3,Intermediate
+33,19.1,Hiking,2,Intermediate
+65,25.0,Yoga,2,Beginner
+52,25.0,Dancing,4,Intermediate
+18,21.0,Weight Training,3,Intermediate
+27,31.5,Yoga,6,Intermediate
+32,17.6,Swimming,6,Advanced
+40,15.5,Running,2,Intermediate
+30,22.9,Cycling,3,Intermediate
+48,26.6,Weight Training,2,Beginner
+47,30.2,Swimming,4,Intermediate
+29,29.0,Hiking,3,Intermediate
+63,26.3,Dancing,8,Intermediate
+19,24.2,Running,2,Intermediate
+65,30.6,Weight Training,2,Beginner
+31,22.3,Weight Training,2,Intermediate
+33,23.0,Hiking,3,Intermediate
+20,28.8,Walking,3,Intermediate
+63,24.0,Running,3,Intermediate
+19,20.1,Hiking,1,Beginner
+27,22.4,Swimming,2,Beginner
+35,21.5,Hiking,3,Beginner
+38,19.9,Cycling,2,Intermediate
+54,24.9,Weight Training,1,Intermediate
+65,20.7,Running,1,Beginner
+37,22.9,Walking,3,Beginner
+24,35.3,Walking,1,Beginner
+65,21.2,Yoga,4,Intermediate
+23,20.2,Cycling,5,Advanced
+49,17.1,Cycling,3,Intermediate
+32,29.3,Swimming,3,Intermediate
+31,22.2,Dancing,5,Intermediate
+65,19.5,Walking,2,Beginner
+21,29.6,Swimming,4,Intermediate
+57,24.3,Hiking,1,Beginner
+64,26.3,Running,0,Beginner
+64,26.4,Walking,3,Beginner
+47,25.7,Running,4,Advanced
+33,19.0,Walking,1,Beginner
+60,22.9,Cycling,2,Beginner
+54,25.5,Weight Training,3,Beginner
+61,17.4,Weight Training,5,Intermediate
+50,25.6,Walking,6,Intermediate
+44,26.9,Weight Training,4,Intermediate
+56,17.2,Running,2,Intermediate
+35,21.1,Cycling,4,Beginner
+34,30.4,HIIT,3,Intermediate
+53,26.6,HIIT,6,Advanced
+42,23.2,Walking,7,Advanced
+65,24.8,Running,2,Beginner
+21,20.9,Yoga,3,Intermediate
+45,22.6,Swimming,4,Intermediate
+62,26.3,Walking,0,Beginner
+48,23.7,Running,2,Intermediate
+60,26.2,Swimming,1,Beginner
+30,20.4,Dancing,3,Intermediate
+30,18.5,Weight Training,7,Advanced
+30,27.9,Weight Training,0,Beginner
+31,25.2,Walking,2,Intermediate
+30,24.6,HIIT,5,Advanced
+56,27.4,Walking,4,Intermediate
+51,22.5,Walking,3,Beginner
+25,30.8,Yoga,4,Intermediate
+27,30.1,Running,3,Advanced
+31,22.2,Yoga,3,Intermediate
+49,27.7,Yoga,3,Intermediate
+26,15.5,HIIT,3,Intermediate
+45,21.9,Walking,5,Advanced
+49,24.4,Walking,3,Beginner
+36,30.0,Dancing,6,Intermediate
+43,32.5,Swimming,6,Intermediate
+49,21.6,Dancing,2,Intermediate
+38,25.0,HIIT,2,Beginner
+28,22.1,Running,3,Intermediate
+53,20.5,Running,1,Beginner
+33,22.3,Cycling,4,Intermediate
+62,28.2,Running,2,Intermediate
+22,32.0,Running,5,Intermediate
+64,19.2,Cycling,2,Intermediate
+54,25.8,Walking,4,Beginner
+62,17.8,Dancing,4,Intermediate
+46,22.2,Weight Training,2,Intermediate
+53,29.3,Running,6,Advanced
+65,27.2,Hiking,2,Beginner
+35,25.4,Yoga,4,Advanced
+49,25.0,Walking,3,Intermediate
+38,26.5,Walking,0,Beginner
+44,25.8,Dancing,3,Intermediate
+40,27.0,Cycling,3,Intermediate
+59,33.2,Walking,1,Beginner
+62,24.7,Walking,4,Intermediate
+23,28.6,Swimming,3,Intermediate
+39,22.7,Dancing,3,Intermediate
+47,18.7,Running,4,Intermediate
+64,22.5,Hiking,2,Beginner
+36,19.7,Walking,5,Intermediate
+61,22.1,Dancing,2,Intermediate
+47,28.9,HIIT,4,Intermediate
+38,30.4,Cycling,3,Intermediate
+23,26.1,Cycling,2,Intermediate
+53,28.2,Cycling,3,Intermediate
+48,21.8,Running,3,Intermediate
+23,29.5,Yoga,4,Intermediate
+20,26.8,Running,3,Intermediate
+37,33.1,Walking,3,Beginner
+44,24.7,Hiking,1,Beginner
+32,22.8,Swimming,4,Advanced
+46,22.7,Weight Training,4,Advanced
+50,30.6,Walking,2,Beginner
+35,24.1,Weight Training,1,Intermediate
+42,24.0,Running,4,Intermediate
+63,22.0,Walking,5,Beginner
+61,29.4,Walking,5,Intermediate
+65,26.4,Weight Training,2,Beginner
+58,24.5,Walking,2,Beginner
+28,27.3,Walking,2,Beginner
+42,22.0,Weight Training,2,Advanced
+23,25.5,Dancing,2,Beginner
+31,26.5,HIIT,2,Intermediate
+20,16.1,HIIT,1,Intermediate
+47,21.5,HIIT,10,Advanced
+22,22.5,Walking,1,Intermediate
+54,24.7,Yoga,3,Beginner
+46,29.4,Yoga,4,Intermediate
+61,17.9,Weight Training,2,Intermediate
+39,21.8,Yoga,3,Intermediate
+58,20.9,Walking,2,Beginner
+34,25.1,Weight Training,4,Intermediate
+65,30.7,Walking,4,Beginner
+58,34.7,Walking,2,Beginner
+24,21.3,Running,2,Intermediate
+58,22.5,Walking,6,Intermediate
+28,24.7,Cycling,4,Intermediate
+48,32.0,Weight Training,3,Intermediate
+21,18.9,Running,1,Beginner
+54,30.9,Cycling,1,Beginner
+53,26.7,Dancing,4,Intermediate
+63,20.7,Walking,6,Intermediate
+26,23.3,Weight Training,4,Intermediate
+21,17.0,Walking,3,Intermediate
+61,26.4,Cycling,3,Intermediate
+52,21.6,Walking,5,Intermediate
+33,24.8,Hiking,3,Intermediate
+41,26.5,Cycling,0,Beginner
+24,23.6,Running,1,Beginner
+42,18.7,Weight Training,6,Intermediate
+41,15.5,Hiking,1,Intermediate
+65,24.6,Weight Training,1,Intermediate
+53,24.9,Running,7,Intermediate
+26,26.2,Walking,4,Intermediate
+24,22.1,Walking,2,Beginner
+40,22.1,Dancing,2,Intermediate
+59,20.0,Dancing,4,Intermediate
+61,27.8,Cycling,2,Beginner
+39,30.2,Running,5,Intermediate
+18,18.7,Dancing,7,Advanced
+57,27.1,HIIT,5,Advanced
+29,23.6,Running,2,Intermediate
+31,18.7,Hiking,5,Intermediate
+29,25.8,Running,3,Intermediate
+20,27.9,Running,8,Advanced
+37,26.8,Cycling,2,Intermediate
+19,32.8,Running,7,Intermediate
+31,19.9,Walking,1,Beginner
+46,20.6,Walking,4,Intermediate
+58,29.5,Running,4,Intermediate
+26,25.4,Cycling,6,Advanced
+52,26.6,HIIT,3,Intermediate
+45,19.2,Weight Training,7,Intermediate
+35,23.7,HIIT,2,Intermediate
+58,28.2,Yoga,7,Intermediate
+23,34.2,HIIT,4,Intermediate
+57,23.3,Weight Training,1,Beginner
+41,20.1,Cycling,1,Intermediate
+37,24.2,Running,3,Intermediate
+34,25.2,HIIT,4,Intermediate
+53,23.3,HIIT,2,Beginner
+22,21.4,HIIT,3,Intermediate
+39,22.8,HIIT,1,Intermediate
+19,22.8,Running,6,Advanced
+28,24.9,Cycling,3,Intermediate
+42,24.0,Swimming,1,Beginner
+33,23.0,Running,3,Advanced
+44,37.0,Yoga,1,Beginner
+19,24.0,Walking,1,Beginner
+33,25.4,Walking,3,Intermediate
+65,26.5,Yoga,5,Intermediate
+32,19.0,Cycling,3,Intermediate
+34,26.1,HIIT,3,Intermediate
+45,22.0,Cycling,9,Advanced
+34,24.4,Cycling,2,Intermediate
+47,24.8,Cycling,3,Intermediate
+59,19.4,HIIT,2,Beginner
+19,24.5,Weight Training,5,Intermediate
+62,27.8,Walking,2,Beginner
+38,23.3,HIIT,2,Beginner
+19,19.8,Walking,3,Intermediate
+25,21.3,HIIT,2,Intermediate
+19,26.0,Weight Training,2,Beginner
+28,24.5,Walking,4,Beginner
+39,21.0,Yoga,4,Intermediate
+33,20.2,Walking,7,Intermediate
+46,30.2,Weight Training,2,Intermediate
+33,21.8,Cycling,6,Advanced
+45,23.7,Hiking,2,Intermediate
+46,23.4,Yoga,1,Beginner
+46,19.0,Running,1,Beginner
+40,16.8,Dancing,5,Intermediate
+34,26.7,Hiking,4,Intermediate
+20,15.5,HIIT,4,Intermediate
+33,30.1,Walking,1,Beginner
+39,19.0,Yoga,7,Advanced
+19,21.9,Walking,1,Beginner
+32,26.9,Walking,3,Intermediate
+39,24.7,Cycling,1,Beginner
+46,24.7,Dancing,6,Intermediate
+19,31.1,Walking,3,Intermediate
+58,26.4,Weight Training,4,Intermediate
+40,23.8,Dancing,1,Beginner
+48,28.1,Running,0,Intermediate
+48,32.0,Dancing,5,Intermediate
+41,22.7,Yoga,3,Intermediate
+59,30.5,Running,2,Intermediate
+26,19.9,Cycling,2,Intermediate
+31,31.2,Swimming,3,Intermediate
+37,26.2,Cycling,4,Intermediate
+24,23.8,Dancing,3,Intermediate
+25,30.1,HIIT,6,Advanced
+48,26.1,HIIT,2,Intermediate
+28,19.1,Weight Training,6,Advanced
+50,21.6,Walking,5,Intermediate
+50,17.8,Yoga,3,Intermediate
+38,23.2,Running,3,Intermediate
+24,31.2,Running,3,Intermediate
+44,19.8,Weight Training,2,Intermediate
+46,22.0,Cycling,3,Intermediate
+62,16.8,Dancing,3,Intermediate
+49,30.1,Walking,6,Intermediate
+61,28.2,Walking,2,Beginner
+54,24.5,Weight Training,3,Intermediate
+19,25.9,Walking,1,Beginner
+30,20.4,Walking,4,Intermediate
+60,25.2,Running,2,Beginner
+35,17.4,Yoga,2,Beginner
+26,22.7,Running,6,Intermediate
+64,23.5,Running,3,Intermediate
+57,18.4,HIIT,1,Intermediate
+37,21.4,Hiking,5,Intermediate
+25,20.5,Dancing,1,Beginner
+37,19.2,Walking,1,Beginner
+20,24.3,Hiking,2,Beginner
+62,25.5,Weight Training,1,Beginner
+46,26.3,Walking,1,Beginner
+58,18.6,HIIT,6,Intermediate
+56,26.8,Running,2,Beginner
+32,29.7,HIIT,5,Intermediate
+34,27.7,Hiking,3,Intermediate
+36,27.5,Yoga,5,Intermediate
+26,25.5,Walking,1,Beginner
+25,19.3,Running,3,Intermediate
+20,26.2,Yoga,4,Intermediate
+24,17.5,Running,3,Intermediate
+26,21.2,HIIT,2,Intermediate
+42,17.5,Walking,6,Intermediate
+56,22.4,Weight Training,7,Advanced
+44,29.1,Walking,6,Intermediate
+55,30.0,Cycling,1,Beginner
+63,16.9,Weight Training,7,Advanced
+37,23.2,Running,9,Advanced
+46,23.1,Dancing,3,Intermediate
+60,27.7,Running,2,Intermediate
+64,18.3,Hiking,1,Beginner
+39,33.3,Weight Training,1,Beginner
+46,26.8,Running,1,Intermediate
+39,23.1,Weight Training,3,Intermediate
+62,28.2,Cycling,4,Intermediate
+49,24.1,Cycling,7,Advanced
+45,22.4,Walking,4,Intermediate
+52,21.8,Swimming,2,Beginner
+49,28.6,Hiking,3,Intermediate
+49,25.1,Weight Training,3,Intermediate
+40,19.4,Walking,2,Intermediate
+30,30.6,Swimming,1,Beginner
+35,31.8,Weight Training,2,Intermediate
+30,20.3,Cycling,6,Intermediate
+21,28.2,Cycling,6,Intermediate
+36,36.3,Yoga,2,Beginner
+56,25.0,Weight Training,0,Beginner
+50,25.7,Running,6,Advanced
+41,29.4,Walking,5,Beginner
+29,25.5,Cycling,0,Intermediate
+24,22.6,Running,0,Intermediate
+64,20.8,HIIT,3,Intermediate
+61,22.9,Hiking,6,Intermediate
+20,27.7,Yoga,2,Beginner
+57,22.2,Cycling,2,Intermediate
+30,24.3,Swimming,3,Intermediate
+40,29.9,Swimming,1,Intermediate
+52,23.3,Yoga,2,Beginner
+65,21.8,Dancing,2,Beginner
+19,24.1,Weight Training,5,Intermediate
+18,23.4,HIIT,4,Intermediate
+23,29.9,Yoga,2,Beginner
+33,24.8,Dancing,2,Beginner
+52,28.4,Cycling,4,Intermediate
+65,27.7,HIIT,4,Intermediate
+33,27.8,Hiking,3,Intermediate
+57,30.2,Cycling,4,Intermediate
+51,31.5,Running,2,Intermediate
+46,21.9,Yoga,2,Intermediate
+51,35.5,Weight Training,1,Beginner
+62,28.4,Weight Training,3,Intermediate
+49,23.5,Yoga,4,Intermediate
+29,23.5,Dancing,7,Intermediate
+59,27.6,Cycling,3,Beginner
+19,29.1,Running,6,Advanced
+33,19.3,Running,4,Intermediate
+51,24.7,Running,2,Intermediate
+43,25.9,Hiking,3,Beginner
+42,25.3,Dancing,2,Intermediate
+36,21.7,Yoga,3,Beginner
+50,25.7,Dancing,1,Beginner
+52,28.3,HIIT,1,Beginner
+64,23.8,Cycling,3,Intermediate
+38,26.9,Running,5,Advanced
+62,25.1,Walking,4,Intermediate
+19,28.1,Dancing,2,Beginner
+28,26.9,Hiking,4,Advanced
+60,22.9,Hiking,1,Beginner
+48,23.1,Swimming,5,Beginner
+64,27.2,Weight Training,3,Beginner
+38,24.7,Walking,3,Beginner
+40,22.9,Hiking,3,Intermediate
+64,20.1,Walking,1,Beginner
+45,24.0,Weight Training,5,Intermediate
+28,18.5,Running,1,Beginner
+52,24.9,Cycling,1,Beginner
+56,19.3,HIIT,1,Intermediate
+33,25.7,Cycling,2,Intermediate
+27,19.4,Cycling,3,Intermediate
+37,23.4,Running,4,Intermediate
+18,30.3,Running,5,Intermediate
+65,21.6,Walking,1,Beginner
+23,23.7,Dancing,5,Intermediate
+40,24.9,Swimming,4,Intermediate
+25,26.5,Running,3,Intermediate
+21,26.4,Walking,4,Intermediate
+56,25.6,HIIT,4,Advanced
+27,17.9,Yoga,3,Intermediate
+49,17.2,Weight Training,2,Intermediate
+53,24.0,Yoga,4,Intermediate
+23,28.3,Weight Training,4,Advanced
+53,25.5,Dancing,1,Beginner
+29,21.4,Walking,2,Beginner
+22,21.4,Running,5,Intermediate
+37,24.9,Swimming,2,Intermediate
+63,27.3,Walking,5,Intermediate
+36,33.1,Yoga,5,Intermediate
+58,29.5,HIIT,1,Intermediate
+26,28.0,Dancing,3,Intermediate
+46,30.7,Walking,4,Beginner
+21,22.6,Walking,2,Beginner
+50,25.1,Yoga,3,Intermediate
+40,30.0,Running,5,Advanced
+43,17.6,Walking,3,Beginner
+64,25.3,Walking,2,Beginner
+41,18.5,Weight Training,5,Advanced
+48,26.7,Walking,4,Beginner
+39,19.9,Cycling,4,Intermediate
+48,25.6,Yoga,7,Intermediate
+49,21.0,Walking,5,Intermediate
+31,35.5,Running,1,Beginner
+41,23.2,Cycling,5,Intermediate
+41,21.6,Walking,3,Beginner
+49,27.2,Dancing,3,Beginner
+23,22.7,Walking,1,Beginner
+25,20.3,Walking,4,Intermediate
+22,20.0,Walking,2,Beginner
+41,28.2,Swimming,1,Beginner
+26,31.5,Cycling,2,Intermediate
+18,26.3,Weight Training,3,Intermediate
+36,27.2,Running,4,Intermediate
+18,20.6,Yoga,2,Beginner
+65,18.4,Cycling,4,Intermediate
+45,28.5,Weight Training,5,Intermediate
+44,21.3,Running,3,Intermediate
+56,27.9,Cycling,2,Beginner
+31,32.2,Dancing,6,Intermediate
+57,28.8,Weight Training,3,Beginner
+45,21.5,Hiking,1,Beginner
+42,23.0,Yoga,3,Intermediate
+50,23.6,HIIT,3,Advanced
+64,24.8,Running,2,Beginner
+31,26.7,Walking,2,Beginner
+62,26.9,Weight Training,3,Intermediate
+32,22.0,Running,5,Intermediate
+49,28.2,Running,2,Beginner
+60,35.7,Walking,1,Beginner
+64,31.7,Yoga,5,Intermediate
+57,19.8,Walking,5,Intermediate
+57,21.8,Cycling,2,Intermediate
+18,22.2,HIIT,5,Advanced
+56,32.8,Running,2,Beginner
+61,21.9,Cycling,3,Intermediate
+39,32.4,Yoga,5,Intermediate
+58,25.0,Walking,6,Intermediate
+45,26.7,Running,3,Intermediate
+36,27.1,Weight Training,2,Beginner
+52,20.1,Walking,3,Intermediate
+23,27.8,Swimming,3,Beginner
+23,16.7,Weight Training,4,Intermediate
+54,24.6,Walking,2,Beginner
+35,20.1,Dancing,3,Intermediate
+33,24.3,Walking,3,Intermediate
+64,24.6,Cycling,2,Intermediate
+65,28.5,Swimming,2,Beginner
+33,31.2,HIIT,2,Beginner
+24,27.7,Swimming,0,Beginner
+26,20.5,Dancing,4,Intermediate
+64,27.4,Yoga,2,Beginner
+49,20.9,Weight Training,2,Intermediate
+40,23.0,Swimming,5,Intermediate
+44,30.6,Hiking,4,Advanced
+60,17.3,Walking,5,Intermediate
+50,26.9,Weight Training,3,Intermediate
+26,26.8,Weight Training,5,Intermediate
+29,27.3,Running,2,Beginner
+62,28.2,Walking,1,Beginner
+48,25.8,Walking,4,Intermediate
+58,24.0,Cycling,4,Intermediate
+42,22.9,Swimming,3,Beginner
+44,26.1,Running,1,Beginner
+36,15.5,HIIT,3,Intermediate
+22,35.6,Yoga,4,Beginner
+28,24.5,Cycling,2,Beginner
+61,23.4,Swimming,2,Intermediate
+50,18.8,HIIT,3,Intermediate
+24,23.6,Weight Training,6,Advanced
+30,27.7,Walking,1,Beginner
+51,23.5,Weight Training,1,Intermediate
+56,33.5,Yoga,1,Beginner
+61,29.9,Running,6,Intermediate
+35,22.3,Cycling,8,Advanced
+46,28.6,HIIT,3,Intermediate
+42,21.2,Running,3,Intermediate
+55,16.8,Yoga,2,Intermediate
+39,22.5,Cycling,1,Beginner
+37,22.8,Walking,7,Advanced
+45,28.6,Yoga,1,Beginner
+55,24.7,Running,6,Intermediate
+57,18.1,Dancing,3,Intermediate
+47,20.7,Walking,0,Beginner
+32,20.7,Yoga,3,Intermediate
+28,23.0,Swimming,3,Intermediate
+61,22.8,Running,1,Beginner
+37,23.8,Hiking,3,Intermediate
+34,31.9,Walking,6,Intermediate
+57,20.5,Cycling,3,Beginner
+59,26.2,Weight Training,6,Advanced
+42,23.8,Walking,0,Beginner
+45,21.9,Yoga,4,Intermediate
+51,28.8,Running,1,Beginner
+19,23.9,Cycling,3,Intermediate
+27,27.9,Weight Training,2,Beginner
+22,18.5,Yoga,2,Beginner
+48,26.2,HIIT,4,Intermediate
+57,28.2,HIIT,5,Intermediate
+46,19.2,Weight Training,3,Intermediate
+55,25.6,Dancing,1,Beginner
+33,19.3,Walking,5,Advanced
+38,24.8,Running,6,Intermediate
+26,22.7,Cycling,1,Intermediate
+60,23.9,Swimming,7,Advanced
+44,25.6,Walking,0,Beginner
+44,23.7,HIIT,6,Advanced
+49,22.6,Cycling,2,Beginner
+41,25.0,Walking,2,Beginner
+42,34.0,Cycling,4,Beginner
+45,25.9,Cycling,1,Beginner
+33,26.4,Running,5,Advanced
+50,26.6,Swimming,1,Intermediate
+58,27.5,Weight Training,3,Intermediate
+34,28.3,Walking,6,Intermediate
+20,33.9,HIIT,2,Intermediate
+47,23.5,Cycling,3,Intermediate
+43,25.1,Hiking,4,Beginner
+37,22.4,Running,5,Intermediate
+49,27.3,Walking,3,Beginner
+65,23.6,Walking,4,Beginner
+21,26.3,Walking,3,Beginner
+47,24.2,Weight Training,4,Intermediate
+25,22.1,Cycling,4,Advanced
+41,20.3,Weight Training,5,Advanced
+27,27.6,Cycling,6,Advanced
+47,25.9,HIIT,4,Intermediate
+44,27.2,Running,5,Intermediate
+25,29.5,Walking,3,Beginner
+35,27.9,Weight Training,2,Intermediate
+64,21.7,Running,5,Beginner
+19,17.0,Walking,6,Advanced
+26,26.6,HIIT,3,Intermediate
+55,22.9,Hiking,2,Beginner
+38,29.8,Weight Training,7,Advanced
+45,25.2,Walking,2,Intermediate
+40,23.1,Cycling,4,Advanced
+35,20.2,Weight Training,3,Intermediate
+46,21.0,Walking,5,Intermediate
+31,25.0,Dancing,1,Intermediate
+33,26.7,Walking,1,Beginner
+23,26.1,HIIT,4,Intermediate
+30,18.0,Hiking,5,Intermediate
+54,28.5,Running,4,Intermediate
+56,15.5,Walking,1,Beginner
+20,26.6,Weight Training,5,Intermediate
+23,26.2,Weight Training,4,Intermediate
+53,21.7,Weight Training,4,Intermediate
+54,30.0,Walking,2,Beginner
+51,25.1,Swimming,3,Intermediate
+19,22.4,Running,5,Advanced
+26,30.2,Walking,2,Beginner
+45,25.5,Walking,5,Intermediate
+30,23.6,HIIT,4,Advanced
+38,26.7,Yoga,1,Beginner
+53,18.5,Walking,6,Intermediate
+56,24.1,Weight Training,7,Advanced
+63,23.8,Walking,7,Intermediate
+33,24.6,Yoga,3,Beginner
+58,19.6,Walking,1,Beginner
+48,24.9,Cycling,4,Intermediate
+19,23.5,Yoga,1,Beginner
+34,26.3,Weight Training,3,Advanced
+39,27.1,Walking,1,Beginner
+30,25.5,Yoga,4,Intermediate
+50,30.3,Dancing,2,Beginner
+27,20.4,Swimming,2,Beginner
+39,22.5,Walking,2,Beginner
+46,29.1,Walking,6,Intermediate
+25,19.6,Walking,2,Intermediate
+47,21.7,Walking,2,Beginner
+26,25.4,Weight Training,1,Intermediate
+28,23.9,Walking,4,Intermediate
+48,27.8,Weight Training,2,Intermediate
+58,26.7,Walking,4,Intermediate
+24,19.6,Walking,3,Intermediate
+43,34.4,Running,3,Intermediate
+27,37.0,Running,3,Intermediate
+57,28.9,Swimming,0,Beginner
+23,23.6,Hiking,1,Beginner
+47,26.7,Running,1,Beginner
+61,25.4,Dancing,2,Intermediate
+28,26.6,HIIT,0,Intermediate
+34,26.0,Running,5,Intermediate
+45,25.8,Yoga,2,Beginner
+35,23.8,Hiking,4,Intermediate
+54,32.0,Dancing,2,Intermediate
+44,22.8,Cycling,1,Beginner
+58,25.4,Yoga,3,Beginner
+50,33.9,Running,0,Beginner
+22,24.3,Walking,2,Beginner
+64,17.1,Hiking,0,Beginner
+34,28.6,Hiking,4,Intermediate
+34,26.8,Yoga,1,Beginner
+35,27.4,Cycling,3,Intermediate
+48,21.6,Walking,5,Intermediate
+65,23.7,Swimming,4,Intermediate
+40,30.1,Weight Training,3,Intermediate
+20,24.6,Cycling,4,Advanced
+52,28.9,Walking,3,Intermediate
+24,24.7,Weight Training,4,Intermediate
+52,31.6,Walking,8,Intermediate
+54,29.8,Yoga,3,Beginner
+28,21.0,Cycling,5,Advanced
+46,32.8,Walking,2,Beginner
+31,24.5,Cycling,3,Intermediate
+28,26.6,Yoga,2,Beginner
+37,26.1,Yoga,2,Beginner
+51,23.1,Walking,2,Intermediate
+60,27.1,Weight Training,2,Beginner
+50,26.2,Weight Training,3,Beginner
+30,24.7,Cycling,2,Beginner
+44,18.5,HIIT,4,Advanced
+36,33.1,Running,2,Beginner
+42,21.1,Running,3,Intermediate
+35,20.3,Running,5,Advanced
+19,27.7,Weight Training,1,Beginner
+54,25.7,Dancing,5,Intermediate
+35,21.1,Swimming,4,Intermediate
+28,24.0,Yoga,3,Intermediate
+51,20.7,Running,2,Intermediate
+46,22.6,Hiking,2,Intermediate
+34,23.5,Dancing,3,Intermediate
+57,31.5,Swimming,2,Beginner
+29,19.1,Running,2,Intermediate
+34,26.7,Dancing,2,Intermediate
+47,22.5,Running,4,Intermediate
+36,27.9,Running,1,Beginner
+54,21.2,Hiking,0,Beginner
+21,29.7,Walking,1,Beginner
+31,31.0,Yoga,2,Beginner
+65,20.9,Walking,3,Beginner
+22,25.2,Running,2,Intermediate
+64,24.4,Walking,5,Intermediate
+46,24.1,Yoga,2,Beginner
+55,28.2,Yoga,1,Beginner
+54,25.5,Yoga,5,Intermediate
+40,16.3,Yoga,1,Beginner
+44,33.6,Running,5,Intermediate
+35,20.8,Running,3,Intermediate
+59,21.2,Dancing,5,Intermediate
+53,21.6,Running,2,Intermediate
+44,15.5,HIIT,5,Advanced
+35,23.3,Dancing,9,Advanced
+43,23.2,HIIT,3,Intermediate
+59,24.4,Dancing,3,Beginner
+62,19.7,Walking,4,Intermediate
+23,20.0,Swimming,0,Beginner
+40,27.6,Cycling,2,Beginner
+33,21.3,Yoga,6,Advanced
+55,30.7,Weight Training,0,Beginner
+61,21.3,Running,2,Beginner
+39,23.0,HIIT,4,Advanced
+49,23.0,Running,4,Intermediate
+21,26.0,Walking,7,Advanced
+65,22.0,Swimming,2,Beginner
+27,28.2,Walking,0,Beginner
+51,24.4,Swimming,3,Intermediate
+29,27.2,Swimming,3,Intermediate
+26,20.1,Walking,4,Intermediate
+51,15.5,Walking,2,Beginner
+37,20.4,Running,3,Intermediate
+46,26.1,HIIT,7,Advanced
+64,23.8,Walking,2,Beginner
+19,25.8,Weight Training,2,Intermediate
+55,18.7,HIIT,0,Intermediate
+21,23.0,HIIT,6,Advanced
+41,21.2,Dancing,2,Intermediate
+64,22.3,Cycling,5,Intermediate
+28,25.2,Running,3,Intermediate
+57,27.0,Cycling,6,Intermediate
+61,18.9,Weight Training,2,Beginner
+29,22.9,Swimming,7,Advanced
+34,28.8,Cycling,0,Beginner
+50,30.4,Weight Training,2,Intermediate
+19,26.3,Walking,2,Intermediate
+63,21.9,Walking,1,Beginner
+52,23.4,Running,7,Advanced
+55,18.9,HIIT,2,Intermediate
+31,16.5,Cycling,2,Intermediate
+49,22.1,Dancing,3,Intermediate
+41,22.3,Running,4,Advanced
+28,21.6,Dancing,1,Beginner
+27,22.6,HIIT,2,Intermediate
+27,25.5,Weight Training,1,Beginner
+29,19.0,HIIT,6,Advanced
+59,25.0,Walking,2,Beginner
+40,23.8,Dancing,3,Intermediate
+51,23.1,Walking,6,Intermediate
+28,21.8,Hiking,5,Intermediate
+57,24.0,Walking,2,Beginner
+19,23.6,Yoga,4,Intermediate
+65,27.3,Running,2,Intermediate
+51,35.6,Running,2,Beginner
+28,23.8,Running,5,Advanced
+40,24.1,Hiking,2,Beginner
+33,23.0,Hiking,2,Intermediate
+46,24.1,HIIT,5,Intermediate
+52,17.3,Swimming,0,Beginner
+51,27.5,Weight Training,2,Beginner
+32,21.7,Swimming,0,Beginner
+31,22.2,HIIT,3,Intermediate
+27,18.9,Running,4,Advanced
+35,27.1,Weight Training,4,Intermediate
+24,21.4,HIIT,1,Intermediate
+40,16.9,Walking,3,Intermediate
+35,28.3,Yoga,7,Advanced
+40,28.8,Walking,1,Beginner
+18,23.4,Running,3,Intermediate
+43,18.6,Weight Training,4,Intermediate
+29,29.2,Dancing,4,Intermediate
+62,19.2,Cycling,7,Advanced
+56,20.1,Running,2,Intermediate
+61,19.7,Running,4,Intermediate
+53,23.4,Yoga,0,Beginner
+46,27.4,Running,6,Intermediate
+18,21.7,Weight Training,4,Intermediate
+50,26.2,Running,1,Intermediate
+25,19.2,HIIT,2,Intermediate
+35,25.9,Hiking,5,Intermediate
+23,17.6,Cycling,6,Intermediate
+52,32.8,Running,3,Intermediate
+57,32.5,Yoga,6,Intermediate
+30,15.5,Yoga,3,Beginner
+54,16.9,Hiking,3,Intermediate
+18,27.8,Running,2,Intermediate
+62,27.5,HIIT,1,Intermediate
+48,23.1,Weight Training,3,Intermediate
+59,20.4,Walking,2,Beginner
+32,21.1,Yoga,4,Intermediate
+36,26.4,Running,5,Intermediate
+34,27.2,HIIT,5,Advanced
+33,17.5,HIIT,4,Advanced
+35,26.5,Weight Training,5,Advanced
+52,22.6,Dancing,5,Intermediate
+31,23.6,Running,4,Intermediate
+18,25.0,Walking,1,Beginner
+29,25.1,Walking,2,Beginner
+45,26.1,Weight Training,4,Intermediate
+39,25.5,Running,5,Advanced
+20,32.9,Cycling,3,Intermediate
+62,26.4,Yoga,1,Beginner
+64,22.1,Dancing,4,Intermediate
+52,26.7,Swimming,6,Advanced
+42,29.8,Weight Training,1,Beginner
+23,25.6,Running,1,Intermediate
+61,22.8,Swimming,1,Beginner
+46,34.2,Weight Training,4,Intermediate
+30,26.1,Hiking,6,Intermediate
+41,31.6,Weight Training,4,Intermediate
+22,18.5,HIIT,1,Intermediate
+38,28.0,Dancing,3,Intermediate
+38,24.8,HIIT,2,Advanced
+55,25.4,Running,1,Beginner
+42,25.6,Running,4,Advanced
+30,27.5,Swimming,0,Beginner
+47,30.3,Running,4,Intermediate
+26,29.3,Weight Training,2,Beginner
+62,27.9,Running,1,Beginner
+47,20.2,Walking,2,Beginner
+25,24.4,Hiking,1,Beginner
+48,20.1,Hiking,5,Intermediate
+46,37.4,Cycling,3,Intermediate
+59,32.2,HIIT,1,Intermediate
+58,31.7,Swimming,2,Beginner
+56,18.8,Running,3,Advanced
+64,30.3,Walking,3,Beginner
+34,23.8,Weight Training,3,Intermediate
+29,31.6,Running,3,Intermediate
+21,29.5,Walking,3,Beginner
+63,32.1,Cycling,4,Intermediate
+20,22.8,Hiking,4,Intermediate
+39,33.3,Cycling,3,Intermediate
+30,15.8,Walking,6,Intermediate
+23,18.2,Weight Training,2,Intermediate
+27,22.3,Cycling,1,Beginner
+23,27.7,Dancing,0,Beginner
+33,15.5,Running,3,Intermediate
+30,27.6,HIIT,4,Intermediate
+29,29.0,Dancing,5,Intermediate
+28,24.9,Hiking,2,Intermediate
+48,19.2,Swimming,3,Intermediate
+56,16.0,Running,4,Intermediate
+65,26.7,Walking,5,Intermediate
+40,23.0,Running,1,Intermediate
+31,18.9,Walking,1,Intermediate
+27,17.4,Walking,0,Beginner
+23,26.0,Running,0,Intermediate
+42,22.1,Dancing,2,Beginner
+19,21.5,Yoga,3,Intermediate
+44,32.5,Walking,3,Intermediate
+63,32.9,Running,5,Intermediate
+54,20.7,Weight Training,5,Advanced
+39,30.8,Walking,4,Beginner
+48,25.4,Walking,4,Intermediate
+41,21.9,Running,5,Advanced
+38,26.8,Walking,8,Advanced
+48,23.3,Cycling,2,Beginner
+55,19.4,Walking,3,Beginner
+42,25.6,Hiking,5,Advanced
+18,22.1,Running,1,Intermediate
+42,20.3,Running,0,Intermediate
+56,20.9,HIIT,5,Intermediate
+33,31.2,Yoga,2,Intermediate
+59,25.0,Walking,4,Intermediate
+51,25.4,Walking,2,Beginner
+21,29.9,Running,2,Beginner
+36,23.6,Yoga,1,Intermediate
+22,25.4,Walking,3,Intermediate
+39,25.1,Weight Training,1,Beginner
+52,21.9,Cycling,3,Intermediate
+29,22.7,Swimming,6,Intermediate
+24,29.3,Swimming,5,Intermediate
+45,30.0,Weight Training,3,Intermediate
+54,26.7,Running,2,Beginner
+47,20.4,Weight Training,1,Beginner
+54,17.3,Walking,4,Beginner
+22,28.0,Running,0,Beginner
+62,23.2,Cycling,4,Beginner
+29,26.9,Weight Training,2,Intermediate
+63,21.3,Walking,2,Intermediate
+47,15.5,Weight Training,4,Intermediate
+31,33.6,Swimming,6,Advanced
+28,20.3,Cycling,3,Intermediate
+22,23.1,Walking,5,Advanced
+55,29.7,Walking,2,Beginner
+61,23.5,Swimming,3,Intermediate
+39,26.2,Running,5,Advanced
+18,25.9,HIIT,1,Beginner
+37,19.2,Yoga,3,Beginner
+57,21.2,Walking,2,Beginner
+47,15.6,Cycling,6,Advanced
+45,24.7,Weight Training,3,Beginner
+44,22.9,Weight Training,5,Intermediate
+18,19.9,Weight Training,3,Advanced
+55,19.7,Yoga,1,Beginner
+20,29.1,Cycling,1,Beginner
+64,17.5,Weight Training,2,Intermediate
+27,19.0,Running,4,Advanced
+22,33.5,Walking,4,Beginner
+57,27.3,Running,1,Beginner
+56,26.1,Running,4,Intermediate
+25,19.2,Running,3,Intermediate
+54,25.9,Swimming,4,Intermediate
+57,30.4,Running,8,Intermediate
+36,33.3,Swimming,2,Intermediate
+18,23.5,Yoga,4,Intermediate
+32,25.4,Hiking,1,Beginner
+25,18.7,Hiking,4,Advanced
+63,28.0,Yoga,2,Beginner
+29,27.0,Swimming,4,Advanced
+47,23.6,Weight Training,4,Intermediate
+35,19.9,Walking,2,Beginner
+46,24.8,Cycling,4,Intermediate
+42,22.7,Swimming,7,Intermediate
+56,17.5,HIIT,4,Intermediate
+59,25.1,Swimming,1,Intermediate
+44,22.4,Cycling,4,Beginner
+32,23.2,Cycling,7,Advanced
+60,25.7,Swimming,4,Intermediate
+46,28.8,Weight Training,1,Intermediate
+35,15.5,Weight Training,3,Beginner
+45,25.9,Yoga,3,Intermediate
+63,21.2,Running,2,Beginner
+57,21.2,Cycling,0,Beginner
+50,30.0,HIIT,3,Intermediate
+57,28.6,Weight Training,4,Intermediate
+57,18.9,Running,4,Intermediate
+39,20.4,Running,2,Intermediate
+48,31.5,Cycling,6,Intermediate
+22,27.1,Hiking,1,Beginner
+43,27.9,Walking,3,Beginner
+57,30.0,Yoga,1,Beginner
+61,24.9,HIIT,7,Advanced
+48,26.0,Running,1,Beginner
+52,27.3,Hiking,1,Beginner
+36,20.6,Swimming,1,Intermediate
+40,24.1,Running,3,Intermediate
+23,23.6,HIIT,2,Intermediate
+24,22.3,HIIT,2,Intermediate
+43,28.2,Walking,2,Beginner
+57,27.1,Weight Training,1,Beginner
+48,21.7,Cycling,5,Intermediate
+42,29.9,Weight Training,1,Beginner
+53,23.6,Hiking,5,Intermediate
+51,25.0,Yoga,1,Beginner
+50,25.4,Hiking,7,Advanced
+23,21.0,Walking,5,Intermediate
+25,18.5,Hiking,3,Intermediate
+54,29.6,HIIT,1,Beginner
+34,21.2,Running,4,Intermediate
+42,27.2,Running,1,Intermediate
+27,27.7,Weight Training,3,Intermediate
+30,25.2,Yoga,6,Advanced
+38,22.2,Hiking,3,Intermediate
+35,22.4,Running,2,Intermediate
+48,21.1,Hiking,4,Intermediate
+24,27.1,Running,5,Advanced
+18,25.8,Swimming,5,Intermediate
+63,27.9,Cycling,6,Intermediate
+39,25.9,Walking,2,Beginner
+50,26.5,Yoga,3,Intermediate
+19,27.1,Running,2,Intermediate
+24,23.6,Running,4,Advanced
+38,25.4,Walking,2,Intermediate
+23,25.6,Running,1,Intermediate
+34,23.2,Hiking,1,Intermediate
+52,24.0,Walking,3,Intermediate
+36,24.7,HIIT,6,Intermediate
+37,26.8,Cycling,7,Advanced
+32,27.5,Cycling,3,Beginner
+33,25.5,Dancing,2,Intermediate
+19,16.6,HIIT,4,Intermediate
+31,23.0,Yoga,0,Beginner
+53,17.8,Cycling,5,Intermediate
+34,29.8,HIIT,4,Advanced
+32,21.6,Cycling,7,Advanced
+63,19.5,Cycling,6,Intermediate
+32,22.9,HIIT,5,Advanced
+42,23.3,Hiking,5,Intermediate
+23,18.6,Yoga,2,Intermediate
+45,21.0,Weight Training,8,Advanced
+55,20.2,Weight Training,6,Intermediate
+41,23.5,Cycling,3,Intermediate
+26,22.7,Yoga,3,Intermediate
+42,26.4,Weight Training,4,Intermediate
+41,26.3,Weight Training,5,Intermediate
+62,16.2,Weight Training,2,Beginner
+46,17.6,Weight Training,1,Beginner
+35,20.6,Walking,1,Beginner
+53,24.5,Yoga,5,Intermediate
+18,26.5,Yoga,2,Intermediate
+52,33.7,Running,3,Intermediate
+21,21.7,Running,3,Intermediate
+20,25.6,Walking,2,Intermediate
+32,26.5,Cycling,3,Intermediate
+56,24.0,Hiking,1,Beginner
+63,26.6,Walking,3,Beginner
+33,24.0,Cycling,3,Intermediate
+61,20.5,Weight Training,4,Intermediate
+61,22.5,Dancing,2,Intermediate
+31,27.9,Hiking,2,Intermediate
+27,26.3,Walking,2,Beginner
+36,17.7,Walking,5,Intermediate
+35,24.8,Walking,0,Beginner
+62,26.5,Cycling,1,Beginner
+59,15.5,Walking,1,Beginner
+30,22.1,Cycling,3,Intermediate
+26,27.4,Yoga,4,Intermediate
+53,25.8,Swimming,4,Intermediate
+60,21.7,Cycling,5,Intermediate
+53,25.6,Weight Training,2,Intermediate
+27,27.7,Walking,6,Advanced
+60,22.3,Walking,6,Intermediate
+49,27.6,Swimming,1,Beginner
+58,28.3,Walking,3,Intermediate
+54,23.5,Walking,0,Beginner
+62,26.8,Hiking,4,Beginner
+40,28.4,Swimming,2,Intermediate
+49,22.8,Dancing,4,Intermediate
+65,23.1,Swimming,2,Beginner
+32,22.1,Yoga,3,Intermediate
+29,19.4,Cycling,3,Intermediate
+51,17.8,HIIT,2,Advanced
+45,27.7,Weight Training,4,Intermediate
+23,24.6,Dancing,3,Intermediate
+41,25.3,Running,6,Advanced
+33,24.5,Walking,3,Intermediate
+29,28.3,Cycling,5,Intermediate
+32,24.8,HIIT,2,Intermediate
+65,17.4,Cycling,4,Intermediate
+54,19.6,Running,3,Intermediate
+31,23.3,Yoga,2,Intermediate
+57,32.0,Walking,8,Intermediate
+59,22.5,Cycling,5,Intermediate
+50,22.0,Weight Training,6,Advanced
+38,30.4,HIIT,3,Intermediate
+18,21.8,Cycling,2,Beginner
+55,23.8,Weight Training,4,Intermediate
+60,25.8,Hiking,3,Beginner
+29,23.7,HIIT,5,Intermediate
+40,19.2,HIIT,1,Intermediate
+37,25.3,Walking,4,Intermediate
+61,20.6,Weight Training,0,Beginner
+59,20.8,Running,2,Beginner
+44,23.0,Weight Training,3,Intermediate
+32,26.8,Dancing,4,Beginner
+55,19.5,Cycling,3,Beginner
+47,23.3,Cycling,4,Intermediate
+37,32.7,HIIT,7,Advanced
+48,28.7,Weight Training,4,Intermediate
+20,19.9,Running,5,Advanced
+20,28.0,Weight Training,3,Intermediate
+38,29.1,Walking,2,Beginner
+46,23.8,Walking,3,Intermediate
+39,24.7,Weight Training,3,Intermediate
+49,23.4,Weight Training,4,Intermediate
+50,22.8,HIIT,4,Advanced
+56,25.0,Running,7,Advanced
+40,19.9,Walking,3,Intermediate
+21,30.9,Running,4,Advanced
+22,25.6,Weight Training,2,Intermediate
+63,21.7,Dancing,4,Beginner
+27,25.8,Running,1,Intermediate
+46,26.6,Weight Training,0,Beginner
+48,23.5,Swimming,2,Intermediate
+53,26.4,Yoga,4,Intermediate
+36,28.1,Running,2,Intermediate
+47,23.8,HIIT,2,Beginner
+60,31.5,HIIT,4,Intermediate
+31,27.7,Walking,1,Beginner
+45,21.0,Hiking,4,Intermediate
+52,27.0,Running,3,Intermediate
+64,23.6,Running,2,Beginner
+63,28.0,Hiking,6,Advanced
+19,23.8,Cycling,6,Intermediate
+41,15.5,Dancing,6,Intermediate
+38,22.0,Cycling,0,Beginner
+47,35.1,Yoga,4,Beginner
+65,31.3,Walking,2,Beginner
+65,30.1,Hiking,3,Beginner
+53,23.3,Dancing,3,Intermediate
+20,30.2,Running,2,Intermediate
+65,28.8,Swimming,1,Beginner
+27,20.0,Hiking,2,Intermediate
+64,22.0,Running,1,Beginner
+57,22.0,Running,6,Intermediate
+47,26.1,Cycling,5,Intermediate
+62,19.2,Weight Training,4,Advanced
+43,20.2,Running,3,Intermediate
+50,26.0,Yoga,3,Intermediate
+21,19.1,Swimming,1,Intermediate
+56,23.1,Running,3,Intermediate
+40,20.4,Cycling,2,Intermediate
+37,25.8,Running,3,Intermediate
+63,21.4,Hiking,6,Intermediate
+46,26.2,Dancing,3,Intermediate
+38,32.2,Dancing,6,Intermediate
+49,25.2,Walking,2,Beginner
+19,32.0,Running,4,Intermediate
+23,20.9,Cycling,4,Intermediate
+23,26.4,Running,3,Intermediate
+60,22.9,Swimming,0,Beginner
+54,24.8,HIIT,8,Advanced
+31,27.4,Hiking,3,Beginner
+49,28.9,Yoga,4,Beginner
+28,17.1,Walking,2,Beginner
+57,25.0,HIIT,6,Intermediate
+63,22.5,Walking,2,Beginner
+43,25.1,Running,3,Intermediate
+47,25.5,Weight Training,3,Beginner
+23,29.1,Running,6,Intermediate
+43,28.5,HIIT,2,Intermediate
+20,26.0,Swimming,5,Intermediate
+28,23.8,Walking,4,Beginner
+61,28.8,Dancing,2,Beginner
+52,24.1,Cycling,3,Intermediate
+36,22.5,Dancing,1,Beginner
+34,18.4,Cycling,6,Advanced
+44,23.8,Weight Training,5,Advanced
+33,17.1,Dancing,3,Intermediate
+41,26.6,Cycling,1,Intermediate
+37,23.4,Swimming,4,Intermediate
+39,27.3,Cycling,2,Beginner
+58,16.0,Yoga,5,Intermediate
+28,27.6,Yoga,1,Beginner
+42,24.0,Weight Training,2,Intermediate
+62,24.1,Cycling,1,Beginner
+60,23.3,Cycling,1,Beginner
+54,23.4,Yoga,3,Intermediate
+58,27.9,Running,3,Intermediate
+26,25.1,Weight Training,7,Advanced
+19,28.5,Walking,5,Intermediate
+22,27.9,Walking,3,Intermediate
+27,24.2,Cycling,2,Beginner
+28,23.6,HIIT,0,Intermediate
+48,21.4,Cycling,3,Intermediate
+49,22.3,Weight Training,3,Intermediate
+45,24.8,Swimming,2,Intermediate
+54,23.9,Weight Training,2,Beginner
+38,27.5,Walking,2,Beginner
+32,24.5,Running,2,Beginner
+36,27.6,Yoga,2,Beginner
+49,24.1,Weight Training,2,Intermediate
+51,22.9,Dancing,0,Beginner
+24,30.6,Weight Training,3,Intermediate
+47,24.9,HIIT,5,Intermediate
+41,21.3,Walking,2,Beginner
+35,25.2,Walking,3,Beginner
+61,25.3,Walking,6,Intermediate
+41,34.0,Swimming,5,Intermediate
+45,24.8,Cycling,2,Beginner
+21,20.1,Hiking,3,Beginner
+65,32.1,Dancing,4,Intermediate
+21,28.0,Weight Training,6,Advanced
+32,22.2,Cycling,2,Intermediate
+37,22.4,Walking,0,Beginner
+31,31.6,Dancing,3,Beginner
+44,24.0,Hiking,1,Beginner
+19,29.3,Yoga,2,Beginner
+48,31.5,Running,4,Intermediate
+22,21.0,Walking,6,Intermediate
+63,24.8,Swimming,4,Intermediate
+64,19.7,Yoga,4,Beginner
+25,21.2,Cycling,5,Intermediate
+56,24.0,Swimming,4,Intermediate
+58,37.4,HIIT,2,Beginner
+22,19.0,Yoga,4,Intermediate
+19,31.6,Cycling,3,Intermediate
+53,24.8,Hiking,5,Intermediate
+64,18.7,Yoga,0,Beginner
+54,21.5,Walking,5,Intermediate
+30,23.3,Running,4,Advanced
+36,21.7,Weight Training,2,Intermediate
+37,23.8,Walking,1,Beginner
+19,19.1,Running,3,Intermediate
+53,24.1,Yoga,4,Intermediate
+62,19.4,Weight Training,2,Intermediate
+31,27.7,Weight Training,4,Intermediate
+58,18.3,Dancing,4,Intermediate
+57,29.1,Yoga,2,Beginner
+32,27.6,Weight Training,3,Intermediate
+29,20.4,Dancing,3,Intermediate
+43,29.7,Weight Training,2,Intermediate
+25,28.2,Hiking,2,Intermediate
+24,20.8,HIIT,2,Intermediate
+20,19.0,HIIT,1,Intermediate
+50,21.5,HIIT,6,Advanced
+57,20.9,Running,2,Intermediate
+33,24.2,Running,2,Intermediate
+31,20.9,Walking,3,Intermediate
+22,26.4,Walking,3,Beginner
+37,19.6,Swimming,6,Advanced
+37,31.5,Yoga,5,Intermediate
+55,19.4,HIIT,3,Intermediate
+28,20.3,Walking,3,Intermediate
+36,29.9,Swimming,4,Beginner
+54,24.1,Hiking,4,Intermediate
+62,29.4,Swimming,5,Intermediate
+60,18.8,Walking,2,Beginner
+46,21.9,Walking,1,Intermediate
+60,25.3,HIIT,5,Intermediate
+29,26.9,Hiking,1,Intermediate
+22,24.8,HIIT,4,Intermediate
+29,23.4,Walking,4,Beginner
+19,24.1,Walking,0,Beginner
+25,22.5,Dancing,3,Intermediate
+51,19.3,Yoga,6,Intermediate
+61,25.4,Yoga,5,Intermediate
+41,28.0,Weight Training,4,Intermediate
+64,24.4,Dancing,1,Beginner
+22,20.9,Cycling,2,Beginner
+62,28.7,Walking,3,Beginner
+27,29.9,Cycling,1,Beginner
+48,24.3,Yoga,2,Beginner
+20,25.4,Weight Training,3,Intermediate
+59,26.3,Weight Training,7,Advanced
+32,23.9,Walking,1,Beginner
+31,20.4,Walking,5,Advanced
+60,29.7,Weight Training,5,Intermediate
+24,20.7,Cycling,3,Beginner
+22,23.1,Running,2,Intermediate
+57,25.5,Running,3,Intermediate
+29,22.4,Walking,4,Intermediate
+42,21.4,Dancing,5,Intermediate
+58,23.3,Cycling,2,Beginner
+41,22.0,Walking,1,Beginner
+47,23.4,Walking,4,Intermediate
+58,23.6,Weight Training,7,Advanced
+39,22.2,Running,4,Advanced
+47,26.8,Walking,2,Beginner
+59,28.2,Hiking,3,Intermediate
+52,23.8,Yoga,0,Beginner
+27,26.8,Weight Training,5,Advanced
+34,24.3,Running,6,Advanced
+22,24.1,Swimming,4,Intermediate
+61,26.0,Running,2,Beginner
+45,29.1,Running,2,Intermediate
+34,27.1,Walking,4,Beginner
+53,21.8,Running,0,Beginner
+24,20.7,Hiking,1,Beginner
+52,33.9,Weight Training,5,Intermediate
+57,24.3,HIIT,7,Advanced
+47,23.1,Weight Training,1,Beginner
+25,23.7,Yoga,1,Intermediate
+51,22.5,Running,4,Beginner
+25,27.4,Walking,4,Beginner
+63,21.6,Running,2,Intermediate
+62,23.0,Running,4,Intermediate
+47,22.3,Walking,5,Intermediate
+41,19.0,Dancing,0,Intermediate
+49,21.4,Walking,3,Beginner
+24,20.3,Swimming,1,Intermediate
+35,15.5,HIIT,4,Intermediate
+26,32.2,HIIT,1,Beginner
+20,24.1,Cycling,5,Intermediate
+57,23.1,Weight Training,3,Beginner
+37,26.3,Walking,5,Intermediate
+34,31.2,HIIT,1,Intermediate
+30,26.2,Dancing,1,Beginner
+30,20.4,Walking,5,Intermediate
+50,32.2,Swimming,6,Intermediate
+51,25.0,Weight Training,2,Beginner
+38,21.7,HIIT,3,Intermediate
+41,24.8,Cycling,6,Advanced
+63,21.0,Weight Training,3,Intermediate
+52,26.9,Walking,3,Beginner
+46,20.4,Walking,2,Beginner
+65,29.3,Yoga,8,Intermediate
+43,16.3,Walking,3,Beginner
+30,23.9,Weight Training,5,Intermediate
+43,21.7,Walking,2,Intermediate
+48,21.1,Weight Training,5,Advanced
+30,15.5,Dancing,2,Intermediate
+27,22.1,Dancing,3,Intermediate
+50,24.0,Walking,5,Beginner
+39,29.1,Hiking,5,Intermediate
+27,30.2,Yoga,7,Intermediate
+57,27.3,Weight Training,1,Beginner
+58,26.5,Weight Training,0,Beginner
+65,20.4,Cycling,1,Beginner
+61,22.7,Running,2,Intermediate
+28,31.9,HIIT,3,Intermediate
+63,27.2,Cycling,4,Intermediate
+51,24.4,Weight Training,2,Intermediate
+57,28.8,Cycling,2,Beginner
+23,26.0,Running,2,Intermediate
+22,24.6,Running,3,Intermediate
+64,24.4,Walking,3,Beginner
+61,21.1,Cycling,5,Intermediate
+52,28.9,Walking,9,Advanced
+51,26.6,Yoga,2,Beginner
+63,30.0,Cycling,1,Beginner
+65,25.6,Walking,3,Intermediate
+64,29.5,Walking,3,Beginner
+35,15.7,Running,2,Intermediate
+23,20.1,Weight Training,2,Intermediate
+57,21.1,Running,3,Intermediate
+30,24.0,Yoga,6,Advanced
+64,19.6,Yoga,3,Beginner
+65,19.4,HIIT,1,Beginner
+36,20.9,Running,8,Advanced
+57,22.3,Swimming,4,Beginner
+31,35.2,Weight Training,2,Beginner
+29,24.2,Weight Training,7,Advanced
+51,22.3,Dancing,4,Intermediate
+29,23.0,Dancing,3,Intermediate
+53,28.7,Dancing,5,Intermediate
+49,26.3,Yoga,3,Beginner
+36,19.3,Hiking,5,Intermediate
+39,20.8,Cycling,2,Beginner
+60,19.9,Weight Training,6,Advanced
+64,19.3,Walking,3,Beginner
+44,23.4,Hiking,4,Intermediate
+33,23.4,HIIT,6,Advanced
+60,22.5,HIIT,4,Intermediate
+61,19.5,Cycling,4,Intermediate
+35,18.0,Swimming,2,Beginner
+30,26.3,Swimming,4,Intermediate
+31,26.0,Dancing,2,Beginner
+34,21.9,Weight Training,4,Intermediate
+60,32.6,Running,3,Intermediate
+23,27.7,Walking,4,Intermediate
+35,22.3,Weight Training,1,Intermediate
+22,23.9,Swimming,3,Intermediate
+63,29.8,Weight Training,4,Intermediate
+44,23.8,Running,2,Intermediate
+60,32.3,Cycling,4,Intermediate
+38,25.0,HIIT,4,Advanced
+34,29.4,Walking,4,Beginner
+35,19.0,Running,7,Advanced
+28,26.2,Weight Training,2,Intermediate
+20,30.6,Weight Training,4,Intermediate
+45,26.0,Running,2,Intermediate
+20,22.9,Swimming,5,Intermediate
+56,27.5,Hiking,1,Beginner
+33,22.8,Running,3,Intermediate
+29,23.3,Yoga,4,Intermediate
+56,24.5,Running,1,Beginner
+47,24.4,Walking,8,Intermediate
+60,34.1,Walking,3,Beginner
+23,23.6,Yoga,4,Intermediate
+22,23.3,Dancing,8,Advanced
+48,23.6,Running,0,Beginner
+39,27.9,Running,4,Advanced
+23,18.3,Walking,1,Beginner
+33,31.3,Cycling,6,Advanced
+60,21.1,Swimming,4,Intermediate
+32,24.7,Yoga,7,Advanced
+35,25.6,Dancing,1,Beginner
+53,27.2,Walking,3,Intermediate
+34,20.9,Walking,2,Intermediate
+63,15.5,Hiking,5,Intermediate
+38,27.7,Yoga,2,Beginner
+36,23.4,Weight Training,2,Intermediate
+30,16.9,Weight Training,4,Intermediate
+53,31.9,Yoga,4,Intermediate
+55,20.5,Cycling,4,Intermediate
+55,20.2,Running,2,Intermediate
+20,25.9,Yoga,2,Beginner
+64,26.1,Yoga,3,Beginner
+41,25.7,Yoga,1,Beginner
+46,22.4,Walking,4,Intermediate
+19,18.9,Weight Training,1,Beginner
+61,17.5,Weight Training,2,Beginner
+33,26.3,Running,3,Intermediate
+40,22.1,Weight Training,1,Intermediate
+45,21.7,Cycling,3,Intermediate
+54,26.2,Cycling,1,Beginner
+31,21.4,Cycling,5,Advanced
+37,20.6,Running,2,Intermediate
+27,21.9,Yoga,4,Intermediate
+45,21.3,Walking,5,Advanced
+58,26.2,Walking,3,Beginner
+29,20.1,Walking,3,Intermediate
+55,31.5,Swimming,1,Beginner
+35,17.0,Cycling,5,Advanced
+50,30.4,Running,3,Intermediate
+59,27.5,Cycling,4,Intermediate
+24,21.4,Running,4,Intermediate
+40,23.4,Walking,4,Beginner
+60,25.9,Weight Training,5,Intermediate
+49,29.0,Weight Training,5,Intermediate
+35,24.9,Running,2,Intermediate
+37,26.0,Swimming,3,Intermediate
+24,29.5,Running,0,Beginner
+40,26.0,Running,3,Intermediate
+46,23.0,Swimming,3,Intermediate
+27,24.7,Walking,4,Intermediate
+60,30.4,Yoga,4,Intermediate
+24,26.2,Yoga,2,Beginner
+28,29.6,Yoga,4,Intermediate
+65,28.2,Walking,3,Beginner
+64,26.1,Yoga,4,Intermediate
+20,27.1,HIIT,4,Intermediate
+22,19.6,Weight Training,1,Beginner
+49,26.3,Cycling,3,Beginner
+43,15.5,Cycling,4,Intermediate
+24,26.2,Weight Training,6,Advanced
+59,26.4,Cycling,1,Intermediate
+32,21.2,HIIT,3,Intermediate
+42,21.4,Swimming,5,Intermediate
+38,24.3,Walking,4,Intermediate
+30,26.6,Weight Training,5,Advanced
+43,26.1,Yoga,0,Beginner
+49,26.5,Walking,3,Beginner
+56,20.9,Swimming,3,Beginner
+62,21.6,Weight Training,4,Intermediate
+59,21.0,Running,4,Intermediate
+19,20.0,Running,1,Intermediate
+39,19.4,Cycling,2,Beginner
+35,36.0,Walking,4,Beginner
+36,29.1,Walking,4,Intermediate
+38,24.4,Running,4,Advanced
+62,24.3,Walking,3,Beginner
+39,20.4,Weight Training,1,Beginner
+26,30.6,Walking,5,Intermediate
+50,30.8,Walking,2,Beginner
+24,32.2,Weight Training,2,Beginner
+37,19.1,Cycling,3,Intermediate
+27,28.9,Cycling,9,Advanced
+40,18.4,Cycling,5,Advanced
+61,28.3,Running,3,Beginner
+60,24.4,Dancing,1,Beginner
+33,30.7,Yoga,6,Intermediate
+53,20.8,Cycling,4,Intermediate
+21,26.2,Cycling,4,Intermediate
+28,24.7,Weight Training,7,Advanced
+47,26.1,Weight Training,5,Intermediate
+26,23.9,Weight Training,3,Intermediate
+56,19.3,Running,5,Advanced
+49,27.0,Swimming,3,Intermediate
+24,30.1,Swimming,1,Intermediate
+24,20.1,Cycling,3,Advanced
+65,26.6,Weight Training,4,Intermediate
+25,26.5,Weight Training,10,Advanced
+58,23.8,Swimming,5,Intermediate
+65,27.8,Yoga,3,Beginner
+38,22.5,Running,3,Intermediate
+42,22.5,Weight Training,1,Intermediate
+24,29.5,Dancing,1,Beginner
+29,33.2,HIIT,2,Beginner
+30,30.1,Running,3,Intermediate
+63,29.3,Weight Training,4,Intermediate
+55,29.7,Walking,4,Intermediate
+39,31.6,Running,0,Beginner
+46,32.5,Swimming,3,Intermediate
+42,30.5,Dancing,3,Intermediate
+48,27.8,HIIT,4,Intermediate
+48,21.9,Yoga,5,Intermediate
+49,24.4,Walking,4,Intermediate
+23,26.7,HIIT,3,Intermediate
+45,28.5,Hiking,1,Beginner
+33,24.9,Hiking,3,Intermediate
+30,26.7,Cycling,5,Intermediate
+21,30.1,Weight Training,3,Intermediate
+60,24.1,Yoga,4,Intermediate
+36,18.9,Weight Training,6,Advanced
+65,19.0,Cycling,1,Beginner
+20,27.0,Cycling,5,Intermediate
+29,29.5,Cycling,3,Intermediate
+60,31.1,Weight Training,2,Beginner
+56,22.1,Walking,2,Beginner
+22,31.5,Yoga,5,Intermediate
+26,32.1,Yoga,4,Intermediate
+19,16.3,Yoga,0,Beginner
+56,17.4,Weight Training,6,Intermediate
+42,20.5,Yoga,3,Intermediate
+36,27.9,Weight Training,3,Intermediate
+60,24.1,Cycling,2,Beginner
+27,16.9,Running,1,Intermediate
+51,21.2,Weight Training,3,Intermediate
+40,22.4,Hiking,3,Intermediate
+21,29.2,HIIT,4,Intermediate
+41,28.9,Walking,4,Intermediate
+63,23.7,Swimming,2,Intermediate
+61,28.9,Running,2,Beginner
+23,17.5,Weight Training,2,Intermediate
+30,15.5,Weight Training,2,Beginner
+20,27.6,Weight Training,1,Beginner
+38,25.4,Walking,4,Intermediate
+29,28.4,HIIT,2,Intermediate
+46,30.0,HIIT,2,Intermediate
+35,31.9,Weight Training,3,Intermediate
+30,18.1,Dancing,2,Beginner
+33,23.5,Cycling,3,Beginner
+46,23.2,Weight Training,4,Intermediate
+48,15.5,Walking,4,Beginner
+38,33.2,Cycling,3,Intermediate
+25,25.7,Dancing,1,Beginner
+44,27.2,Weight Training,4,Intermediate
+50,27.8,Weight Training,2,Beginner
+25,15.5,Weight Training,5,Intermediate
+22,23.0,Walking,3,Beginner
+19,20.3,Hiking,5,Advanced
+56,24.2,Weight Training,5,Intermediate
+54,23.8,HIIT,2,Intermediate
+20,26.4,Dancing,4,Advanced
+57,17.9,Walking,5,Intermediate
+29,28.8,HIIT,2,Intermediate
+60,22.0,Running,1,Beginner
+25,15.5,Dancing,1,Intermediate
+41,19.6,Running,2,Intermediate
+56,21.2,Weight Training,3,Intermediate
+21,27.0,Yoga,3,Beginner
+32,26.3,Weight Training,4,Intermediate
+23,28.5,HIIT,3,Intermediate
+64,24.5,Yoga,1,Beginner
+48,24.6,HIIT,6,Advanced
+52,28.7,Yoga,4,Intermediate
+50,23.9,Weight Training,1,Beginner
+21,24.3,HIIT,2,Intermediate
+57,29.5,Weight Training,2,Beginner
+30,23.7,Yoga,0,Beginner
+49,25.7,Running,2,Intermediate
+23,19.7,Running,4,Intermediate
+32,22.9,Running,3,Beginner
+19,25.4,Yoga,5,Intermediate
+52,22.7,Yoga,3,Beginner
+31,24.4,Walking,0,Beginner
+19,21.3,Swimming,2,Intermediate
+65,31.7,Dancing,1,Beginner
+49,29.5,Swimming,5,Intermediate
+46,30.4,Weight Training,4,Advanced
+58,24.0,Cycling,3,Intermediate
+60,19.6,Walking,2,Beginner
+30,18.8,Walking,4,Intermediate
+47,24.8,Running,3,Intermediate
+61,25.4,Walking,3,Intermediate
+52,21.3,Swimming,4,Advanced
+39,22.7,Yoga,3,Beginner
+62,25.1,Hiking,5,Intermediate
+39,28.1,Dancing,4,Advanced
+33,27.4,Cycling,4,Intermediate
+57,29.6,Running,1,Intermediate
+56,19.5,Walking,5,Intermediate
+36,37.9,Walking,2,Beginner
+64,22.1,HIIT,1,Beginner
+36,20.7,Running,2,Intermediate
+43,18.5,Running,1,Intermediate
+52,21.9,Walking,1,Beginner
+62,27.5,HIIT,7,Advanced
+22,26.5,Cycling,5,Intermediate
+48,29.7,Swimming,5,Advanced
+18,27.8,Hiking,6,Advanced
+56,20.6,Hiking,4,Intermediate
+38,19.7,Swimming,3,Intermediate
+48,25.6,Swimming,7,Advanced
+47,18.9,Cycling,0,Beginner
+60,20.7,Weight Training,6,Advanced
+25,25.1,Running,3,Intermediate
+22,28.4,Walking,2,Beginner
+55,32.1,Running,3,Beginner
+49,21.8,Running,2,Intermediate
+20,17.9,Walking,3,Intermediate
+24,20.8,Cycling,7,Advanced
+31,27.9,Weight Training,4,Intermediate
+41,31.8,Weight Training,2,Intermediate
+20,22.4,Swimming,4,Intermediate
+36,27.1,Dancing,8,Intermediate
+63,27.7,Hiking,4,Intermediate
+59,20.0,Running,7,Advanced
+18,29.3,Cycling,5,Intermediate
+59,22.4,Yoga,1,Beginner
+36,31.1,Running,0,Beginner
+57,19.3,Yoga,4,Intermediate
+24,21.4,Cycling,3,Intermediate
+62,25.6,Running,2,Beginner
+49,32.6,Cycling,2,Intermediate
+43,23.2,Walking,2,Beginner
+63,21.1,Dancing,5,Intermediate
+32,29.7,Dancing,3,Beginner
+50,20.0,Yoga,6,Intermediate
+43,21.3,Weight Training,6,Advanced
+47,22.1,Swimming,0,Beginner
+56,27.7,Yoga,4,Intermediate
+58,30.0,Dancing,2,Beginner
+26,25.1,Swimming,4,Intermediate
+31,29.7,Hiking,4,Intermediate
+51,20.8,Yoga,3,Intermediate
+30,26.5,Walking,4,Intermediate
+31,24.5,Yoga,1,Beginner
+30,19.1,Walking,7,Intermediate
+58,19.4,Running,3,Intermediate
+57,21.6,Weight Training,2,Intermediate
+33,28.4,Cycling,4,Intermediate
+37,17.0,Weight Training,3,Intermediate
+46,23.7,Yoga,1,Intermediate
+43,18.6,Swimming,3,Intermediate
+22,29.7,Cycling,4,Intermediate
+19,33.8,Weight Training,1,Intermediate
+26,23.6,Walking,2,Beginner
+28,31.3,Walking,3,Intermediate
+30,19.6,Running,3,Intermediate
+37,36.2,Dancing,3,Beginner
+28,25.0,Yoga,2,Intermediate
+21,25.9,Walking,6,Intermediate
+30,28.0,Running,7,Advanced
+52,20.6,Running,3,Intermediate
+36,27.9,Running,5,Advanced
+47,22.8,Yoga,3,Intermediate
+50,21.0,Yoga,6,Advanced
+28,20.9,Weight Training,0,Beginner
+40,30.9,Hiking,5,Beginner
+33,18.9,Walking,3,Intermediate
+60,28.0,Yoga,3,Beginner
+33,31.0,Running,4,Intermediate
+51,25.2,Walking,6,Intermediate
+39,23.7,Running,2,Intermediate
+28,27.2,Cycling,3,Intermediate
+59,22.6,Cycling,0,Beginner
+37,19.7,HIIT,1,Intermediate
+46,25.9,Dancing,3,Intermediate
+41,27.1,HIIT,3,Advanced
+63,31.2,Dancing,2,Beginner
+35,27.5,Walking,4,Intermediate
+29,20.8,Yoga,5,Intermediate
+43,19.7,Dancing,0,Beginner
+24,24.1,Walking,4,Intermediate
+41,25.6,Cycling,4,Intermediate
+49,27.5,Hiking,3,Beginner
+48,22.0,Weight Training,3,Intermediate
+65,27.3,Cycling,4,Intermediate
+18,28.1,Walking,2,Beginner
+46,28.0,Walking,4,Intermediate
+34,19.2,Running,3,Intermediate
+42,24.9,Running,2,Beginner
+44,27.4,Cycling,1,Beginner
+51,24.6,Cycling,2,Beginner
+51,26.2,Cycling,3,Intermediate
+56,22.4,Walking,2,Beginner
+48,27.9,Weight Training,5,Intermediate
+43,27.2,Cycling,5,Intermediate
+41,22.6,Walking,5,Intermediate
+28,25.0,Swimming,8,Advanced
+42,21.8,Hiking,4,Intermediate
+42,21.1,Yoga,3,Intermediate
+25,25.0,Running,2,Intermediate
+34,24.2,Dancing,4,Intermediate
+60,22.9,Dancing,3,Beginner
+28,26.2,Weight Training,4,Intermediate
+31,25.5,Walking,1,Beginner
+34,30.2,Running,3,Beginner
+32,27.0,Cycling,3,Intermediate
+60,26.6,Swimming,3,Intermediate
+44,26.1,Swimming,4,Intermediate
+36,20.6,HIIT,2,Intermediate
+59,24.7,Running,3,Intermediate
+39,21.1,Yoga,2,Beginner
+48,21.5,Yoga,7,Advanced
+44,25.6,Walking,4,Intermediate
+64,26.0,Swimming,0,Beginner
+42,25.3,Yoga,3,Beginner
+49,24.0,Swimming,1,Intermediate
+18,23.1,Walking,4,Intermediate
+25,27.4,Weight Training,3,Intermediate
+31,25.4,Swimming,4,Intermediate
+65,26.6,Walking,1,Beginner
+41,23.5,Running,2,Intermediate
+47,24.7,HIIT,4,Intermediate
+51,28.4,Walking,6,Intermediate
+50,25.2,Hiking,2,Intermediate
+42,24.4,Running,1,Beginner
+40,28.0,Walking,0,Beginner
+22,21.1,Walking,6,Advanced
+24,27.1,Running,1,Intermediate
+44,33.2,HIIT,7,Advanced
+29,21.4,Hiking,3,Intermediate
+44,27.3,Walking,3,Beginner
+31,18.7,Walking,2,Intermediate
+43,22.8,Hiking,5,Advanced
+54,19.8,Yoga,5,Intermediate
+18,19.6,Swimming,0,Intermediate
+22,21.5,Cycling,2,Beginner
+39,17.9,Running,6,Advanced
+63,20.0,Running,5,Intermediate
+21,24.5,Weight Training,2,Intermediate
+59,25.4,Yoga,4,Intermediate
+50,25.0,Running,4,Intermediate
+59,22.0,Walking,1,Beginner
+46,25.8,Cycling,3,Intermediate
+43,24.1,Yoga,2,Beginner
+62,23.9,Running,5,Intermediate
+59,32.8,Weight Training,4,Intermediate
+19,25.2,Weight Training,2,Intermediate
+61,31.8,Yoga,4,Beginner
+41,28.9,Running,1,Intermediate
+56,24.4,Weight Training,5,Intermediate
+34,19.3,Running,3,Intermediate
+30,21.7,Walking,3,Intermediate
+27,18.6,Cycling,1,Beginner
+43,21.2,HIIT,2,Beginner
+65,22.9,Cycling,3,Intermediate
+52,21.5,Walking,6,Intermediate
+39,26.3,Cycling,2,Intermediate
+57,22.8,Cycling,3,Intermediate
+40,19.3,Weight Training,2,Advanced
+35,28.5,Hiking,3,Intermediate
+39,27.6,Walking,1,Beginner
+23,21.4,Hiking,2,Beginner
+64,21.7,Cycling,0,Beginner
+61,29.7,Weight Training,3,Intermediate
+33,25.9,Yoga,0,Beginner
+62,21.4,HIIT,3,Intermediate
+64,26.4,Swimming,1,Beginner
+32,32.0,Walking,3,Intermediate
+65,26.5,Dancing,1,Beginner
+62,19.3,Swimming,1,Beginner
+48,21.1,Weight Training,7,Intermediate
+42,21.1,HIIT,8,Advanced
+26,30.1,HIIT,1,Intermediate
+53,21.0,Cycling,2,Beginner
+62,22.5,Cycling,6,Intermediate
+48,23.3,Dancing,1,Beginner
+23,23.4,Weight Training,3,Intermediate
+24,28.2,Walking,3,Intermediate
+43,23.5,Hiking,4,Intermediate
+42,23.3,Hiking,4,Intermediate
+34,21.0,Swimming,3,Intermediate
+26,26.4,Running,2,Intermediate
+31,29.3,Yoga,2,Intermediate
+43,24.0,HIIT,5,Advanced
+63,20.8,Dancing,2,Beginner
+60,26.5,Swimming,5,Intermediate
+33,23.5,Walking,4,Intermediate
+64,17.3,Yoga,4,Intermediate
+27,31.7,Cycling,6,Advanced
+30,23.7,Walking,1,Beginner
+41,23.3,Cycling,5,Intermediate
+37,32.7,Dancing,1,Beginner
+50,26.5,Yoga,2,Beginner
+53,16.4,HIIT,1,Beginner
+27,23.6,Cycling,0,Beginner
+34,25.8,Walking,1,Beginner
+59,19.2,Yoga,1,Beginner
+38,28.7,Walking,5,Intermediate
+29,17.1,Walking,5,Intermediate
+41,26.9,Yoga,2,Beginner
+37,22.4,Swimming,3,Intermediate
+34,19.2,Running,3,Intermediate
+55,17.8,Swimming,1,Beginner
+52,34.5,Running,2,Beginner
+62,26.1,Cycling,2,Beginner
+33,33.8,Weight Training,4,Intermediate
+55,29.1,Hiking,3,Beginner
+54,19.5,Dancing,5,Intermediate
+20,27.3,Running,1,Beginner
+60,31.9,Walking,2,Beginner
+40,24.1,Dancing,1,Beginner
+53,25.2,Walking,4,Intermediate
+56,22.7,Walking,3,Intermediate
+60,27.0,Hiking,1,Beginner
+55,27.4,Running,5,Advanced
+39,29.4,Running,2,Intermediate
+52,24.3,Yoga,4,Intermediate
+41,25.0,Swimming,7,Advanced
+61,30.1,Cycling,3,Beginner
+32,23.0,Dancing,2,Intermediate
+64,19.8,Dancing,2,Beginner
+46,20.8,Dancing,2,Intermediate
+33,20.6,Weight Training,1,Intermediate
+34,27.2,HIIT,3,Intermediate
+36,17.7,Cycling,5,Advanced
+25,23.3,HIIT,0,Intermediate
+42,22.4,Running,1,Intermediate
+33,17.1,Running,2,Intermediate
+65,25.4,Walking,2,Beginner
+56,25.9,Walking,2,Beginner
+30,20.8,Hiking,3,Intermediate
+64,28.9,Cycling,0,Beginner
+32,22.7,Dancing,4,Intermediate
+34,28.4,Cycling,2,Intermediate
+33,22.6,Cycling,1,Beginner
+61,19.3,Swimming,6,Intermediate
+21,18.4,Swimming,5,Intermediate
+58,19.0,Cycling,3,Beginner
+18,29.0,Dancing,5,Intermediate
+25,21.0,Cycling,4,Advanced
+24,27.2,Yoga,4,Intermediate
+62,22.8,Yoga,7,Intermediate
+51,24.5,Dancing,3,Beginner
+24,30.8,Swimming,6,Advanced
+58,22.6,Walking,4,Beginner
+29,22.6,Weight Training,4,Intermediate
+52,24.1,Walking,1,Beginner
+50,29.4,Running,2,Intermediate
+30,18.3,HIIT,5,Advanced
+63,24.4,Walking,4,Intermediate
+37,29.3,Walking,4,Beginner
+65,19.3,Cycling,3,Beginner
+56,32.0,Walking,4,Beginner
+62,25.3,Running,5,Intermediate
+39,19.7,Running,2,Beginner
+40,15.5,Dancing,2,Intermediate
+44,23.7,Swimming,2,Beginner
+34,26.1,Swimming,4,Intermediate
+21,19.6,Cycling,9,Advanced
+54,21.9,Dancing,3,Intermediate
+57,21.3,Swimming,8,Advanced
+59,28.6,Walking,3,Beginner
+41,17.4,Walking,4,Beginner
+47,24.6,Weight Training,1,Beginner
+32,18.4,Yoga,6,Intermediate
+59,27.1,HIIT,3,Intermediate
+28,21.2,Swimming,5,Advanced
+42,22.6,Weight Training,2,Intermediate
+52,25.4,Cycling,4,Intermediate
+27,23.3,Hiking,3,Intermediate
+24,25.8,Walking,1,Beginner
+50,25.4,Running,3,Intermediate
+40,19.1,Yoga,5,Intermediate
+28,27.9,Weight Training,5,Advanced
+25,19.0,Running,2,Intermediate
+35,27.8,Cycling,1,Intermediate
+38,24.0,Yoga,2,Beginner
+46,20.7,Running,3,Intermediate
+63,28.5,Yoga,5,Beginner
+25,27.5,Cycling,3,Intermediate
+20,22.1,Running,2,Intermediate
+40,23.1,Cycling,4,Intermediate
+24,21.9,Dancing,3,Intermediate
+50,22.9,Walking,8,Advanced
+32,18.5,Dancing,6,Advanced
+46,28.8,Weight Training,4,Advanced
+41,33.4,Walking,3,Beginner
+35,22.0,Running,4,Intermediate
+43,21.3,Walking,1,Beginner
+65,23.2,HIIT,4,Advanced
+49,25.1,Yoga,3,Beginner
+41,25.1,Weight Training,1,Beginner
+32,24.0,Hiking,2,Beginner
+28,19.9,Running,3,Intermediate
+58,24.9,Walking,3,Beginner
+43,25.1,Hiking,3,Intermediate
+54,16.9,Running,2,Beginner
+20,20.5,Walking,3,Intermediate
+32,23.5,Walking,1,Beginner
+29,23.1,Cycling,9,Advanced
+42,24.4,Running,2,Intermediate
+56,21.9,Walking,4,Intermediate
+49,27.1,Yoga,2,Beginner
+61,25.8,Cycling,1,Beginner
+39,20.8,Yoga,10,Advanced
+26,29.3,Swimming,2,Beginner
+64,18.2,Hiking,3,Beginner
+38,21.4,Walking,1,Beginner
+52,23.0,Weight Training,0,Beginner
+64,29.1,Weight Training,5,Advanced
+35,33.3,Weight Training,4,Intermediate
+22,23.3,Dancing,5,Intermediate
+37,26.7,Dancing,3,Beginner
+33,28.0,Dancing,2,Intermediate
+39,22.6,Walking,5,Intermediate
+30,26.0,Yoga,0,Beginner
+21,23.0,Yoga,2,Intermediate
+21,25.8,Swimming,3,Intermediate
+56,29.4,Yoga,4,Intermediate
+19,27.3,HIIT,3,Intermediate
+50,23.4,Swimming,0,Beginner
+24,29.4,Swimming,3,Intermediate
+25,37.7,Walking,1,Beginner
+57,18.1,Walking,1,Beginner
+61,21.1,Running,2,Intermediate
+52,27.2,Dancing,1,Beginner
+18,31.1,Swimming,3,Intermediate
+38,35.0,Cycling,5,Intermediate
+32,19.3,Cycling,5,Intermediate
+43,27.3,Cycling,6,Intermediate
+40,19.2,Weight Training,9,Advanced
+63,26.0,Walking,2,Beginner
+65,23.2,Walking,6,Beginner
+60,29.9,Running,2,Intermediate
+55,22.4,Dancing,3,Intermediate
+30,25.1,Weight Training,6,Advanced
+40,24.2,HIIT,4,Intermediate
+42,23.7,Walking,1,Beginner
+57,18.4,HIIT,1,Intermediate
+22,29.3,HIIT,4,Intermediate
+33,28.9,Yoga,5,Intermediate
+22,28.0,Walking,1,Beginner
+42,25.8,Yoga,3,Intermediate
+36,25.1,HIIT,4,Advanced
+38,26.1,Walking,2,Beginner
+22,27.0,Walking,6,Intermediate
+54,34.4,Swimming,1,Beginner
+31,20.2,Weight Training,4,Advanced
+37,21.3,Yoga,4,Intermediate
+24,30.3,Walking,3,Beginner
+33,28.5,Running,4,Advanced
+59,23.6,Cycling,4,Intermediate
+27,25.0,Weight Training,4,Advanced
+55,20.1,Weight Training,2,Intermediate
+23,31.9,Running,2,Beginner
+63,22.5,Walking,1,Beginner
+36,23.1,Weight Training,3,Intermediate
+21,21.8,Running,3,Intermediate
+18,20.8,Dancing,5,Intermediate
+56,30.1,Weight Training,3,Intermediate
+61,28.7,Running,6,Advanced
+40,21.3,Swimming,2,Intermediate
+32,27.5,Cycling,1,Beginner
+22,15.5,Hiking,2,Intermediate
+32,23.8,Dancing,6,Advanced
+26,24.4,Dancing,2,Intermediate
+50,22.8,Walking,5,Intermediate
+43,23.5,HIIT,6,Advanced
+28,26.1,Yoga,2,Intermediate
+32,25.3,Weight Training,0,Beginner
+60,25.0,Running,1,Beginner
+38,27.7,Walking,3,Beginner
+35,26.7,Running,5,Advanced
+27,22.0,Running,5,Advanced
+24,26.3,Weight Training,1,Intermediate
+54,28.9,Walking,1,Beginner
+29,23.8,Walking,1,Beginner
+52,21.9,Running,1,Beginner
+36,23.6,Weight Training,4,Advanced
+24,27.6,Cycling,4,Intermediate
+47,32.6,Cycling,2,Beginner
+49,31.0,Cycling,6,Intermediate
+20,25.7,Cycling,2,Intermediate
+41,27.3,Running,1,Beginner
+45,27.1,Cycling,3,Intermediate
+51,27.1,Weight Training,5,Intermediate
+19,18.5,Weight Training,3,Intermediate
+19,22.7,Walking,2,Beginner
+18,20.1,Swimming,3,Intermediate
+30,21.4,Walking,2,Beginner
+31,26.9,Running,5,Intermediate
+41,19.8,Cycling,2,Intermediate
+28,28.6,Weight Training,3,Intermediate
+21,29.6,Cycling,1,Intermediate
+48,19.5,Swimming,2,Intermediate
+27,25.0,Running,3,Intermediate
+25,21.2,Cycling,3,Intermediate
+28,27.1,Dancing,1,Beginner
+43,25.0,Cycling,4,Intermediate
+34,28.3,HIIT,2,Intermediate
+58,19.8,Swimming,3,Intermediate
+58,25.7,HIIT,4,Intermediate
+51,25.2,HIIT,1,Intermediate
+21,26.7,Walking,1,Beginner
+29,25.8,Weight Training,6,Advanced
+22,20.8,Running,3,Intermediate
+35,25.9,Weight Training,2,Intermediate
+59,22.9,HIIT,2,Intermediate
+65,16.1,Weight Training,2,Intermediate
+35,28.6,Hiking,6,Intermediate
+35,23.6,Walking,2,Beginner
+26,26.8,Weight Training,2,Intermediate
+38,27.9,Swimming,4,Intermediate
+18,25.6,Weight Training,4,Intermediate
+54,26.4,Running,4,Intermediate
+20,21.8,Running,0,Beginner
+45,31.5,Yoga,0,Beginner
+53,26.0,Walking,2,Intermediate
+53,31.7,Yoga,2,Beginner
+22,19.4,Walking,2,Beginner
+36,25.6,HIIT,3,Intermediate
+42,28.1,Weight Training,1,Intermediate
+20,23.9,Dancing,2,Intermediate
+38,24.4,HIIT,2,Intermediate
+42,15.7,HIIT,2,Beginner
+37,25.1,Dancing,2,Intermediate
+49,20.4,Swimming,2,Intermediate
+27,22.0,Dancing,1,Beginner
+44,19.6,Walking,1,Beginner
+24,23.1,Yoga,6,Advanced
+30,18.7,Weight Training,6,Advanced
+60,29.0,Walking,1,Beginner
+40,21.2,Running,2,Intermediate
+31,31.5,Weight Training,5,Advanced
+60,15.5,Yoga,2,Beginner
+35,26.5,Cycling,4,Intermediate
+55,25.6,Cycling,2,Beginner
+41,20.2,Swimming,6,Intermediate
+23,36.4,Hiking,1,Beginner
+47,15.5,HIIT,5,Intermediate
+39,25.6,Cycling,1,Beginner
+64,25.2,Cycling,5,Intermediate
+21,24.2,Running,0,Intermediate
+30,29.1,Running,6,Advanced
+23,21.7,Running,3,Intermediate
+20,20.6,HIIT,2,Intermediate
+53,22.5,Running,4,Advanced
+46,23.1,Swimming,0,Intermediate
+28,25.4,Running,5,Advanced
+51,20.8,Running,9,Intermediate
+56,24.6,Yoga,2,Intermediate
+26,27.0,Cycling,3,Intermediate
+19,25.0,Running,5,Advanced
+33,20.7,Yoga,6,Advanced
+60,23.9,Walking,3,Beginner
+59,31.4,Dancing,5,Intermediate
+61,25.9,Dancing,3,Beginner
+32,30.2,Cycling,3,Intermediate
+37,21.9,Weight Training,3,Intermediate
+47,29.4,Hiking,2,Beginner
+65,24.0,Running,5,Intermediate
+48,24.9,HIIT,4,Advanced
+43,27.5,Running,6,Advanced
+34,28.2,Dancing,4,Intermediate
+37,32.6,Cycling,4,Intermediate
+24,23.3,Walking,6,Intermediate
+40,19.2,Walking,4,Intermediate
+32,25.3,Running,2,Intermediate
+28,30.2,Running,3,Intermediate
+39,27.3,Dancing,2,Intermediate
+32,23.1,Yoga,3,Intermediate
+30,17.2,Running,1,Intermediate
+64,21.9,Yoga,4,Intermediate
+41,23.9,HIIT,2,Intermediate
+60,22.1,HIIT,1,Intermediate
+35,23.5,Walking,6,Intermediate
+44,18.5,Cycling,5,Intermediate
+29,27.2,Cycling,3,Intermediate
+36,21.2,Dancing,2,Intermediate
+28,26.1,Walking,2,Intermediate
+35,24.2,Dancing,2,Intermediate
+52,30.4,Yoga,4,Intermediate
+51,36.6,Yoga,7,Intermediate
+43,27.2,Cycling,4,Intermediate
+41,19.8,Dancing,4,Advanced
+47,27.6,Dancing,2,Intermediate
+55,26.8,Swimming,4,Intermediate
+41,25.8,Weight Training,4,Advanced
+45,26.1,Walking,2,Beginner
+44,22.2,Running,4,Advanced
+43,23.8,Cycling,1,Beginner
+65,25.2,Yoga,3,Beginner
+48,23.4,Weight Training,8,Advanced
+34,23.3,Walking,5,Intermediate
+32,25.8,Swimming,0,Beginner
+26,17.2,Swimming,2,Intermediate
+43,25.8,Cycling,5,Intermediate
+58,23.6,Yoga,2,Beginner
+57,29.9,Running,2,Beginner
+35,25.2,Weight Training,5,Advanced
+24,21.9,Running,5,Advanced
+52,23.4,Cycling,5,Advanced
+26,31.7,Cycling,2,Beginner
+50,18.6,HIIT,1,Intermediate
+22,26.2,Yoga,3,Beginner
+42,19.7,Weight Training,3,Intermediate
+65,24.7,Cycling,4,Intermediate
+57,25.5,Cycling,3,Intermediate
+48,21.6,Running,4,Intermediate
+37,26.6,Dancing,2,Intermediate
+39,26.6,Walking,1,Beginner
+32,21.4,Hiking,3,Intermediate
+59,24.0,Walking,3,Beginner
+60,31.2,Cycling,2,Beginner
+28,23.0,Hiking,2,Beginner
+35,20.9,Yoga,4,Intermediate
+49,26.6,Walking,2,Beginner
+61,32.9,Swimming,5,Intermediate
+46,27.7,Hiking,4,Intermediate
+40,25.5,Swimming,3,Advanced
+34,25.1,Hiking,3,Intermediate
+56,25.9,Cycling,1,Beginner
+56,22.1,HIIT,2,Intermediate
+48,26.9,Cycling,5,Intermediate
+21,23.5,Swimming,2,Intermediate
+31,32.8,Running,4,Intermediate
+40,26.4,Cycling,3,Advanced
+20,21.9,Cycling,2,Beginner
+18,18.4,Yoga,2,Intermediate
+65,24.5,Walking,3,Beginner
+60,25.4,Running,2,Beginner
+35,27.3,HIIT,5,Advanced
+58,25.2,Running,2,Beginner
+46,25.4,Running,1,Beginner
+43,27.8,Walking,4,Intermediate
+59,23.7,Dancing,3,Beginner
+55,19.9,Dancing,5,Intermediate
+38,22.7,Yoga,4,Intermediate
+52,31.7,Running,2,Beginner
+22,23.8,Running,2,Beginner
+60,18.2,Cycling,4,Intermediate
+56,23.6,Dancing,4,Intermediate
+43,16.9,Walking,2,Beginner
+62,27.4,Swimming,2,Beginner
+63,27.2,Weight Training,2,Beginner
+18,24.5,Yoga,4,Intermediate
+60,19.4,Cycling,5,Intermediate
+48,33.0,Weight Training,2,Intermediate
+32,27.5,HIIT,6,Intermediate
+32,29.3,Cycling,3,Beginner
+57,20.3,Running,3,Intermediate
+41,22.0,Yoga,1,Beginner
+45,31.2,HIIT,4,Intermediate
+20,18.4,Hiking,0,Beginner
+52,22.3,Swimming,3,Intermediate
+61,32.0,Weight Training,2,Beginner
+26,30.1,Cycling,3,Intermediate
+60,27.4,Running,3,Intermediate
+27,26.2,Weight Training,3,Intermediate
+63,31.6,Yoga,4,Beginner
+35,15.5,Running,4,Advanced
+29,26.6,Running,2,Intermediate
+33,19.3,Yoga,3,Intermediate
+19,29.5,Weight Training,4,Intermediate
+21,23.6,Walking,4,Intermediate
+27,28.3,Hiking,1,Intermediate
+31,22.0,Swimming,3,Intermediate
+27,26.6,Walking,4,Intermediate
+38,18.0,Swimming,2,Intermediate
+20,27.9,Cycling,4,Intermediate
+23,21.7,Walking,4,Intermediate
+26,31.1,Weight Training,0,Beginner
+33,25.1,Weight Training,3,Intermediate
+39,24.9,Weight Training,4,Advanced
+28,29.4,Swimming,5,Intermediate
+47,31.1,Walking,3,Intermediate
+55,31.9,HIIT,5,Intermediate
+62,22.6,Dancing,3,Intermediate
+46,26.4,Yoga,2,Beginner
+54,25.6,Weight Training,4,Intermediate
+21,28.2,Yoga,2,Beginner
+52,24.1,Weight Training,2,Intermediate
+30,20.9,HIIT,1,Intermediate
+61,24.1,Walking,1,Beginner
+56,31.6,Yoga,5,Beginner
+59,27.6,Swimming,2,Intermediate
+59,25.7,Dancing,3,Intermediate
+45,28.9,Weight Training,3,Intermediate
+57,29.7,Walking,3,Intermediate
+54,25.9,Dancing,4,Advanced
+23,18.5,Yoga,4,Intermediate
+62,26.8,Walking,0,Beginner
+49,22.0,Swimming,6,Intermediate
+63,25.5,Swimming,3,Beginner
+65,25.4,Running,2,Beginner
+65,27.8,Walking,2,Beginner
+43,23.6,Yoga,4,Intermediate
+30,24.2,Dancing,5,Intermediate
+49,31.7,HIIT,2,Intermediate
+43,29.7,Swimming,3,Intermediate
+56,23.1,Walking,4,Beginner
+59,30.1,Dancing,7,Advanced
+43,26.6,Dancing,3,Beginner
+46,30.4,Walking,4,Beginner
+55,26.1,Running,2,Beginner
+26,22.2,Cycling,6,Intermediate
+40,22.5,Running,2,Intermediate
+40,24.2,HIIT,5,Intermediate
+60,18.6,Running,2,Intermediate
+18,15.9,Running,4,Advanced
+53,26.4,Cycling,6,Intermediate
+48,21.3,Cycling,1,Intermediate
+44,19.8,Running,4,Intermediate
+30,23.9,Yoga,5,Advanced
+18,18.5,Dancing,0,Beginner
+44,29.6,Cycling,5,Intermediate
+36,33.3,Swimming,3,Beginner
+48,19.1,Cycling,5,Intermediate
+37,23.3,Swimming,4,Intermediate
+51,26.8,Walking,2,Beginner
+53,24.6,HIIT,3,Intermediate
+19,25.3,Weight Training,1,Beginner
+57,18.0,Weight Training,5,Advanced
+38,32.0,Dancing,8,Advanced
+20,28.5,Yoga,5,Intermediate
+55,26.9,Swimming,3,Beginner
+43,18.4,Weight Training,7,Advanced
+22,26.6,Weight Training,3,Intermediate
+38,27.9,Swimming,3,Intermediate
+45,21.9,Walking,7,Intermediate
+28,30.8,Yoga,2,Beginner
+51,17.7,Cycling,4,Intermediate
+35,19.9,Cycling,4,Intermediate
+27,25.8,Walking,3,Intermediate
+49,24.2,Weight Training,1,Beginner
+55,23.4,Swimming,3,Intermediate
+26,25.1,Swimming,3,Intermediate
+27,32.2,Dancing,6,Intermediate
+43,20.9,HIIT,3,Intermediate
+23,21.8,Swimming,4,Intermediate
+18,21.2,Walking,3,Intermediate
+21,25.8,Running,4,Advanced
+27,23.8,Weight Training,0,Beginner
+24,24.1,Yoga,2,Intermediate
+55,27.8,Hiking,2,Intermediate
+50,15.5,Weight Training,1,Beginner
+52,20.8,Running,2,Beginner
+52,29.5,Walking,6,Intermediate
+60,25.5,Running,4,Intermediate
+24,23.1,Weight Training,2,Intermediate
+52,22.9,Cycling,1,Intermediate
+28,27.9,Running,2,Intermediate
+34,33.7,Yoga,4,Intermediate
+48,27.5,Running,5,Advanced
+63,29.1,Walking,3,Beginner
+24,32.7,HIIT,3,Intermediate
+45,28.0,HIIT,6,Advanced
+64,25.6,Walking,4,Beginner
+19,25.0,Walking,2,Beginner
+34,26.2,Walking,3,Intermediate
+52,18.0,Walking,0,Beginner
+27,24.7,Dancing,2,Intermediate
+45,21.7,Yoga,5,Intermediate
+47,23.7,HIIT,4,Intermediate
+35,24.8,Running,1,Beginner
+36,26.0,Weight Training,2,Intermediate
+28,24.1,Walking,2,Beginner
+20,15.5,Swimming,5,Advanced
+23,28.9,Walking,1,Beginner
+24,25.6,Dancing,7,Intermediate
+23,28.5,Cycling,5,Intermediate
+62,26.2,Walking,4,Intermediate
+62,26.4,Weight Training,6,Intermediate
+42,25.6,Running,4,Intermediate
+47,29.2,Hiking,2,Intermediate
+59,24.9,Dancing,1,Beginner
+50,15.5,Swimming,4,Intermediate
+44,22.4,Hiking,2,Intermediate
+58,24.9,Yoga,1,Beginner
+19,28.9,Dancing,4,Intermediate
+57,32.1,Walking,7,Intermediate
+41,30.7,Yoga,7,Intermediate
+62,24.6,Hiking,5,Beginner
+42,27.9,Cycling,3,Intermediate
+31,21.2,Walking,3,Intermediate
+33,24.3,Weight Training,2,Intermediate
+36,25.3,Cycling,7,Advanced
+25,24.2,Running,6,Advanced
+31,20.1,Running,2,Intermediate
+38,23.7,HIIT,7,Advanced
+43,27.7,Running,1,Beginner
+35,21.6,Running,4,Intermediate
+54,33.9,Running,5,Intermediate
+51,25.1,HIIT,3,Intermediate
+65,26.3,Swimming,1,Beginner
+48,22.1,Dancing,0,Beginner
+27,26.9,Yoga,6,Intermediate
+29,20.6,Running,2,Intermediate
+21,20.3,Cycling,5,Advanced
+65,20.9,Running,1,Beginner
+22,30.9,Dancing,2,Beginner
+58,19.6,Yoga,3,Beginner
+19,21.7,Running,2,Intermediate
+24,27.7,Walking,3,Intermediate
+32,29.1,Yoga,4,Intermediate
+52,23.6,Hiking,1,Intermediate
+37,25.0,Hiking,3,Intermediate
+21,24.2,Cycling,2,Beginner
+28,25.4,Walking,2,Beginner
+47,26.3,Running,2,Intermediate
+56,33.9,Yoga,0,Beginner
+57,25.2,Yoga,2,Beginner
+58,25.7,Dancing,4,Intermediate
+19,25.0,Swimming,5,Intermediate
+48,26.9,Cycling,6,Advanced
+20,30.4,Weight Training,6,Intermediate
+29,21.8,Walking,3,Beginner
+46,25.2,Weight Training,2,Intermediate
+49,29.2,Yoga,0,Beginner
+32,20.8,Running,3,Intermediate
+51,20.4,Weight Training,5,Intermediate
+25,24.4,Walking,7,Intermediate
+52,24.4,Weight Training,6,Advanced
+46,23.4,HIIT,0,Intermediate
+20,34.2,Swimming,4,Intermediate
+32,18.8,Walking,3,Intermediate
+36,23.8,Hiking,3,Intermediate
+64,27.8,Dancing,3,Intermediate
+47,24.8,Running,2,Intermediate
+27,26.0,HIIT,2,Intermediate
+30,28.8,Running,4,Intermediate
+27,19.8,Yoga,2,Beginner
+40,21.3,Weight Training,2,Intermediate
+39,26.2,Swimming,3,Intermediate
+53,23.0,Weight Training,5,Advanced
+20,29.5,Weight Training,6,Advanced
+47,16.9,Yoga,5,Beginner
+32,23.4,Weight Training,3,Intermediate
+41,24.1,Weight Training,1,Beginner
+41,24.7,Dancing,1,Beginner
+38,25.9,Running,4,Advanced
+54,27.8,Cycling,1,Intermediate
+65,26.1,Yoga,3,Beginner
+50,23.0,HIIT,3,Intermediate
+39,19.6,Hiking,2,Intermediate
+52,24.9,Cycling,3,Beginner
+61,25.8,Walking,5,Intermediate
+44,23.5,Cycling,1,Beginner
+61,26.9,Dancing,5,Intermediate
+22,29.0,Cycling,1,Beginner
+54,28.7,Cycling,1,Beginner
+62,24.6,Dancing,3,Intermediate
+35,27.2,Cycling,3,Intermediate
+46,30.5,Swimming,2,Beginner
+33,20.7,Walking,4,Intermediate
+33,19.9,Walking,0,Beginner
+40,27.0,Weight Training,2,Beginner
+23,24.1,Running,3,Intermediate
+49,27.0,Dancing,1,Beginner
+50,23.2,Weight Training,2,Beginner
+18,24.1,Dancing,2,Intermediate
+23,21.0,Swimming,4,Intermediate
+18,23.7,Running,5,Intermediate
+50,23.7,Cycling,1,Intermediate
+56,31.0,Dancing,3,Intermediate
+29,25.6,Weight Training,3,Intermediate
+64,25.4,Swimming,1,Beginner
+22,26.9,Weight Training,4,Intermediate
+61,21.3,Running,4,Intermediate
+43,28.2,Hiking,0,Beginner
+27,25.2,Swimming,2,Beginner
+60,28.2,Weight Training,3,Beginner
+53,20.7,Cycling,6,Intermediate
+39,27.1,Hiking,2,Beginner
+35,20.1,Weight Training,3,Intermediate
+30,31.0,Walking,5,Intermediate
+21,29.8,Dancing,3,Intermediate
+27,24.3,Walking,2,Beginner
+37,21.1,Weight Training,4,Advanced
+30,25.6,Weight Training,4,Intermediate
+46,18.6,Walking,0,Beginner
+56,15.5,Weight Training,4,Intermediate
+31,31.8,HIIT,1,Beginner
+27,28.6,Cycling,3,Advanced
+59,21.7,Running,2,Intermediate
+63,27.8,Swimming,2,Intermediate
+57,27.6,Walking,1,Beginner
+38,23.7,Cycling,3,Intermediate
+37,21.8,Walking,8,Intermediate
+51,26.0,Yoga,7,Advanced
+42,22.3,HIIT,6,Advanced
+47,23.0,Weight Training,3,Intermediate
+65,22.5,Running,3,Intermediate
+28,28.7,Weight Training,1,Beginner
+21,21.0,Swimming,4,Intermediate
+31,26.8,Weight Training,5,Intermediate
+24,29.0,Walking,4,Intermediate
+27,32.2,HIIT,3,Intermediate
+20,31.3,Running,3,Intermediate
+24,19.9,HIIT,6,Intermediate
+40,23.2,Running,2,Intermediate
+51,22.4,Cycling,1,Beginner
+31,29.0,Cycling,0,Beginner
+21,22.9,Walking,2,Intermediate
+62,21.3,Dancing,2,Beginner
+22,22.7,Dancing,1,Beginner
+40,25.0,HIIT,4,Advanced
+34,18.6,Hiking,4,Beginner
+36,28.3,Yoga,2,Beginner
+19,29.2,Swimming,6,Intermediate
+20,27.9,Swimming,3,Intermediate
+47,21.6,Walking,5,Intermediate
+31,21.9,Walking,3,Beginner
+19,25.1,HIIT,3,Intermediate
+46,25.2,Cycling,2,Intermediate
+21,26.2,Running,4,Intermediate
+47,18.3,Weight Training,3,Intermediate
+22,24.4,Yoga,4,Intermediate
+55,37.4,Weight Training,2,Beginner
+55,30.4,Weight Training,6,Intermediate
+27,20.6,Cycling,2,Intermediate
+21,25.1,Cycling,3,Intermediate
+34,29.8,Walking,2,Beginner
+22,26.7,Weight Training,9,Advanced
+25,24.1,Cycling,5,Advanced
+34,29.3,Dancing,4,Intermediate
+18,33.1,Weight Training,4,Intermediate
+45,20.5,Running,2,Beginner
+43,26.0,Cycling,7,Advanced
+40,25.8,Cycling,4,Intermediate
+25,21.6,Yoga,4,Intermediate
+44,25.6,Running,3,Intermediate
+40,20.2,Yoga,6,Intermediate
+32,24.2,Walking,2,Beginner
+35,30.8,Walking,4,Intermediate
+41,21.7,Hiking,5,Intermediate
+22,24.8,Walking,5,Intermediate
+60,23.3,Walking,5,Intermediate
+21,22.5,Walking,3,Beginner
+22,28.8,Dancing,4,Intermediate
+30,22.3,Cycling,5,Intermediate
+22,32.7,HIIT,2,Beginner
+18,27.1,Swimming,2,Intermediate
+31,22.0,Walking,5,Intermediate
+53,32.3,Weight Training,4,Intermediate
+41,24.4,Weight Training,5,Advanced
+29,31.0,Yoga,1,Beginner
+45,24.3,Walking,4,Beginner
+26,28.8,Walking,2,Beginner
+61,27.9,Yoga,2,Beginner
+33,36.1,Running,2,Beginner
+55,26.5,Hiking,0,Beginner
+39,23.9,Cycling,2,Intermediate
+36,15.5,Walking,2,Beginner
+23,26.5,Walking,6,Intermediate
+37,29.4,Walking,3,Beginner
+38,23.8,Yoga,5,Intermediate
+43,32.6,Walking,3,Beginner
+62,21.9,Cycling,3,Beginner
+53,30.2,Walking,2,Beginner
+21,23.3,Weight Training,3,Intermediate
+62,22.1,Walking,2,Intermediate
+56,15.5,Weight Training,4,Intermediate
+63,35.0,Yoga,4,Intermediate
+28,23.5,Dancing,1,Beginner
+32,22.2,Walking,2,Beginner
+29,26.3,Cycling,3,Beginner
+65,19.4,Running,6,Advanced
+50,28.1,Swimming,4,Intermediate
+44,19.5,Walking,3,Intermediate
+46,22.3,Weight Training,6,Intermediate
+54,24.2,Weight Training,2,Intermediate
+18,26.9,Cycling,1,Intermediate
+39,22.7,Weight Training,2,Intermediate
+19,23.3,Weight Training,3,Intermediate
+64,32.2,Swimming,7,Intermediate
+24,27.5,Walking,4,Intermediate
+37,27.1,Weight Training,4,Intermediate
+34,24.0,Hiking,5,Advanced
+45,21.5,Weight Training,3,Intermediate
+35,21.5,Hiking,4,Intermediate
+47,21.9,Yoga,4,Intermediate
+28,23.0,Weight Training,2,Intermediate
+36,31.2,Running,5,Advanced
+58,22.7,Running,1,Beginner
+47,15.5,Cycling,2,Beginner
+53,24.8,Walking,4,Beginner
+42,21.6,Dancing,1,Beginner
+61,26.4,Yoga,5,Intermediate
+33,25.8,Running,8,Advanced
+61,18.5,Swimming,4,Intermediate
+58,25.0,Yoga,3,Beginner
+38,20.8,HIIT,4,Advanced
+44,21.8,Swimming,1,Beginner
+40,21.0,Walking,1,Beginner
+44,20.7,Cycling,6,Advanced
+41,20.0,Walking,4,Beginner
+35,22.5,Weight Training,2,Intermediate
+36,21.5,HIIT,4,Advanced
+60,25.8,HIIT,4,Intermediate
+55,30.0,Walking,3,Beginner
+50,21.9,Weight Training,2,Intermediate
+26,25.2,Running,3,Intermediate
+28,26.4,Weight Training,9,Advanced
+25,15.5,Running,4,Intermediate
+60,24.5,Weight Training,0,Beginner
+39,18.3,Walking,2,Intermediate
+53,22.0,Walking,6,Intermediate
+23,31.8,Walking,5,Beginner
+29,26.5,Running,5,Intermediate
+21,23.3,Running,3,Intermediate
+22,20.5,Weight Training,6,Advanced
+56,22.4,Weight Training,4,Intermediate
+31,28.4,Running,1,Beginner
+36,29.2,Cycling,1,Beginner
+46,25.2,Dancing,1,Intermediate
+52,18.1,Swimming,4,Intermediate
+58,23.1,Walking,7,Intermediate
+62,20.6,Hiking,1,Beginner
+63,23.3,Running,1,Beginner
+34,29.1,Swimming,2,Intermediate
+22,26.6,Cycling,2,Intermediate
+42,23.0,Running,3,Intermediate
+58,28.2,Yoga,1,Beginner
+34,30.7,Walking,5,Intermediate
+19,30.6,Cycling,4,Intermediate
+19,15.5,Walking,3,Beginner
+49,28.6,Running,8,Advanced
+65,32.0,Running,4,Beginner
+63,18.5,HIIT,5,Advanced
+58,21.5,Running,3,Intermediate
+55,22.9,Walking,4,Beginner
+20,19.0,Cycling,5,Intermediate
+21,24.7,Weight Training,4,Advanced
+42,22.2,Yoga,4,Intermediate
+20,31.5,Running,5,Intermediate
+39,33.5,Walking,5,Intermediate
+62,24.2,Weight Training,1,Beginner
+49,23.5,Yoga,1,Beginner
+57,23.2,Yoga,3,Intermediate
+29,22.6,Hiking,2,Beginner
+64,26.9,Yoga,3,Beginner
+18,21.8,HIIT,5,Intermediate
+42,27.1,Hiking,5,Intermediate
+32,22.5,Cycling,1,Intermediate
+32,28.0,Walking,3,Beginner
+47,37.2,Weight Training,3,Intermediate
+52,29.4,Dancing,1,Beginner
+61,25.7,Walking,5,Beginner
+36,31.6,Weight Training,5,Intermediate
+25,18.8,Walking,2,Beginner
+34,30.5,Weight Training,4,Intermediate
+52,28.3,Swimming,1,Beginner
+49,25.5,HIIT,3,Intermediate
+39,29.6,Dancing,1,Beginner
+26,24.9,Running,3,Intermediate
+50,21.2,Walking,3,Beginner
+53,15.5,Walking,3,Beginner
+25,23.5,Running,5,Advanced
+33,21.9,Yoga,2,Beginner
+62,24.1,Running,3,Intermediate
+49,19.7,Swimming,3,Intermediate
+48,20.6,Yoga,3,Intermediate
+60,18.6,Weight Training,2,Intermediate
+43,33.6,HIIT,4,Intermediate
+20,21.2,Weight Training,5,Intermediate
+21,23.1,Weight Training,4,Intermediate
+44,31.1,Swimming,1,Beginner
+23,24.8,Walking,4,Intermediate
+52,27.9,Cycling,0,Beginner
+61,23.1,Running,3,Intermediate
+56,26.7,Cycling,3,Intermediate
+60,25.5,Weight Training,3,Intermediate
+45,23.9,Cycling,6,Intermediate
+52,27.2,Running,0,Beginner
+20,30.0,Yoga,5,Intermediate
+40,18.5,Swimming,3,Intermediate
+61,21.9,Walking,3,Beginner
+34,30.1,HIIT,4,Intermediate
+23,22.4,Dancing,2,Intermediate
+38,25.2,Running,2,Intermediate
+24,22.0,Swimming,4,Intermediate
+37,24.9,Hiking,2,Intermediate
+50,29.9,Cycling,4,Intermediate
+28,25.3,Cycling,4,Intermediate
+24,22.5,Dancing,6,Intermediate
+63,25.5,Hiking,1,Beginner
+65,27.1,Walking,4,Beginner
+47,24.1,Walking,3,Intermediate
+30,18.3,Dancing,2,Intermediate
+26,22.3,HIIT,1,Intermediate
+29,27.5,Yoga,5,Intermediate
+31,28.0,Running,6,Advanced
+49,23.6,Yoga,4,Intermediate
+42,21.0,Weight Training,3,Intermediate
+20,28.7,Weight Training,1,Beginner
+34,26.8,Hiking,6,Advanced
+53,25.3,HIIT,0,Beginner
+64,25.9,Cycling,2,Beginner
+58,23.8,Running,0,Beginner
+48,23.9,Walking,4,Beginner
+18,22.9,Cycling,2,Beginner
+30,16.7,Swimming,2,Beginner
+28,17.4,Yoga,3,Intermediate
+48,25.4,Walking,3,Beginner
+47,27.5,Yoga,3,Beginner
+25,16.8,Weight Training,2,Intermediate
+43,29.0,Weight Training,1,Beginner
+34,20.4,Dancing,4,Intermediate
+56,19.4,Cycling,2,Intermediate
+24,26.5,Walking,3,Intermediate
+33,29.4,Weight Training,0,Intermediate
+40,22.8,Swimming,2,Intermediate
+51,29.9,Cycling,2,Beginner
+53,27.6,Cycling,8,Advanced
+24,33.4,Walking,4,Intermediate
+43,31.0,Weight Training,8,Advanced
+37,30.6,Weight Training,2,Beginner
+39,22.5,Yoga,3,Intermediate
+53,23.0,Weight Training,5,Intermediate
+38,21.7,Walking,4,Intermediate
+22,22.1,Running,6,Advanced
+25,25.0,HIIT,2,Intermediate
+24,20.8,Weight Training,6,Advanced
+27,29.0,Walking,2,Beginner
+26,18.6,Weight Training,2,Intermediate
+35,20.0,Hiking,0,Beginner
+46,20.2,Yoga,6,Intermediate
+48,24.3,Weight Training,1,Beginner
+35,15.9,Hiking,4,Intermediate
+30,32.8,Dancing,3,Intermediate
+63,24.3,Hiking,2,Beginner
+37,19.1,Dancing,3,Intermediate
+31,29.9,Cycling,5,Intermediate
+52,22.3,Running,4,Intermediate
+58,22.5,Running,5,Intermediate
+44,22.7,Swimming,2,Beginner
+18,20.7,Running,3,Intermediate
+46,15.5,Weight Training,3,Intermediate
+19,33.2,Running,7,Intermediate
+19,23.2,Cycling,2,Advanced
+30,23.0,Weight Training,9,Advanced
+45,29.6,Cycling,4,Beginner
+44,24.7,Walking,2,Beginner
+48,23.9,Weight Training,4,Intermediate
+65,29.9,Cycling,2,Beginner
+30,28.2,Yoga,3,Intermediate
+38,20.2,Weight Training,2,Intermediate
+24,26.1,HIIT,3,Intermediate
+29,23.2,Weight Training,2,Intermediate
+37,19.5,Walking,3,Beginner
+18,22.0,Cycling,2,Intermediate
+20,24.9,Weight Training,3,Intermediate
+62,21.5,Running,1,Beginner
+32,27.7,Walking,9,Advanced
+33,23.1,Swimming,4,Advanced
+39,28.8,Walking,2,Beginner
+51,18.8,Running,4,Intermediate
+21,21.3,Walking,2,Beginner
+60,19.9,Dancing,3,Beginner
+40,29.4,Walking,3,Intermediate
+65,21.9,Running,7,Intermediate
+60,27.3,Weight Training,3,Intermediate
+29,29.9,Weight Training,4,Intermediate
+50,23.0,Swimming,4,Intermediate
+43,33.3,Swimming,2,Beginner
+29,22.9,Cycling,2,Intermediate
+33,22.5,Hiking,1,Intermediate
+18,19.9,Hiking,2,Beginner
+55,17.4,Weight Training,6,Advanced
+48,22.7,Running,5,Advanced
+63,32.2,Weight Training,3,Intermediate
+31,24.2,Cycling,2,Intermediate
+24,24.0,Hiking,2,Beginner
+34,28.8,Running,2,Intermediate
+50,29.4,Running,3,Intermediate
+19,24.4,Hiking,2,Intermediate
+54,25.7,Running,2,Beginner
+52,22.4,Walking,0,Beginner
+54,24.0,Weight Training,1,Intermediate
+64,15.5,HIIT,2,Beginner
+34,31.3,Dancing,1,Beginner
+62,25.5,Walking,1,Beginner
+40,30.4,Cycling,5,Intermediate
+32,26.8,HIIT,2,Intermediate
+61,24.1,Running,2,Beginner
+45,28.4,Running,4,Intermediate
+43,26.8,Weight Training,2,Beginner
+47,21.3,Hiking,4,Beginner
+49,26.2,Cycling,3,Intermediate
+41,21.1,Yoga,3,Intermediate
+44,31.5,Walking,3,Beginner
+53,20.2,Weight Training,4,Intermediate
+50,21.7,Weight Training,6,Advanced
+33,16.8,Hiking,6,Advanced
+62,28.0,Running,4,Intermediate
+19,22.6,Dancing,4,Intermediate
+27,25.5,Weight Training,4,Intermediate
+56,29.8,Cycling,6,Advanced
+42,20.1,Running,1,Beginner
+65,29.8,Cycling,5,Intermediate
+60,30.6,Walking,4,Beginner
+18,29.1,Running,1,Beginner
+18,26.9,HIIT,0,Beginner
+24,33.3,HIIT,0,Intermediate
+36,18.8,Walking,6,Intermediate
+61,29.8,Hiking,1,Beginner
+37,27.7,Weight Training,3,Intermediate
+40,22.1,Walking,2,Beginner
+40,20.0,Walking,3,Beginner
+59,31.1,Running,4,Intermediate
+38,22.9,Weight Training,3,Intermediate
+23,20.0,Running,6,Advanced
+61,29.0,Weight Training,4,Intermediate
+39,24.6,Yoga,4,Intermediate
+43,28.9,Hiking,1,Beginner
+62,24.7,Yoga,6,Intermediate
+35,23.1,Running,1,Intermediate
+64,29.4,Weight Training,4,Intermediate
+35,24.7,Hiking,3,Intermediate
+40,25.1,Hiking,2,Intermediate
+24,25.0,Cycling,3,Intermediate
+39,28.2,Hiking,3,Intermediate
+53,26.8,Cycling,2,Beginner
+63,20.5,Walking,5,Beginner
+58,29.1,Cycling,3,Intermediate
+60,27.8,Yoga,7,Advanced
+33,26.8,Walking,1,Beginner
+35,20.2,Walking,4,Intermediate
+43,17.4,Swimming,1,Beginner
+28,17.2,Walking,2,Beginner
+59,25.8,Walking,2,Beginner
+39,30.9,Walking,2,Beginner
+19,29.5,Swimming,4,Intermediate
+34,26.9,Dancing,3,Intermediate
+43,31.6,Yoga,4,Intermediate
+42,31.5,Weight Training,3,Intermediate
+41,22.8,Cycling,5,Intermediate
+25,30.5,Cycling,3,Beginner
+28,27.6,Running,3,Intermediate
+34,22.7,Yoga,5,Intermediate
+50,23.9,Cycling,3,Intermediate
+33,18.6,Weight Training,4,Intermediate
+43,22.2,HIIT,4,Intermediate
+64,28.4,HIIT,4,Beginner
+33,26.6,Cycling,3,Intermediate
+50,23.1,Walking,5,Intermediate
+24,16.1,Weight Training,3,Intermediate
+51,28.0,Dancing,3,Beginner
+31,22.0,Dancing,2,Intermediate
+49,27.1,Cycling,1,Beginner
+51,29.4,Walking,5,Intermediate
+65,23.1,Running,1,Intermediate
+59,26.8,Dancing,2,Beginner
+34,18.0,Walking,4,Intermediate
+60,31.8,Weight Training,7,Intermediate
+53,27.1,Cycling,3,Beginner
+55,18.4,Cycling,4,Intermediate
+65,24.9,Weight Training,0,Beginner
+23,22.6,Weight Training,5,Intermediate
+57,23.1,Running,5,Intermediate
+53,22.4,Walking,1,Beginner
+22,29.4,Walking,5,Intermediate
+32,28.1,Dancing,6,Advanced
+38,23.9,Running,5,Advanced
+37,22.9,Walking,4,Intermediate
+53,25.1,Running,6,Intermediate
+52,27.3,Swimming,3,Intermediate
+47,22.7,Cycling,1,Intermediate
+23,19.8,Yoga,1,Beginner
+65,25.4,HIIT,3,Intermediate
+26,24.6,Cycling,5,Intermediate
+45,28.6,Cycling,2,Beginner
+40,22.5,Walking,1,Beginner
+29,26.1,Cycling,2,Beginner
+37,23.6,Running,3,Intermediate
+45,24.8,Hiking,1,Beginner
+51,30.9,Hiking,4,Intermediate
+52,22.2,Weight Training,3,Intermediate
+30,26.0,Running,3,Intermediate
+32,26.2,Weight Training,4,Intermediate
+37,21.6,Swimming,3,Intermediate
+25,20.2,HIIT,6,Advanced
+62,25.6,Walking,2,Beginner
+30,26.7,Weight Training,4,Intermediate
+27,17.1,Cycling,1,Beginner
+36,28.9,Weight Training,4,Intermediate
+41,23.0,HIIT,2,Intermediate
+56,32.4,Walking,8,Intermediate
+21,21.3,Dancing,3,Intermediate
+53,15.5,Yoga,4,Intermediate
+18,21.2,Cycling,6,Intermediate
+31,31.2,Running,2,Intermediate
+37,24.6,Hiking,2,Beginner
+64,25.1,Weight Training,6,Intermediate
+37,27.3,HIIT,5,Advanced
+22,32.5,HIIT,3,Intermediate
+34,31.7,Weight Training,1,Beginner
+59,30.1,Walking,7,Intermediate
+30,22.8,Swimming,2,Beginner
+39,26.3,Cycling,0,Beginner
+45,23.3,Hiking,2,Intermediate
+60,15.7,Cycling,4,Intermediate
+60,20.0,Dancing,4,Intermediate
+21,16.2,Dancing,3,Intermediate
+64,21.8,Walking,2,Beginner
+19,16.4,Running,0,Intermediate
+24,28.6,Dancing,6,Advanced
+45,23.6,Running,4,Advanced
+59,19.0,Yoga,2,Beginner
+57,24.1,Walking,0,Beginner
+39,25.1,Dancing,2,Beginner
+48,27.9,Running,1,Intermediate
+34,25.4,Running,1,Intermediate
+27,25.2,Weight Training,2,Intermediate
+20,24.0,Running,2,Intermediate
+20,28.2,Walking,2,Intermediate
+53,23.4,Swimming,3,Intermediate
+51,22.0,Yoga,6,Advanced
+52,24.6,Cycling,2,Intermediate
+18,21.0,Weight Training,2,Intermediate
+59,19.9,Running,2,Intermediate
+18,21.6,HIIT,4,Advanced
+35,25.3,Walking,4,Intermediate
+25,29.9,Walking,9,Advanced
+48,27.1,Walking,3,Beginner
+45,25.1,Swimming,5,Intermediate
+65,28.9,HIIT,1,Beginner
+19,19.9,Walking,1,Intermediate
+38,29.2,Running,5,Advanced
+25,28.3,Yoga,1,Beginner
+24,20.0,Yoga,4,Intermediate
+46,27.0,Running,6,Advanced
+45,24.9,Dancing,2,Beginner
+62,32.0,Yoga,3,Beginner
+37,23.6,Cycling,3,Intermediate
+61,17.2,HIIT,2,Beginner
+61,29.3,Walking,2,Beginner
+24,21.9,Weight Training,5,Intermediate
+35,21.4,Yoga,3,Intermediate
+19,21.5,Running,3,Intermediate
+46,21.7,Yoga,2,Intermediate
+29,25.5,Dancing,0,Beginner
+42,29.4,Cycling,4,Intermediate
+45,21.7,Running,0,Beginner
+24,26.2,Dancing,5,Intermediate
+34,23.0,Running,5,Advanced
+27,26.0,Walking,1,Beginner
+49,25.9,Cycling,3,Intermediate
+45,22.3,HIIT,3,Intermediate
+32,23.6,Running,0,Beginner
+35,21.8,Running,2,Beginner
+51,17.8,Weight Training,1,Intermediate
+63,19.1,Walking,6,Intermediate
+58,25.9,Walking,3,Beginner
+21,21.9,Yoga,4,Intermediate
+24,25.6,Yoga,4,Intermediate
+25,17.4,Hiking,2,Intermediate
+55,19.9,Swimming,4,Intermediate
+23,26.9,Running,2,Intermediate
+59,25.6,Hiking,2,Beginner
+42,23.8,Yoga,0,Beginner
+64,23.2,Weight Training,3,Intermediate
+56,21.8,Swimming,3,Beginner
+63,20.8,Running,2,Intermediate
+29,20.9,Walking,3,Beginner
+60,23.4,Hiking,2,Beginner
+53,17.7,Yoga,3,Intermediate
+42,23.6,Cycling,2,Intermediate
+22,19.9,Weight Training,4,Intermediate
+33,22.0,Cycling,3,Intermediate
+51,18.4,Dancing,5,Intermediate
+49,23.0,HIIT,0,Beginner
+22,25.2,Hiking,1,Beginner
+49,22.6,Cycling,3,Intermediate
+31,25.2,Swimming,1,Beginner
+30,18.3,HIIT,7,Advanced
+39,16.5,Hiking,3,Intermediate
+23,31.0,Cycling,3,Intermediate
+40,27.1,Weight Training,2,Intermediate
+47,29.4,Running,1,Beginner
+54,20.7,Running,4,Intermediate
+55,33.4,HIIT,3,Intermediate
+54,27.4,Cycling,1,Beginner
+51,24.0,Running,1,Beginner
+25,27.8,Weight Training,1,Intermediate
+49,29.4,Cycling,2,Beginner
+27,29.9,Walking,1,Beginner
+48,22.8,Walking,6,Intermediate
+62,26.8,Weight Training,3,Intermediate
+27,29.9,Running,7,Advanced
+36,24.1,Dancing,2,Intermediate
+41,28.0,Walking,6,Intermediate
+61,27.5,Walking,2,Intermediate
+42,20.2,Hiking,6,Intermediate
+42,25.1,Swimming,7,Advanced
+30,29.8,Walking,6,Intermediate
+59,24.3,Running,2,Intermediate
+42,22.0,Dancing,3,Intermediate
+37,27.7,Weight Training,2,Beginner
+28,25.4,Walking,4,Intermediate
+32,23.6,HIIT,1,Intermediate
+34,26.0,Running,8,Advanced
+20,27.1,Yoga,5,Intermediate
+59,20.6,Walking,3,Beginner
+35,22.8,Swimming,5,Intermediate
+55,22.4,Walking,0,Beginner
+56,21.4,Walking,4,Intermediate
+39,25.9,Cycling,3,Beginner
+37,25.3,Yoga,0,Beginner
+36,25.3,Swimming,4,Advanced
+20,34.7,Dancing,3,Beginner
+30,28.8,Dancing,2,Beginner
+37,23.0,Cycling,3,Intermediate
+54,23.3,Walking,1,Beginner
+42,25.2,Yoga,3,Beginner
+65,33.3,Running,2,Beginner
+27,25.3,Weight Training,5,Intermediate
+48,16.8,Yoga,4,Intermediate
+26,22.3,Yoga,3,Intermediate
+36,33.2,Running,3,Intermediate
+59,30.1,Yoga,4,Intermediate
+56,29.8,Cycling,5,Intermediate
+44,23.0,Running,0,Intermediate
+26,34.2,Running,4,Intermediate
+52,24.4,Weight Training,3,Intermediate
+56,31.1,Weight Training,3,Intermediate
+58,24.5,Walking,3,Beginner
+58,20.2,Weight Training,4,Advanced
+20,29.4,Weight Training,4,Intermediate
+37,27.6,Dancing,4,Intermediate
+62,17.5,Walking,4,Intermediate
+23,27.0,Cycling,4,Intermediate
+48,25.0,Hiking,5,Intermediate
+53,25.4,Running,5,Intermediate
+55,23.2,Running,3,Intermediate
+54,27.9,HIIT,3,Intermediate
+45,20.8,Cycling,3,Intermediate
+56,27.0,Walking,2,Beginner
+45,26.6,Dancing,6,Advanced
+50,27.0,Cycling,1,Beginner
+33,23.9,Yoga,2,Intermediate
+26,30.6,Running,0,Beginner
+22,21.3,Weight Training,2,Intermediate
+39,28.1,Cycling,1,Beginner
+52,18.6,Running,1,Intermediate
+23,22.8,Walking,1,Beginner
+32,25.6,Running,3,Intermediate
+30,29.6,Running,1,Beginner
+60,25.2,Swimming,4,Beginner
+60,23.6,Swimming,2,Beginner
+50,28.0,Running,4,Intermediate
+63,25.6,HIIT,3,Intermediate
+36,33.2,Cycling,7,Advanced
+51,25.2,Running,0,Beginner
+41,28.7,Running,1,Intermediate
+21,22.8,Walking,1,Beginner
+62,28.9,Running,5,Intermediate
+64,28.4,Dancing,3,Beginner
+42,16.7,Weight Training,3,Intermediate
+23,23.0,Dancing,2,Beginner
+60,19.4,Swimming,1,Beginner
+40,20.9,Running,6,Advanced
+64,30.6,Yoga,3,Intermediate
+26,26.9,Walking,3,Intermediate
+60,35.2,Cycling,4,Beginner
+56,25.4,Weight Training,5,Intermediate
+50,25.8,HIIT,3,Intermediate
+23,23.1,Yoga,3,Beginner
+30,15.9,Running,5,Advanced
+48,30.7,Running,2,Intermediate
+20,30.4,Hiking,4,Intermediate
+38,19.0,Running,2,Intermediate
+44,22.3,Yoga,3,Beginner
+19,22.3,Running,3,Intermediate
+65,20.4,Weight Training,4,Intermediate
+40,19.8,Cycling,4,Beginner
+55,23.9,Cycling,2,Beginner
+35,22.8,Swimming,4,Intermediate
+37,27.3,Cycling,1,Beginner
+43,21.0,Yoga,2,Intermediate
+57,18.3,HIIT,3,Intermediate
+55,15.7,Weight Training,1,Beginner
+35,28.5,HIIT,6,Advanced
+42,20.3,Walking,3,Intermediate
+53,23.9,Cycling,4,Intermediate
+35,23.4,Dancing,4,Intermediate
+42,26.2,Yoga,3,Beginner
+37,31.5,Yoga,5,Advanced
+39,22.2,Yoga,3,Intermediate
+39,21.1,Running,2,Intermediate
+58,25.2,HIIT,4,Advanced
+29,27.4,Swimming,2,Intermediate
+57,23.3,Walking,3,Intermediate
+64,15.5,Walking,4,Intermediate
+40,19.3,Yoga,2,Intermediate
+30,20.7,Cycling,4,Intermediate
+38,19.4,Walking,5,Intermediate
+19,30.0,HIIT,4,Intermediate
+53,24.6,Dancing,3,Intermediate
+43,21.2,Swimming,2,Intermediate
+26,28.9,Walking,3,Beginner
+22,26.6,Cycling,3,Intermediate
+39,25.1,Hiking,3,Intermediate
+38,31.8,Cycling,1,Beginner
+50,24.4,Walking,5,Intermediate
+61,30.4,Yoga,1,Beginner
+28,24.0,Weight Training,4,Intermediate
+43,20.3,Swimming,4,Advanced
+54,29.7,Weight Training,4,Intermediate
+35,22.3,Running,7,Advanced
+40,21.7,Cycling,4,Intermediate
+29,24.8,Walking,5,Advanced
+40,28.5,Swimming,3,Intermediate
+26,32.9,Walking,2,Beginner
+54,25.8,Running,2,Beginner
+63,24.9,Dancing,3,Intermediate
+43,32.6,Running,2,Beginner
+20,22.3,Weight Training,3,Intermediate
+50,21.8,Cycling,3,Intermediate
+61,24.1,Walking,1,Beginner
+44,23.3,Dancing,1,Beginner
+64,31.0,Running,6,Intermediate
+22,15.9,Cycling,0,Beginner
+51,27.2,Running,6,Intermediate
+31,18.9,Dancing,4,Intermediate
+41,28.2,Running,2,Intermediate
+25,16.0,Walking,3,Intermediate
+47,30.1,Cycling,3,Intermediate
+61,25.3,Cycling,3,Intermediate
+36,27.5,Weight Training,1,Beginner
+54,29.9,Walking,2,Beginner
+62,23.4,Walking,1,Beginner
+20,25.9,Dancing,1,Intermediate
+28,29.0,Cycling,1,Intermediate
+31,25.1,Weight Training,2,Intermediate
+37,22.8,Weight Training,2,Intermediate
+63,16.4,Walking,4,Beginner
+47,25.3,Cycling,2,Intermediate
+31,24.1,Weight Training,2,Beginner
+58,22.5,Walking,5,Beginner
+54,28.5,Cycling,2,Beginner
+47,27.5,Cycling,1,Beginner
+53,20.2,Walking,10,Advanced
+44,24.8,Running,2,Intermediate
+20,21.8,Weight Training,4,Intermediate
+37,25.0,Cycling,4,Intermediate
+52,18.3,HIIT,2,Intermediate
+39,25.5,Hiking,3,Intermediate
+46,18.7,Yoga,6,Intermediate
+42,21.2,Walking,3,Beginner
+21,24.5,Yoga,4,Intermediate
+54,24.1,Cycling,7,Intermediate
+24,24.3,Running,2,Beginner
+45,26.8,Running,3,Intermediate
+33,18.2,HIIT,4,Intermediate
+58,25.3,Walking,2,Beginner
+37,29.1,Walking,1,Beginner
+40,28.4,Yoga,3,Beginner
+51,15.5,Running,2,Intermediate
+57,25.2,Yoga,4,Intermediate
+58,24.3,Dancing,5,Intermediate
+24,22.4,Hiking,1,Beginner
+52,18.3,Walking,4,Beginner
+24,26.4,Yoga,2,Beginner
+44,29.1,Cycling,3,Intermediate
+43,24.6,Cycling,5,Advanced
+40,15.5,Yoga,3,Beginner
+40,33.1,Dancing,2,Beginner
+28,20.7,Weight Training,2,Intermediate
+30,32.6,Yoga,2,Beginner
+58,20.9,Dancing,3,Intermediate
+32,17.6,Walking,4,Intermediate
+50,23.6,HIIT,2,Intermediate
+54,24.9,Walking,3,Beginner
+25,23.5,Yoga,3,Intermediate
+20,25.4,Walking,1,Beginner
+47,18.2,Weight Training,2,Intermediate
+44,23.9,Walking,4,Beginner
+57,29.4,Running,3,Intermediate
+41,24.0,Cycling,3,Beginner
+64,19.9,Walking,3,Beginner
+43,26.4,Weight Training,2,Intermediate
+51,19.7,Cycling,2,Intermediate
+40,31.0,Hiking,6,Advanced
+58,21.4,Running,3,Intermediate
+39,18.7,Weight Training,0,Beginner
+59,22.0,HIIT,2,Beginner
+52,19.3,Cycling,3,Beginner
+35,23.0,Walking,3,Intermediate
+49,21.3,Walking,4,Intermediate
+19,26.6,Cycling,4,Intermediate
+52,29.2,Yoga,1,Beginner
+57,30.9,Running,5,Advanced
+62,24.8,Yoga,5,Advanced
+41,24.2,Walking,4,Intermediate
+31,24.8,Weight Training,7,Intermediate
+20,29.7,Swimming,6,Advanced
+50,19.8,Weight Training,4,Intermediate
+24,20.6,Running,7,Advanced
+24,17.3,Yoga,3,Intermediate
+31,27.8,Walking,1,Beginner
+60,24.7,Running,4,Intermediate
+22,27.7,Running,6,Advanced
+21,28.1,Cycling,5,Intermediate
+20,23.8,Swimming,2,Beginner
+46,24.0,HIIT,2,Beginner
+37,25.7,Walking,1,Beginner
+27,22.1,Yoga,2,Intermediate
+53,28.6,Walking,1,Beginner
+42,19.4,Walking,3,Beginner
+21,31.2,Weight Training,5,Intermediate
+55,31.3,Walking,6,Intermediate
+31,21.5,Weight Training,3,Advanced
+36,26.5,Walking,0,Beginner
+21,27.3,Yoga,4,Intermediate
+34,22.6,Running,6,Intermediate
+27,22.1,Walking,4,Intermediate
+48,18.6,Running,4,Intermediate
+51,24.9,Yoga,3,Intermediate
+36,23.3,Weight Training,4,Intermediate
+36,28.6,Cycling,3,Intermediate
+52,29.9,Walking,3,Intermediate
+35,22.8,HIIT,3,Intermediate
+36,19.6,Cycling,1,Intermediate
+23,26.7,HIIT,1,Intermediate
+43,18.1,HIIT,0,Intermediate
+52,20.6,Weight Training,4,Intermediate
+54,31.6,Dancing,3,Beginner
+35,27.7,HIIT,2,Intermediate
+19,20.6,Cycling,1,Beginner
+60,24.3,Dancing,8,Advanced
+44,27.3,Weight Training,2,Beginner
+48,21.4,Yoga,5,Intermediate
+51,27.4,Dancing,5,Intermediate
+35,29.2,Running,2,Intermediate
+34,25.9,Weight Training,4,Intermediate
+54,15.8,HIIT,3,Intermediate
+32,17.0,HIIT,2,Intermediate
+49,26.3,Cycling,2,Beginner
+32,20.1,Running,2,Intermediate
+37,29.7,Dancing,5,Intermediate
+35,30.7,Cycling,3,Advanced
+52,18.0,Dancing,6,Advanced
+55,23.1,Walking,4,Intermediate
+53,20.9,Cycling,4,Intermediate
+47,23.4,Yoga,2,Beginner
+62,24.2,Weight Training,2,Beginner
+49,20.6,Running,3,Intermediate
+53,24.4,Swimming,4,Intermediate
+42,21.4,Running,1,Intermediate
+25,19.8,Walking,2,Beginner
+30,32.3,Running,5,Intermediate
+44,29.5,Running,4,Intermediate
+58,31.3,Yoga,2,Beginner
+41,25.0,Swimming,4,Intermediate
+53,22.3,Yoga,3,Intermediate
+34,29.8,Running,1,Beginner
+44,19.2,HIIT,3,Advanced
+51,21.3,Weight Training,2,Intermediate
+65,28.4,Running,3,Beginner
+32,20.6,Cycling,5,Intermediate
+53,27.0,Dancing,2,Intermediate
+19,32.0,Walking,3,Beginner
+38,25.9,Weight Training,3,Intermediate
+61,24.1,Walking,1,Beginner
+27,23.4,Running,7,Advanced
+28,27.5,Walking,6,Intermediate
+18,27.8,Swimming,0,Beginner
+31,31.1,Walking,8,Intermediate
+50,19.3,Weight Training,2,Intermediate
+48,27.0,Walking,1,Beginner
+34,22.8,Hiking,2,Intermediate
+65,31.6,Weight Training,2,Beginner
+62,18.9,Cycling,3,Intermediate
+52,23.3,Yoga,2,Intermediate
+29,30.8,Running,5,Intermediate
+20,23.3,Weight Training,3,Intermediate
+40,20.6,Running,2,Intermediate
+64,24.8,HIIT,2,Intermediate
+28,24.1,Running,2,Intermediate
+25,28.5,Weight Training,1,Beginner
+43,20.8,Dancing,1,Intermediate
+35,24.8,Dancing,2,Intermediate
+61,18.5,Walking,6,Advanced
+48,22.1,HIIT,3,Advanced
+26,23.2,Swimming,4,Intermediate
+48,18.5,Hiking,3,Intermediate
+28,23.6,Running,3,Beginner
+63,33.7,Weight Training,3,Beginner
+34,26.1,Cycling,2,Intermediate
+52,24.4,Swimming,2,Beginner
+34,28.0,Walking,6,Intermediate
+54,26.4,Running,5,Advanced
+65,23.3,Swimming,7,Intermediate
+41,23.4,Weight Training,6,Advanced
+32,24.6,Walking,4,Intermediate
+39,17.1,Swimming,2,Intermediate
+48,22.6,Running,1,Intermediate
+64,18.4,Hiking,0,Beginner
+52,22.3,Running,3,Intermediate
+61,26.5,Running,6,Intermediate
+42,26.9,Cycling,4,Intermediate
+42,23.7,Yoga,2,Beginner
+19,24.0,Swimming,6,Advanced
+42,28.4,Cycling,4,Intermediate
+43,26.6,Walking,2,Beginner
+52,19.6,HIIT,2,Beginner
+47,24.1,Running,2,Intermediate
+64,19.2,Walking,2,Beginner
+57,23.4,Walking,1,Beginner
+53,25.4,Weight Training,2,Beginner
+46,19.2,Running,5,Intermediate
+35,20.8,Walking,2,Beginner
+30,19.3,Cycling,3,Advanced
+36,34.2,Weight Training,3,Intermediate
+20,34.2,Walking,4,Intermediate
+29,25.2,Running,3,Intermediate
+19,24.4,Weight Training,4,Intermediate
+64,23.4,Walking,6,Intermediate
+35,15.5,Running,2,Beginner
+51,21.3,Running,7,Advanced
+52,28.1,Cycling,3,Beginner
+41,27.9,Weight Training,3,Intermediate
+62,26.2,Walking,1,Beginner
+36,21.3,Weight Training,1,Beginner
+25,25.0,Walking,5,Intermediate
+30,26.7,Cycling,3,Intermediate
+55,21.8,Hiking,4,Intermediate
+25,16.5,Running,6,Advanced
+56,23.5,Walking,0,Beginner
+58,22.3,HIIT,2,Intermediate
+58,32.9,Weight Training,2,Beginner
+51,27.7,Walking,3,Beginner
+42,26.4,Weight Training,3,Intermediate
+26,20.2,Swimming,5,Advanced
+57,35.1,Cycling,2,Beginner
+45,20.7,Running,3,Intermediate
+27,32.8,Weight Training,4,Intermediate
+62,30.6,Running,2,Beginner
+41,21.6,Swimming,3,Intermediate
+36,27.1,Running,1,Beginner
+52,22.7,Weight Training,1,Beginner
+56,15.5,Weight Training,2,Intermediate
+47,27.7,Hiking,0,Beginner
+34,19.1,Walking,0,Beginner
+42,19.2,Weight Training,4,Intermediate
+23,23.2,HIIT,3,Intermediate
+57,29.6,HIIT,5,Intermediate
+22,25.3,Walking,1,Beginner
+36,22.9,Dancing,2,Intermediate
+57,21.3,Weight Training,2,Intermediate
+32,29.1,Running,2,Beginner
+44,23.7,Running,1,Beginner
+44,28.9,Walking,2,Beginner
+56,25.7,Yoga,2,Beginner
+29,19.6,Yoga,5,Intermediate
+29,23.3,Walking,5,Intermediate
+29,29.0,HIIT,2,Intermediate
+42,24.2,HIIT,9,Advanced
+20,26.2,HIIT,3,Intermediate
+30,20.3,Hiking,4,Advanced
+65,28.0,Yoga,3,Beginner
+31,19.4,Weight Training,6,Advanced
+62,18.9,Walking,2,Beginner
+55,25.5,Dancing,6,Intermediate
+54,26.3,Running,5,Advanced
+52,22.2,HIIT,5,Advanced
+34,25.8,Running,4,Intermediate
+43,32.8,Yoga,0,Beginner
+51,27.0,HIIT,2,Intermediate
+35,16.8,Hiking,1,Beginner
+34,26.4,Swimming,3,Intermediate
+64,26.2,Weight Training,3,Intermediate
+34,28.3,Weight Training,2,Intermediate
+62,22.8,Dancing,5,Intermediate
+41,24.2,Running,4,Intermediate
+43,23.3,Yoga,2,Beginner
+45,28.5,Yoga,1,Beginner
+22,28.6,Walking,3,Intermediate
+28,25.2,Walking,2,Intermediate
+30,25.8,Running,8,Advanced
+51,32.4,Hiking,2,Beginner
+20,25.6,Walking,4,Intermediate
+56,25.8,Weight Training,3,Beginner
+25,23.5,Swimming,4,Intermediate
+41,23.6,Dancing,3,Intermediate
+41,28.8,Swimming,2,Intermediate
+21,26.6,Walking,4,Intermediate
+29,21.3,Hiking,2,Intermediate
+56,32.7,Swimming,2,Beginner
+30,22.6,Walking,5,Intermediate
+38,22.3,Hiking,3,Beginner
+34,23.8,HIIT,4,Advanced
+59,27.5,HIIT,3,Intermediate
+52,35.7,Walking,2,Beginner
+37,23.4,HIIT,3,Intermediate
+61,26.2,Cycling,3,Beginner
+40,27.6,Dancing,3,Beginner
+64,25.6,Dancing,4,Intermediate
+60,22.9,Cycling,1,Beginner
+57,32.4,Swimming,2,Beginner
+59,20.9,Walking,3,Beginner
+24,20.9,Yoga,2,Intermediate
+21,24.8,Dancing,2,Beginner
+42,28.6,HIIT,4,Intermediate
+43,26.8,Cycling,4,Intermediate
+64,28.6,Dancing,2,Intermediate
+54,16.2,Cycling,5,Intermediate
+49,31.4,Yoga,2,Beginner
+28,22.1,Hiking,2,Intermediate
+64,27.2,Running,3,Beginner
+21,28.2,Dancing,1,Beginner
+41,15.5,Dancing,4,Intermediate
+61,19.6,Weight Training,1,Intermediate
+35,26.0,Cycling,1,Beginner
+49,21.9,HIIT,3,Intermediate
+24,32.1,Cycling,5,Intermediate
+39,20.3,Running,2,Intermediate
+30,30.1,Weight Training,2,Intermediate
+27,25.0,Cycling,1,Beginner
+41,26.3,Walking,4,Intermediate
+19,22.8,Yoga,3,Intermediate
+56,20.9,Cycling,6,Intermediate
+43,26.0,Cycling,2,Intermediate
+21,30.1,Running,2,Intermediate
+30,27.4,Swimming,8,Advanced
+63,26.7,Walking,3,Beginner
+31,24.0,Running,3,Intermediate
+55,27.2,Walking,2,Beginner
+38,21.4,HIIT,2,Intermediate
+65,31.8,Walking,2,Beginner
+38,23.6,Running,3,Beginner
+27,20.6,Weight Training,3,Intermediate
+31,28.5,Yoga,3,Intermediate
+20,17.5,Running,2,Intermediate
+51,27.6,HIIT,2,Intermediate
+39,29.7,Yoga,2,Beginner
+56,22.4,Yoga,1,Beginner
+51,23.2,Yoga,3,Intermediate
+63,30.5,Weight Training,4,Beginner
+51,21.7,Weight Training,2,Intermediate
+46,21.5,Walking,0,Beginner
+32,37.2,Walking,0,Beginner
+41,21.1,Weight Training,3,Intermediate
+60,15.5,Weight Training,3,Beginner
+31,28.4,Weight Training,3,Intermediate
+62,27.2,Weight Training,5,Intermediate
+36,21.9,HIIT,3,Intermediate
+19,24.3,Swimming,5,Intermediate
+42,25.1,Walking,1,Beginner
+44,22.1,Running,0,Beginner
+48,23.6,Hiking,3,Intermediate
+57,26.1,Walking,5,Intermediate
+48,28.3,Yoga,2,Beginner
+46,23.0,Weight Training,6,Advanced
+21,25.9,Running,6,Advanced
+47,28.9,Walking,5,Intermediate
+19,29.4,HIIT,1,Beginner
+60,25.6,HIIT,2,Beginner
+37,23.5,Swimming,3,Intermediate
+33,18.2,HIIT,2,Intermediate
+24,27.1,Cycling,0,Beginner
+47,25.7,Yoga,5,Intermediate
+44,25.3,Running,4,Intermediate
+41,27.4,Walking,7,Advanced
+20,28.5,Cycling,4,Intermediate
+22,26.5,Walking,3,Intermediate
+52,30.3,Yoga,2,Beginner
+51,17.5,Cycling,3,Intermediate
+57,19.8,HIIT,1,Intermediate
+43,26.5,HIIT,5,Intermediate
+19,24.5,Cycling,1,Beginner
+59,24.5,HIIT,2,Intermediate
+53,25.1,Hiking,2,Intermediate
+42,15.5,Cycling,1,Intermediate
+54,33.9,Running,2,Intermediate
+61,24.4,Walking,5,Beginner
+61,17.3,Yoga,5,Beginner
+34,28.2,Weight Training,2,Intermediate
+27,26.6,Cycling,2,Intermediate
+47,19.7,Dancing,7,Advanced
+40,21.1,Hiking,4,Intermediate
+61,26.9,Yoga,2,Beginner
+31,22.9,Running,4,Intermediate
+26,25.5,Swimming,3,Intermediate
+51,18.9,Cycling,3,Intermediate
+64,22.3,Weight Training,3,Intermediate
+52,22.4,HIIT,3,Intermediate
+19,30.2,Walking,4,Intermediate
+51,23.5,Cycling,4,Beginner
+47,25.2,Running,3,Intermediate
+24,21.7,Hiking,4,Intermediate
+39,22.7,Running,3,Intermediate
+40,24.5,Walking,4,Intermediate
+56,25.3,Running,4,Intermediate
+27,30.1,Weight Training,1,Intermediate
+18,33.4,Dancing,3,Beginner
+25,25.4,Swimming,3,Intermediate
+58,30.8,Running,1,Beginner
+38,23.5,Running,5,Intermediate
+48,24.1,Walking,1,Beginner
+24,25.6,Hiking,5,Intermediate
+20,29.4,Yoga,3,Intermediate
+44,27.8,Weight Training,4,Intermediate
+26,23.8,HIIT,3,Advanced
+20,25.0,Cycling,6,Intermediate
+37,23.1,Yoga,1,Beginner
+41,21.0,HIIT,4,Advanced
+18,22.9,Walking,2,Beginner
+42,21.1,Walking,2,Beginner
+60,25.8,Cycling,4,Beginner
+34,25.2,Hiking,1,Beginner
+60,16.6,Cycling,4,Intermediate
+18,26.5,Weight Training,1,Beginner
+54,29.0,Weight Training,5,Advanced
+65,28.7,Swimming,2,Intermediate
+18,33.0,Walking,2,Beginner
+63,20.0,HIIT,1,Intermediate
+38,31.4,Weight Training,4,Advanced
+63,21.8,Hiking,3,Intermediate
+61,26.5,Walking,1,Beginner
+39,22.9,Walking,3,Intermediate
+34,25.4,Running,2,Beginner
+42,19.2,Dancing,3,Intermediate
+30,22.0,Dancing,5,Intermediate
+30,24.6,Cycling,1,Beginner
+43,21.5,Weight Training,3,Intermediate
+40,17.2,Hiking,1,Beginner
+65,25.9,Walking,3,Beginner
+27,22.4,Dancing,1,Beginner
+49,22.2,Walking,1,Intermediate
+20,22.5,Walking,3,Beginner
+57,26.3,Yoga,3,Intermediate
+51,25.1,Yoga,1,Beginner
+25,20.2,Cycling,1,Beginner
+23,25.9,Weight Training,1,Beginner
+55,32.7,Weight Training,6,Intermediate
+21,25.6,HIIT,3,Intermediate
+52,23.7,Walking,3,Intermediate
+46,24.5,Running,3,Intermediate
+59,23.8,Cycling,4,Intermediate
+56,21.3,Running,4,Intermediate
+27,28.8,Weight Training,3,Intermediate
+30,19.1,HIIT,2,Intermediate
+28,26.9,Weight Training,1,Beginner
+57,30.6,Dancing,3,Beginner
+42,29.9,Weight Training,4,Intermediate
+55,30.5,Swimming,1,Beginner
+52,26.0,HIIT,2,Beginner
+65,30.2,Running,3,Beginner
+44,27.4,Hiking,2,Beginner
+18,23.8,Dancing,3,Intermediate
+53,32.4,Cycling,1,Beginner
+21,19.9,Running,2,Beginner
+50,29.4,Weight Training,5,Intermediate
+37,24.5,Yoga,4,Beginner
+64,22.7,Walking,1,Beginner
+54,22.2,Cycling,1,Beginner
+28,30.6,Swimming,2,Intermediate
+34,19.9,Yoga,1,Beginner
+39,28.7,Dancing,6,Intermediate
+41,21.5,Hiking,1,Intermediate
+65,26.8,Walking,5,Intermediate
+53,18.9,Running,2,Intermediate
+21,27.7,Yoga,1,Beginner
+57,28.1,Running,3,Intermediate
+58,29.0,Walking,4,Intermediate
+61,23.2,Hiking,1,Beginner
+18,27.3,Running,2,Intermediate
+37,27.8,Walking,3,Intermediate
+48,22.7,Weight Training,3,Intermediate
+63,28.3,Running,3,Intermediate
+35,25.8,Yoga,3,Intermediate
+21,18.4,Walking,3,Beginner
+31,16.1,Weight Training,4,Intermediate
+55,19.2,Yoga,4,Intermediate
+62,21.1,Walking,3,Intermediate
+45,29.7,Hiking,3,Intermediate
+19,23.0,Running,1,Beginner
+30,21.3,Weight Training,5,Intermediate
+48,27.8,Walking,0,Beginner
+22,20.1,Cycling,2,Intermediate
+36,24.5,Cycling,3,Intermediate
+31,18.2,Swimming,2,Intermediate
+39,21.4,Yoga,1,Intermediate
+50,25.9,HIIT,2,Intermediate
+27,27.7,Weight Training,2,Intermediate
+35,25.2,Weight Training,6,Advanced
+59,23.6,Swimming,1,Intermediate
+65,26.7,Walking,4,Intermediate
+39,17.7,Cycling,1,Beginner
+53,20.5,Hiking,4,Intermediate
+48,17.5,Weight Training,0,Beginner
+55,22.1,Weight Training,5,Intermediate
+64,24.1,Weight Training,3,Intermediate
+24,15.5,Walking,4,Intermediate
+31,21.2,HIIT,5,Advanced
+63,26.9,Swimming,4,Intermediate
+63,26.1,Dancing,1,Beginner
+55,22.6,Swimming,6,Advanced
+65,29.5,Running,2,Beginner
+35,25.4,Cycling,2,Intermediate
+24,25.6,Running,0,Beginner
+46,23.4,Cycling,2,Beginner
+62,20.6,Weight Training,3,Intermediate
+51,20.4,Walking,3,Intermediate
+48,23.8,Running,0,Intermediate
+35,15.5,Running,5,Advanced
+33,27.8,Running,5,Advanced
+56,26.2,Dancing,1,Beginner
+42,27.2,Running,5,Intermediate
+41,23.3,Yoga,4,Intermediate
+42,23.8,Walking,6,Intermediate
+50,21.5,Walking,2,Beginner
+38,16.0,Dancing,5,Advanced
+24,26.5,Cycling,3,Beginner
+41,29.2,Dancing,1,Beginner
+32,18.8,Walking,0,Beginner
+33,30.3,Dancing,3,Intermediate
+32,21.6,Walking,2,Intermediate
+18,29.0,Running,4,Intermediate
+40,19.7,Cycling,2,Intermediate
+51,29.0,Weight Training,3,Intermediate
+31,27.1,Running,5,Advanced
+33,25.1,Walking,3,Intermediate
+26,28.2,Yoga,5,Intermediate
+21,24.4,Dancing,3,Intermediate
+50,24.6,Yoga,5,Intermediate
+61,22.2,Cycling,6,Intermediate
+47,22.6,Weight Training,8,Advanced
+18,28.0,Running,2,Intermediate
+57,18.9,Walking,4,Intermediate
+35,25.1,Running,2,Intermediate
+35,25.0,Running,2,Intermediate
+62,27.1,Swimming,3,Beginner
+44,20.1,Walking,9,Advanced
+46,28.3,HIIT,4,Intermediate
+32,29.0,Yoga,3,Intermediate
+59,28.0,Walking,1,Beginner
+44,23.0,Swimming,2,Intermediate
+57,30.0,Walking,3,Beginner
+57,27.8,Yoga,3,Beginner
+45,24.1,Dancing,3,Intermediate
+49,21.1,Running,4,Advanced
+61,15.5,Dancing,4,Intermediate
+39,25.5,Dancing,1,Beginner
+52,24.9,Cycling,1,Beginner
+59,28.0,Walking,4,Intermediate
+35,26.8,Cycling,3,Intermediate
+55,24.9,Cycling,5,Intermediate
+36,18.2,Dancing,6,Intermediate
+20,19.5,Weight Training,5,Intermediate
+27,31.1,Weight Training,5,Advanced
+52,19.4,Dancing,2,Beginner
+37,32.4,Dancing,3,Intermediate
+24,20.5,Yoga,3,Intermediate
+64,19.0,Running,0,Beginner
+28,24.2,Cycling,1,Intermediate
+28,30.3,Walking,4,Intermediate
+56,25.2,Weight Training,2,Beginner
+60,26.9,Walking,1,Beginner
+40,21.4,Walking,0,Beginner
+56,22.2,Cycling,2,Intermediate
+22,18.8,Walking,1,Beginner
+32,21.3,Running,4,Intermediate
+45,19.0,Weight Training,5,Advanced
+27,22.1,Running,5,Intermediate
+61,19.4,Weight Training,4,Intermediate
+56,26.5,HIIT,3,Advanced
+57,32.3,Weight Training,4,Intermediate
+30,23.1,Walking,4,Intermediate
+19,21.4,Running,10,Advanced
+31,22.3,Cycling,2,Intermediate
+37,28.3,Swimming,2,Beginner
+52,18.5,Walking,1,Beginner
+58,20.9,Walking,5,Intermediate
+60,25.8,Yoga,2,Beginner
+35,26.9,Weight Training,4,Intermediate
+63,23.1,HIIT,7,Advanced
+31,27.8,Yoga,6,Intermediate
+54,23.2,Weight Training,2,Intermediate
+19,22.5,Weight Training,1,Intermediate
+58,18.0,Weight Training,3,Beginner
+59,23.6,Walking,3,Beginner
+33,20.4,Weight Training,4,Intermediate
+37,22.8,HIIT,4,Intermediate
+32,17.6,Swimming,1,Intermediate
+52,16.8,Walking,4,Beginner
+19,27.3,Weight Training,3,Intermediate
+28,21.2,Cycling,1,Beginner
+52,19.2,Weight Training,4,Advanced
+65,15.5,Running,4,Intermediate
+65,31.0,Weight Training,0,Beginner
+58,22.5,Weight Training,8,Advanced
+56,19.1,Walking,3,Beginner
+18,19.6,Swimming,4,Intermediate
+51,24.4,Weight Training,5,Intermediate
+65,19.0,HIIT,3,Intermediate
+38,26.4,Dancing,2,Beginner
+39,29.6,Walking,8,Intermediate
+64,25.4,Cycling,4,Intermediate
+36,19.7,Weight Training,2,Intermediate
+21,21.6,Walking,4,Intermediate
+37,27.7,Weight Training,3,Intermediate
+23,24.1,Cycling,5,Advanced
+57,23.7,Weight Training,2,Beginner
+60,35.6,Walking,5,Beginner
+62,22.3,Cycling,1,Beginner
+34,19.7,Swimming,3,Beginner
+43,26.1,Running,6,Advanced
+40,24.8,Yoga,0,Beginner
+25,21.0,Cycling,3,Intermediate
+44,22.4,Yoga,5,Intermediate
+55,21.5,HIIT,6,Advanced
+25,24.2,Running,3,Intermediate
+64,26.5,Weight Training,3,Beginner
+38,23.2,Hiking,5,Intermediate
+54,29.8,Walking,4,Beginner
+62,25.2,HIIT,2,Beginner
+18,18.9,Hiking,3,Intermediate
+60,28.2,HIIT,2,Beginner
+55,28.2,Cycling,2,Beginner
+31,27.9,Swimming,5,Intermediate
+39,21.8,Running,4,Intermediate
+65,25.1,Swimming,2,Beginner
+65,22.3,Weight Training,1,Beginner
+19,21.4,Weight Training,2,Intermediate
+57,21.2,Weight Training,6,Advanced
+19,17.0,Yoga,4,Intermediate
+55,24.4,Walking,0,Beginner
+55,28.5,Running,2,Intermediate
+28,24.1,Yoga,4,Intermediate
+63,29.1,Dancing,5,Intermediate
+49,27.5,Yoga,4,Intermediate
+27,24.7,Cycling,5,Advanced
+39,32.5,HIIT,2,Intermediate
+51,30.1,Running,1,Beginner
+24,32.4,Hiking,4,Intermediate
+34,21.5,Walking,4,Intermediate
+30,21.7,Weight Training,4,Intermediate
+49,32.7,Yoga,3,Beginner
+47,26.2,HIIT,1,Beginner
+40,21.8,Yoga,6,Intermediate
+35,26.6,Swimming,1,Beginner
+21,22.5,Dancing,2,Beginner
+29,22.5,Running,6,Advanced
+35,21.5,Running,3,Intermediate
+42,21.9,Weight Training,3,Intermediate
+22,29.2,Dancing,2,Beginner
+44,30.9,Yoga,1,Beginner
+18,25.7,Weight Training,1,Beginner
+31,27.2,Running,1,Beginner
+50,26.1,Cycling,4,Intermediate
+62,15.5,HIIT,5,Intermediate
+44,21.9,Walking,5,Intermediate
+36,26.4,Hiking,1,Beginner
+22,24.3,Walking,4,Intermediate
+41,21.9,Cycling,4,Advanced
+56,24.5,Walking,5,Intermediate
+49,32.6,Running,3,Intermediate
+57,27.2,Weight Training,3,Intermediate
+22,20.9,HIIT,2,Intermediate
+50,17.4,Weight Training,6,Advanced
+51,23.8,Hiking,1,Beginner
+29,23.5,Weight Training,5,Intermediate
+60,28.4,Walking,4,Intermediate
+27,19.1,Running,3,Intermediate
+27,25.9,Yoga,3,Intermediate
+47,28.2,Dancing,6,Intermediate
+63,28.6,Walking,3,Beginner
+26,19.6,Walking,3,Beginner
+22,26.6,Swimming,1,Beginner
+40,21.1,Yoga,2,Beginner
+37,18.6,Walking,2,Intermediate
+37,20.3,Cycling,5,Intermediate
+38,18.1,Swimming,5,Advanced
+34,26.0,Weight Training,3,Intermediate
+55,22.8,Walking,5,Intermediate
+42,24.7,Cycling,2,Intermediate
+56,23.3,Weight Training,6,Intermediate
+37,20.4,Yoga,2,Intermediate
+53,24.5,Walking,2,Beginner
+43,25.7,HIIT,5,Advanced
+59,20.3,HIIT,4,Intermediate
+42,27.7,Yoga,2,Intermediate
+34,25.1,Walking,2,Intermediate
+48,25.9,Cycling,4,Intermediate
+22,25.2,Walking,2,Intermediate
+23,26.9,HIIT,1,Intermediate
+40,21.4,Hiking,3,Intermediate
+45,26.1,HIIT,2,Intermediate
+18,28.8,Dancing,1,Beginner
+40,27.0,Weight Training,3,Intermediate
+53,20.5,Yoga,6,Intermediate
+21,27.0,Weight Training,3,Intermediate
+42,26.5,Weight Training,3,Intermediate
+24,31.1,Walking,2,Beginner
+46,19.8,Weight Training,3,Beginner
+38,29.0,Running,5,Intermediate
+64,29.3,Weight Training,1,Beginner
+62,20.2,Running,3,Intermediate
+46,21.9,Dancing,4,Intermediate
+33,24.0,Running,2,Intermediate
+22,25.1,Walking,6,Advanced
+19,27.7,Running,3,Intermediate
+36,26.9,Yoga,2,Beginner
+44,19.8,Running,1,Intermediate
+26,20.4,Swimming,1,Intermediate
+50,22.1,Weight Training,4,Intermediate
+22,15.5,Yoga,3,Intermediate
+33,26.8,Weight Training,7,Advanced
+29,29.7,HIIT,3,Intermediate
+48,29.5,Running,6,Intermediate
+45,16.6,Cycling,4,Intermediate
+41,33.3,Cycling,0,Beginner
+48,23.5,Running,3,Intermediate
+60,27.6,Cycling,6,Intermediate
+43,23.9,Swimming,3,Intermediate
+61,25.3,Running,2,Beginner
+55,25.1,HIIT,4,Intermediate
+23,23.5,Walking,6,Advanced
+53,27.2,Dancing,3,Beginner
+40,22.0,Running,4,Intermediate
+27,23.9,Hiking,2,Intermediate
+52,21.6,HIIT,2,Intermediate
+51,21.9,Yoga,4,Intermediate
+25,29.2,Cycling,2,Intermediate
+28,18.7,Walking,4,Intermediate
+36,23.4,Walking,6,Intermediate
+44,20.0,Yoga,3,Intermediate
+27,26.8,Weight Training,3,Intermediate
+41,31.6,Running,3,Intermediate
+22,27.9,Dancing,2,Intermediate
+64,20.4,Walking,3,Beginner
+42,28.4,Cycling,3,Intermediate
+58,28.9,Walking,2,Beginner
+41,28.3,Running,3,Intermediate
+63,22.7,Cycling,4,Intermediate
+50,22.6,HIIT,1,Beginner
+36,20.9,HIIT,6,Intermediate
+34,21.0,Hiking,5,Intermediate
+45,25.4,Yoga,4,Intermediate
+53,24.2,Swimming,6,Intermediate
+31,29.0,Running,4,Intermediate
+20,24.6,Walking,2,Beginner
+25,27.1,Running,2,Beginner
+65,27.9,Walking,2,Beginner
+47,23.4,Cycling,2,Intermediate
+35,18.0,Hiking,7,Advanced
+21,29.3,Walking,5,Intermediate
+20,25.0,Cycling,4,Intermediate
+54,21.3,Walking,3,Beginner
+61,17.6,Weight Training,2,Beginner
+62,15.5,Yoga,4,Intermediate
+65,27.1,Running,4,Intermediate
+47,25.6,Running,3,Intermediate
+22,21.1,Running,1,Beginner
+36,31.6,HIIT,1,Beginner
+49,19.3,Weight Training,6,Advanced
+46,23.6,Weight Training,2,Intermediate
+24,24.3,Yoga,1,Beginner
+28,27.2,Weight Training,3,Beginner
+26,27.0,Walking,3,Beginner
+24,26.3,Walking,1,Beginner

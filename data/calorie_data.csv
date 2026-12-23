@@ -1,16 +1,5001 @@
 weight,activity,duration,calories
-70,walking,30,150
-80,running,45,520
-65,cycling,60,400
-90,running,30,380
-75,walking,60,220
-85,cycling,45,350
-60,running,20,240
-95,walking,45,210
-70,cycling,30,230
-80,walking,60,270
-65,running,45,490
-85,running,30,360
-75,cycling,60,420
-90,cycling,45,380
-60,walking,30,130
+42.7,Walking,13,49.0
+94.6,Jump Rope,63,1312.4
+116.0,HIIT,71,1181.7
+106.3,Yoga,89,311.0
+62.2,Yoga,71,213.3
+44.3,Hiking,26,101.0
+115.2,Walking,47,397.1
+115.0,HIIT,56,1316.7
+82.6,Cycling,119,1053.5
+91.4,Walking,66,442.4
+77.0,Weight Training,78,568.0
+73.6,Dancing,90,663.8
+49.6,Jump Rope,47,315.3
+47.7,Jump Rope,116,834.8
+58.6,Jump Rope,83,983.2
+106.9,Jump Rope,103,1608.2
+51.7,Weight Training,91,415.4
+58.1,Running,77,934.0
+83.9,Hiking,8,65.3
+57.2,Yoga,72,189.4
+53.1,Weight Training,20,80.1
+85.1,Swimming,74,811.5
+69.4,Running,86,869.6
+90.1,Dancing,68,726.5
+113.0,Jump Rope,40,662.2
+52.1,HIIT,11,87.1
+113.1,Yoga,82,552.0
+112.2,Hiking,86,801.6
+106.3,Weight Training,60,650.6
+90.5,Yoga,88,449.7
+89.6,Yoga,95,431.5
+91.1,Cycling,64,849.0
+95.2,Walking,10,71.1
+41.3,Weight Training,105,268.2
+116.6,Hiking,59,998.9
+86.8,Walking,83,616.3
+102.5,Hiking,110,1260.9
+70.2,Hiking,47,388.7
+41.0,Cycling,77,438.1
+80.8,HIIT,7,92.8
+80.6,Running,107,990.4
+75.0,Jump Rope,11,136.9
+67.2,Jump Rope,67,916.3
+60.0,Swimming,45,415.1
+82.2,Walking,9,53.5
+70.0,Dancing,58,391.2
+117.6,Yoga,113,702.8
+53.8,Hiking,24,132.7
+65.6,HIIT,38,507.8
+63.5,Jump Rope,26,349.2
+83.5,Jump Rope,19,244.3
+79.9,Running,31,281.6
+91.5,Swimming,71,981.5
+116.0,Yoga,95,534.7
+62.8,Yoga,85,344.6
+95.4,Walking,94,663.6
+42.0,Weight Training,88,215.9
+61.0,Running,49,498.3
+77.1,Jump Rope,109,1670.5
+42.5,HIIT,24,227.2
+89.4,Dancing,86,944.2
+94.3,Jump Rope,17,260.3
+99.7,Swimming,93,1558.9
+81.3,Dancing,15,96.2
+88.3,Yoga,30,132.3
+71.7,Swimming,50,597.9
+43.3,Dancing,85,297.5
+48.0,Swimming,10,86.6
+92.4,Walking,34,213.7
+119.6,Yoga,43,181.7
+41.3,Jump Rope,89,651.3
+84.6,Running,116,1923.9
+100.1,Yoga,76,315.6
+106.1,Running,63,1240.3
+83.6,HIIT,44,443.2
+89.6,Yoga,100,535.1
+95.7,Swimming,17,234.5
+108.7,Cycling,19,209.8
+49.8,Weight Training,28,107.0
+114.1,HIIT,36,814.4
+42.1,Dancing,58,246.3
+106.9,Yoga,114,506.0
+46.1,Running,80,519.8
+55.6,Hiking,49,373.7
+40.3,HIIT,29,213.1
+75.6,Jump Rope,80,1210.2
+66.7,Walking,34,175.1
+53.3,Swimming,118,1055.8
+76.1,Jump Rope,60,765.9
+72.2,Hiking,68,532.5
+101.4,Yoga,109,640.4
+111.5,Hiking,40,421.1
+92.2,Hiking,59,525.3
+50.0,Swimming,66,575.9
+63.6,Hiking,36,320.6
+113.1,Cycling,11,206.1
+47.1,Cycling,37,163.1
+72.5,HIIT,18,312.2
+115.4,HIIT,83,1282.8
+116.1,Running,5,80.4
+72.9,Hiking,41,330.2
+93.4,Running,107,1872.9
+76.5,Hiking,70,635.8
+100.3,Walking,82,697.3
+42.5,Jump Rope,82,612.6
+51.5,Jump Rope,39,367.2
+89.1,Jump Rope,78,1196.3
+58.6,HIIT,30,418.7
+93.3,Yoga,78,389.1
+68.1,Jump Rope,84,1067.2
+110.9,Cycling,106,1290.6
+105.5,Jump Rope,111,1941.9
+79.4,Weight Training,7,40.1
+101.8,Yoga,39,221.5
+61.7,Weight Training,68,249.5
+79.5,Weight Training,42,251.0
+55.8,Walking,76,332.5
+108.9,Running,104,1813.4
+105.8,Cycling,34,477.7
+112.2,Running,108,1927.7
+110.2,Yoga,107,444.6
+116.8,HIIT,111,1993.3
+58.3,HIIT,13,88.6
+114.5,Yoga,39,166.0
+85.7,Hiking,19,161.8
+73.8,Weight Training,18,101.3
+84.8,Walking,11,53.9
+67.4,Jump Rope,56,863.8
+63.1,Weight Training,15,60.8
+59.3,HIIT,39,341.2
+46.6,Weight Training,118,567.1
+79.7,Weight Training,107,562.3
+111.0,Walking,113,893.5
+90.4,Weight Training,9,76.8
+81.7,Jump Rope,81,1125.6
+74.3,Swimming,78,674.6
+77.2,HIIT,20,310.7
+56.7,Walking,110,502.0
+105.8,Swimming,51,750.6
+55.9,Yoga,118,247.5
+97.3,Dancing,18,118.0
+100.8,Cycling,80,1150.2
+86.0,Cycling,20,195.5
+109.0,Yoga,115,461.3
+63.3,Dancing,75,437.4
+110.5,Hiking,13,196.2
+98.4,Walking,29,187.3
+103.9,Cycling,46,555.6
+93.2,Hiking,6,56.0
+107.7,Walking,6,56.8
+119.4,Hiking,112,1610.0
+73.6,Cycling,118,1426.2
+105.1,Dancing,67,526.1
+99.6,Cycling,109,1451.7
+76.2,Yoga,81,271.8
+114.2,HIIT,8,137.8
+71.6,Running,87,958.3
+85.2,Weight Training,7,47.7
+48.5,Weight Training,99,362.6
+58.1,Jump Rope,47,515.4
+107.3,Dancing,21,161.9
+71.7,HIIT,34,430.6
+71.5,Yoga,84,242.0
+59.7,Yoga,103,319.3
+79.3,Yoga,71,220.2
+104.5,Hiking,23,301.9
+111.6,Swimming,109,2039.8
+45.6,Running,96,752.7
+86.0,Swimming,52,788.4
+77.4,Walking,69,352.2
+89.1,Running,116,1706.8
+75.8,Walking,48,262.1
+71.9,Jump Rope,7,100.9
+77.8,Jump Rope,21,226.2
+86.6,HIIT,74,969.2
+80.1,Yoga,120,534.3
+77.8,Jump Rope,90,990.7
+105.4,Running,76,1484.6
+99.7,Dancing,42,383.1
+67.3,Weight Training,55,360.4
+104.0,Dancing,9,104.1
+108.3,Running,48,794.0
+52.3,Yoga,77,148.4
+86.6,HIIT,110,1181.6
+62.8,Yoga,112,280.5
+99.1,Yoga,100,351.1
+59.1,Running,7,66.7
+93.7,Swimming,99,1148.3
+60.4,Cycling,30,201.3
+80.9,Swimming,76,739.4
+115.9,HIIT,114,2471.9
+70.5,HIIT,108,1088.7
+110.1,HIIT,82,1333.1
+119.0,Swimming,39,751.6
+110.0,Dancing,65,459.5
+53.3,Walking,86,435.1
+105.6,Swimming,64,830.2
+42.6,Running,51,371.9
+71.5,Swimming,51,528.4
+109.7,Dancing,74,854.2
+95.1,Swimming,9,120.7
+82.6,Dancing,120,1094.2
+71.0,Yoga,16,52.4
+105.0,HIIT,119,1833.3
+96.8,Yoga,9,54.0
+77.5,Cycling,64,686.7
+111.4,Jump Rope,53,1069.3
+58.4,Dancing,71,320.3
+53.6,Cycling,55,337.2
+91.4,Jump Rope,109,1634.0
+117.8,Cycling,6,68.5
+59.8,Jump Rope,119,1228.9
+60.0,Jump Rope,84,746.5
+51.2,Yoga,95,246.2
+108.8,Jump Rope,21,468.6
+58.1,Cycling,12,97.9
+80.3,Walking,51,330.7
+119.3,Walking,42,301.7
+41.0,Yoga,95,152.4
+84.5,Dancing,109,1004.7
+81.0,Running,54,803.4
+104.6,Yoga,94,522.4
+68.4,Jump Rope,11,143.5
+72.8,Cycling,91,1008.8
+53.4,Jump Rope,16,168.7
+99.3,Swimming,82,1218.3
+102.8,Hiking,49,635.7
+50.9,Weight Training,53,184.1
+71.5,Weight Training,37,190.5
+111.4,Running,51,821.3
+40.2,Yoga,106,217.9
+63.9,Hiking,98,655.7
+84.4,Walking,44,275.2
+66.7,Jump Rope,39,377.7
+61.8,Yoga,64,204.4
+76.8,Jump Rope,84,1053.8
+54.5,HIIT,26,263.4
+82.4,Yoga,89,275.3
+96.5,Swimming,115,1395.5
+86.0,HIIT,102,1453.0
+47.4,Running,68,440.1
+107.6,Weight Training,42,276.4
+54.0,Walking,42,148.9
+101.2,HIIT,91,1480.6
+68.8,HIIT,57,622.9
+102.6,Walking,17,124.5
+56.5,Jump Rope,83,723.3
+54.9,Yoga,21,49.9
+79.8,Jump Rope,119,1380.0
+42.6,Walking,53,180.7
+58.0,Running,44,483.7
+97.9,Yoga,11,77.1
+107.0,Running,24,503.1
+46.5,Swimming,114,652.1
+110.6,HIIT,67,1334.1
+103.8,Running,109,1488.5
+109.6,HIIT,115,2779.5
+95.9,Running,10,151.8
+93.9,Running,49,648.4
+82.0,Weight Training,102,786.5
+92.2,Jump Rope,62,1178.2
+113.5,Running,64,1536.8
+48.0,Cycling,71,318.0
+65.3,Dancing,86,501.1
+45.8,Dancing,113,441.2
+115.6,Weight Training,107,923.0
+75.6,Yoga,77,267.0
+94.0,Swimming,71,939.4
+107.3,HIIT,46,854.1
+119.3,Weight Training,18,144.7
+52.9,Cycling,87,741.8
+104.0,Walking,5,44.1
+111.0,Running,85,1515.5
+43.9,Dancing,62,257.4
+100.3,Yoga,96,411.7
+68.4,Yoga,115,310.1
+91.9,Yoga,69,331.0
+81.1,Jump Rope,71,986.2
+60.8,Walking,61,236.3
+50.8,Walking,48,192.8
+49.4,Cycling,15,120.8
+48.3,Yoga,8,24.7
+91.0,HIIT,88,1266.7
+68.1,Yoga,111,465.5
+57.3,Yoga,11,27.5
+95.4,Dancing,42,363.1
+94.9,Running,75,1520.3
+83.1,Weight Training,86,629.5
+114.8,Weight Training,90,839.4
+70.8,Yoga,85,238.6
+106.9,Hiking,14,145.7
+46.0,Cycling,34,273.8
+99.2,Dancing,59,746.0
+119.1,Swimming,12,174.3
+107.7,Weight Training,44,299.5
+86.4,Weight Training,49,362.5
+90.1,Hiking,118,1256.8
+68.3,Yoga,41,127.1
+94.4,Cycling,117,1675.1
+101.6,Walking,86,714.3
+119.9,Swimming,85,1016.9
+79.4,Hiking,100,793.4
+44.9,Walking,102,328.5
+87.7,Hiking,30,280.0
+49.5,Weight Training,53,263.9
+59.6,Running,66,618.7
+66.3,Swimming,118,1006.4
+98.5,Weight Training,9,55.2
+54.7,Swimming,60,466.6
+53.3,Running,29,197.5
+43.6,HIIT,28,146.0
+109.9,HIIT,93,1770.4
+95.5,Running,28,417.1
+43.2,Cycling,97,714.7
+42.3,Cycling,120,743.8
+84.7,HIIT,95,1672.8
+62.6,Jump Rope,24,248.6
+87.7,Jump Rope,21,356.0
+74.8,Dancing,55,458.2
+113.9,Jump Rope,68,1334.3
+63.0,Swimming,95,927.7
+94.3,Running,54,763.1
+44.3,HIIT,24,150.4
+116.5,Dancing,120,1575.0
+118.5,Dancing,109,989.2
+99.1,Cycling,80,758.1
+77.2,Cycling,85,684.3
+57.6,Walking,113,387.6
+105.0,Running,60,903.1
+98.9,Weight Training,21,201.4
+57.8,Weight Training,75,329.5
+76.1,Swimming,57,700.8
+77.0,Swimming,97,950.7
+106.1,Hiking,94,837.6
+94.7,Yoga,59,231.1
+91.5,Hiking,47,499.1
+92.0,Dancing,53,483.7
+61.6,Swimming,78,833.9
+69.7,Cycling,78,620.1
+43.7,Dancing,64,308.2
+103.0,HIIT,66,1154.4
+74.6,Cycling,120,1645.8
+75.1,HIIT,34,325.0
+59.6,Weight Training,25,153.9
+56.8,Dancing,97,538.2
+87.0,Cycling,113,1558.2
+58.6,Dancing,75,414.6
+45.1,Dancing,51,251.2
+101.4,Running,45,776.8
+70.1,Running,59,738.8
+70.4,Weight Training,11,55.9
+74.5,Walking,66,391.4
+105.2,Cycling,36,528.7
+65.7,Yoga,35,130.5
+100.6,Dancing,70,703.8
+115.2,Dancing,116,1357.1
+92.9,Running,28,430.3
+74.5,Hiking,110,953.0
+99.8,Walking,65,468.5
+76.6,Jump Rope,117,1633.8
+73.2,Hiking,49,422.8
+82.0,Hiking,120,1164.9
+65.4,Cycling,81,630.2
+48.3,Hiking,82,488.7
+73.2,Running,70,679.1
+49.9,Weight Training,57,207.3
+72.8,Yoga,65,269.1
+84.6,Swimming,103,1214.0
+114.5,Walking,96,844.2
+42.9,Jump Rope,7,59.0
+89.7,Swimming,85,874.9
+76.6,HIIT,101,891.8
+41.6,Yoga,91,154.7
+60.0,Swimming,62,506.9
+49.5,Hiking,43,215.3
+57.3,Walking,83,430.7
+62.0,Jump Rope,81,932.3
+72.1,Jump Rope,48,593.3
+82.3,Swimming,52,627.1
+40.1,Cycling,47,202.1
+52.9,Walking,10,42.5
+47.5,Dancing,8,35.1
+84.0,Dancing,14,83.0
+66.3,Cycling,54,595.7
+83.9,Walking,64,429.9
+57.7,Running,52,460.7
+41.9,Walking,115,373.8
+115.3,Hiking,31,389.9
+48.7,Hiking,50,211.0
+50.1,Running,33,221.4
+51.7,Jump Rope,39,396.4
+118.5,Running,72,1443.0
+89.4,Swimming,40,491.4
+88.8,Weight Training,41,269.6
+118.9,Jump Rope,82,1781.1
+47.1,Hiking,101,550.5
+118.0,Walking,29,196.7
+56.3,Running,17,154.4
+89.8,Cycling,32,576.1
+73.6,Swimming,72,942.0
+70.7,Dancing,116,982.5
+114.5,Jump Rope,23,424.4
+51.9,Swimming,9,59.3
+119.8,Dancing,66,708.5
+70.3,Yoga,119,339.6
+91.9,Weight Training,69,456.5
+117.4,Yoga,112,786.1
+44.6,Running,79,593.4
+113.8,Dancing,8,95.9
+85.4,Walking,54,318.3
+96.4,Running,94,1458.1
+51.9,Cycling,64,324.1
+82.7,Cycling,27,223.5
+93.9,Running,25,390.9
+76.5,Walking,81,435.8
+52.4,HIIT,58,609.7
+59.5,Dancing,71,418.9
+108.4,Running,48,720.0
+42.8,Cycling,44,192.6
+96.7,Weight Training,82,683.5
+120.0,Dancing,5,47.7
+40.6,HIIT,55,290.4
+52.9,Jump Rope,48,443.2
+93.9,Weight Training,95,608.2
+44.8,Yoga,89,222.3
+87.2,Running,54,798.4
+94.7,Hiking,35,330.9
+87.1,Hiking,32,364.6
+69.2,Walking,29,142.6
+95.8,Jump Rope,36,629.4
+87.5,Walking,93,560.1
+56.6,Jump Rope,10,105.9
+85.1,Hiking,8,61.5
+110.6,Running,67,1280.6
+93.3,Yoga,30,121.0
+77.7,Running,101,1743.3
+65.7,Weight Training,92,438.6
+46.9,Dancing,94,519.2
+59.6,Walking,58,326.5
+40.9,Swimming,55,269.9
+118.9,Dancing,54,529.3
+57.8,Swimming,27,192.7
+105.2,Running,70,1249.1
+53.5,Yoga,105,305.5
+62.7,Weight Training,34,174.3
+73.5,HIIT,11,108.0
+66.0,Swimming,70,780.0
+103.9,Dancing,51,411.0
+116.6,Weight Training,97,693.2
+110.0,Cycling,104,1276.6
+52.3,Dancing,115,574.8
+102.1,Dancing,50,635.7
+51.8,Yoga,109,313.6
+113.1,Walking,18,128.6
+81.4,Weight Training,48,277.5
+66.9,Weight Training,35,226.5
+52.6,Running,112,928.7
+40.9,HIIT,74,414.9
+59.8,Hiking,47,289.7
+113.1,Running,22,414.2
+103.8,Jump Rope,95,2180.2
+117.6,Running,80,1706.6
+48.1,Jump Rope,103,796.2
+87.4,Yoga,55,270.9
+60.6,Walking,22,100.5
+83.4,Dancing,43,389.7
+65.6,Running,76,676.1
+62.7,Weight Training,32,140.3
+85.9,Running,13,188.6
+54.7,Dancing,100,478.6
+77.5,Jump Rope,66,879.9
+92.1,Hiking,51,434.9
+50.3,Yoga,69,208.2
+114.4,Yoga,90,599.8
+80.5,HIIT,5,56.5
+105.6,Jump Rope,56,902.5
+92.3,Hiking,34,345.1
+96.8,Walking,15,108.3
+97.3,HIIT,9,130.9
+110.0,Running,56,1225.1
+89.1,Cycling,68,939.9
+62.3,Hiking,63,348.8
+48.0,Cycling,95,642.6
+88.5,Jump Rope,58,1024.1
+45.3,Yoga,73,152.0
+59.3,Cycling,99,784.1
+44.9,Swimming,81,395.1
+83.9,Weight Training,110,556.7
+52.8,Jump Rope,30,334.7
+88.8,HIIT,96,1562.8
+103.3,Dancing,85,708.7
+105.8,Hiking,72,853.8
+64.8,Jump Rope,5,74.8
+83.9,HIIT,67,974.2
+85.0,Cycling,104,1362.0
+77.8,Yoga,79,389.8
+92.4,Running,5,76.2
+56.8,Swimming,38,367.9
+118.3,Dancing,71,869.5
+47.8,Yoga,99,247.7
+106.3,Running,56,838.7
+87.5,HIIT,104,1067.2
+59.6,Dancing,97,457.0
+99.7,Hiking,35,423.2
+46.8,Cycling,27,216.9
+102.0,Yoga,109,589.1
+87.2,Weight Training,73,550.9
+48.9,Cycling,103,514.6
+46.4,Cycling,111,480.4
+100.1,Cycling,54,897.2
+63.4,Dancing,10,64.3
+111.1,Jump Rope,110,2488.7
+101.0,Hiking,72,705.3
+95.9,Hiking,18,189.6
+62.3,Dancing,66,506.9
+96.7,Running,8,99.0
+115.9,Hiking,38,422.1
+47.3,Walking,45,169.9
+66.1,Yoga,57,184.9
+58.8,Weight Training,70,430.5
+71.5,Swimming,102,1258.2
+99.4,Running,45,873.4
+77.9,Running,90,805.8
+85.7,Hiking,114,1158.5
+65.1,Swimming,91,995.2
+51.3,Swimming,34,227.7
+61.4,Dancing,83,591.1
+108.8,Running,37,650.9
+88.2,Dancing,60,352.0
+70.2,Dancing,78,554.8
+103.2,Weight Training,39,420.2
+45.2,Running,5,25.6
+60.3,Running,102,859.1
+58.4,Cycling,89,835.5
+118.8,Weight Training,19,153.3
+96.5,Running,48,735.0
+89.4,Yoga,35,165.0
+40.4,Running,118,839.6
+54.7,Weight Training,114,515.1
+90.8,Walking,85,555.4
+70.4,Jump Rope,56,772.0
+113.9,Walking,11,98.4
+101.2,Running,33,488.9
+75.8,Running,15,229.0
+100.0,Hiking,96,971.2
+118.0,Walking,15,124.3
+76.9,Yoga,83,307.5
+91.4,Weight Training,115,901.5
+113.5,Weight Training,40,432.7
+59.9,HIIT,84,932.1
+110.9,Hiking,106,1479.3
+47.8,Swimming,54,281.4
+91.9,Hiking,57,669.2
+102.6,Swimming,28,308.3
+89.2,Dancing,54,590.0
+79.6,Weight Training,106,869.9
+89.4,Jump Rope,81,1240.0
+52.1,Hiking,28,133.0
+57.2,Jump Rope,66,789.2
+61.6,Hiking,86,687.8
+87.8,Weight Training,13,82.3
+75.4,Walking,93,486.1
+59.6,Yoga,28,102.9
+110.6,Running,39,525.4
+69.9,Hiking,53,475.0
+75.7,Cycling,63,537.7
+72.8,Cycling,111,852.4
+54.6,Cycling,30,282.9
+98.5,HIIT,34,505.4
+75.9,Weight Training,48,337.8
+41.3,Dancing,104,441.8
+117.1,Yoga,116,662.0
+105.3,Cycling,57,766.0
+97.9,Walking,85,571.1
+109.5,Walking,111,1003.0
+112.5,Swimming,103,1694.3
+67.0,Dancing,84,728.7
+88.9,Weight Training,67,466.6
+88.7,Hiking,119,1017.0
+61.4,Running,32,244.5
+57.8,Walking,47,249.4
+49.1,Hiking,87,399.6
+92.7,Running,7,108.2
+102.5,Walking,63,467.1
+100.9,Yoga,104,437.6
+65.3,Dancing,25,163.0
+56.4,HIIT,98,993.0
+76.3,Walking,52,323.4
+83.7,Hiking,104,829.4
+113.5,Hiking,78,1117.4
+110.0,Hiking,23,231.1
+113.3,Dancing,90,1029.7
+108.0,Cycling,11,161.8
+117.2,Dancing,33,350.6
+77.2,Swimming,108,1310.5
+43.8,Hiking,106,504.0
+46.7,Weight Training,10,34.0
+71.2,Jump Rope,49,693.1
+60.6,HIIT,15,117.0
+53.6,HIIT,36,356.7
+116.3,HIIT,117,2742.1
+55.6,Jump Rope,27,326.6
+116.8,Jump Rope,79,1958.6
+100.9,Running,98,1796.2
+91.3,Hiking,107,1084.7
+94.1,Weight Training,46,283.3
+66.5,Swimming,85,634.6
+91.7,Weight Training,61,593.7
+54.9,Dancing,17,118.8
+115.0,Hiking,30,459.9
+64.1,Hiking,91,533.8
+60.4,Yoga,84,206.7
+96.9,Jump Rope,65,1341.0
+92.5,Swimming,95,1016.0
+76.1,HIIT,85,1132.0
+90.6,HIIT,44,621.9
+52.8,Cycling,39,250.8
+93.9,Cycling,114,1684.4
+61.6,Walking,117,676.2
+61.8,Running,8,86.0
+53.0,Yoga,96,240.1
+66.6,Yoga,20,60.2
+66.5,Running,104,1288.4
+76.3,Yoga,73,247.9
+55.2,HIIT,84,770.8
+55.4,Cycling,86,738.8
+83.3,Swimming,75,751.5
+50.3,Swimming,34,187.1
+95.1,Weight Training,98,946.4
+115.5,Swimming,69,1291.7
+74.1,Jump Rope,68,748.2
+112.1,Swimming,41,531.0
+47.9,Yoga,6,17.4
+43.4,Swimming,69,506.4
+97.7,Running,45,697.1
+100.9,HIIT,81,1100.7
+107.4,Cycling,47,941.6
+44.5,Cycling,117,723.6
+102.2,Jump Rope,83,1598.1
+70.1,Dancing,57,359.2
+64.3,HIIT,87,1007.7
+53.8,Dancing,80,467.4
+119.7,Hiking,76,1063.0
+45.1,Yoga,72,192.4
+106.2,Jump Rope,113,2233.7
+91.2,Swimming,41,460.3
+98.8,Yoga,55,254.9
+96.9,Weight Training,34,346.1
+108.7,Dancing,71,592.7
+54.7,Hiking,119,557.7
+40.1,Yoga,75,176.2
+87.9,HIIT,28,391.9
+68.3,Cycling,111,1184.1
+49.9,Hiking,96,445.8
+54.9,Weight Training,56,236.9
+66.5,Weight Training,22,102.9
+45.6,Jump Rope,51,469.4
+44.6,HIIT,98,770.2
+113.3,Walking,71,576.6
+65.0,Cycling,26,191.2
+118.6,Running,23,392.3
+117.1,Jump Rope,117,2642.3
+51.4,Walking,56,263.1
+97.2,Cycling,84,1329.0
+88.1,Weight Training,46,298.9
+95.3,HIIT,15,252.9
+47.7,Weight Training,52,188.9
+55.1,Hiking,85,388.0
+46.1,Dancing,43,144.6
+88.3,Running,75,858.6
+118.9,Dancing,55,500.0
+93.8,HIIT,44,872.0
+96.9,HIIT,34,500.8
+118.8,Walking,35,320.4
+94.2,HIIT,34,645.7
+43.2,Jump Rope,88,710.7
+109.4,Weight Training,44,395.2
+69.2,Walking,90,513.7
+40.3,Weight Training,41,108.7
+80.6,Dancing,42,282.6
+115.0,Jump Rope,112,1961.5
+60.6,Running,106,1175.7
+79.3,Dancing,51,473.9
+53.9,Dancing,36,216.6
+44.6,Running,88,756.8
+46.4,Hiking,13,66.6
+98.2,Yoga,57,347.7
+109.1,Weight Training,74,867.7
+51.5,Yoga,83,218.5
+63.1,Jump Rope,17,213.8
+55.6,Dancing,5,32.3
+42.1,Jump Rope,37,304.7
+84.3,Dancing,18,113.9
+96.0,Dancing,63,513.8
+91.8,Walking,111,751.0
+71.0,Cycling,38,321.4
+84.4,Jump Rope,57,804.3
+47.5,Weight Training,29,104.0
+52.3,Walking,10,43.0
+114.5,Walking,86,681.2
+100.9,Weight Training,34,300.2
+113.8,HIIT,68,1443.2
+113.3,Running,84,1238.6
+92.0,Running,102,1480.1
+114.3,Running,26,407.2
+73.3,Weight Training,72,424.4
+40.3,Walking,110,409.0
+45.0,Weight Training,61,219.6
+48.8,Yoga,9,23.2
+47.6,Yoga,35,80.9
+68.1,HIIT,97,1523.7
+96.1,Weight Training,96,766.7
+103.3,Jump Rope,41,751.1
+87.2,Jump Rope,27,354.8
+51.7,Dancing,38,193.1
+99.8,Jump Rope,33,509.1
+68.4,Weight Training,90,485.4
+41.0,Yoga,102,257.6
+62.4,Cycling,10,58.6
+66.4,Weight Training,90,436.9
+61.9,Running,92,712.1
+104.9,Dancing,76,718.8
+100.8,Hiking,106,934.3
+95.6,Running,9,115.8
+51.1,Jump Rope,86,1035.0
+104.6,Running,19,378.0
+94.2,Jump Rope,109,2109.0
+55.6,Walking,62,254.0
+91.8,Yoga,15,79.4
+78.7,HIIT,91,1399.7
+75.1,Jump Rope,91,1215.4
+49.0,Yoga,58,108.0
+81.5,Dancing,41,377.1
+48.0,Jump Rope,7,72.2
+53.1,Cycling,110,658.4
+50.6,HIIT,26,238.5
+116.3,Jump Rope,102,2080.7
+62.8,Swimming,73,590.1
+68.4,Jump Rope,84,1079.1
+65.8,Hiking,85,623.7
+111.9,Hiking,104,1509.5
+85.0,Jump Rope,8,135.9
+113.5,HIIT,119,1700.8
+64.0,Cycling,10,105.3
+49.2,Jump Rope,120,1181.2
+84.5,Swimming,35,452.6
+67.6,Weight Training,103,628.7
+104.2,Swimming,14,247.4
+110.4,Swimming,58,945.8
+77.8,Running,67,704.4
+117.7,Dancing,115,1226.4
+84.2,Running,19,245.5
+61.7,Walking,9,47.1
+79.1,Dancing,80,534.6
+43.0,Weight Training,10,40.2
+104.3,Yoga,95,532.1
+48.1,Jump Rope,9,85.9
+64.7,Swimming,117,1040.4
+85.2,Running,66,1084.1
+43.4,Jump Rope,115,1025.5
+46.3,Running,19,103.8
+95.7,Weight Training,36,344.7
+45.7,Dancing,57,196.5
+78.2,Dancing,8,71.7
+67.1,Swimming,16,144.5
+58.2,Jump Rope,43,426.1
+55.1,HIIT,90,676.2
+101.1,Yoga,87,374.7
+116.1,Running,15,327.5
+51.2,Swimming,11,86.1
+116.8,HIIT,81,1138.9
+87.6,Dancing,46,350.2
+91.3,Walking,96,669.6
+96.8,Jump Rope,39,662.4
+96.3,Hiking,47,396.1
+105.6,Dancing,30,278.0
+78.7,Yoga,35,166.5
+82.7,Running,86,1254.7
+65.9,Cycling,59,556.9
+48.4,Hiking,81,416.7
+93.2,Hiking,14,152.3
+42.7,HIIT,67,576.1
+62.1,Running,58,479.0
+47.5,Running,110,704.4
+55.3,Yoga,54,186.9
+91.1,Weight Training,16,138.8
+90.3,Walking,85,585.9
+73.7,HIIT,22,221.8
+47.2,Weight Training,110,360.1
+74.7,Walking,49,219.0
+68.2,Walking,96,621.1
+97.6,Yoga,81,428.1
+86.3,Jump Rope,58,928.9
+79.3,Hiking,72,824.2
+79.0,Yoga,26,81.6
+117.3,Cycling,13,209.5
+100.5,Dancing,93,781.6
+79.8,Yoga,116,393.6
+78.3,Swimming,104,1441.7
+42.1,Yoga,40,95.9
+115.4,Walking,46,359.8
+65.5,Swimming,46,333.0
+60.5,Weight Training,86,421.8
+120.0,Dancing,77,609.8
+97.5,Jump Rope,97,1726.9
+43.8,Jump Rope,114,829.4
+45.0,Weight Training,50,158.4
+42.0,Running,81,456.9
+88.0,Swimming,63,740.5
+45.7,Dancing,115,582.6
+114.7,Walking,46,343.1
+115.0,Hiking,26,344.1
+83.7,HIIT,48,668.8
+89.3,Cycling,76,1020.4
+63.4,Jump Rope,115,1076.1
+45.1,Hiking,101,450.2
+99.0,Walking,7,59.4
+48.1,Running,64,569.7
+46.8,HIIT,23,150.4
+64.9,Dancing,47,279.0
+41.0,Walking,114,365.3
+74.7,HIIT,119,1119.0
+96.6,Running,22,320.1
+104.1,HIIT,21,382.0
+88.3,HIIT,85,1138.5
+107.7,Walking,52,379.2
+72.5,HIIT,55,667.7
+107.9,Hiking,106,1204.0
+80.5,Hiking,111,1008.5
+57.8,Walking,109,417.5
+115.5,Cycling,95,1683.6
+62.0,Cycling,118,818.5
+42.1,Yoga,88,164.6
+59.4,Running,107,1138.3
+69.3,Hiking,67,439.5
+68.1,Jump Rope,10,88.1
+82.0,Hiking,99,761.3
+110.7,Running,112,1953.3
+63.4,Walking,41,168.4
+81.7,Dancing,54,489.5
+67.2,Cycling,71,699.9
+105.7,HIIT,80,1521.5
+52.6,Dancing,83,398.8
+48.3,Walking,50,226.2
+80.2,Walking,104,587.9
+93.8,Walking,99,779.9
+103.6,Running,114,2212.7
+87.2,Walking,71,424.8
+101.9,Hiking,13,139.4
+71.4,HIIT,103,1354.0
+42.6,Dancing,14,53.8
+49.3,Hiking,27,135.7
+43.1,Dancing,38,162.7
+66.3,Cycling,26,270.2
+79.6,Cycling,88,1077.6
+68.5,Hiking,56,373.9
+84.8,Cycling,30,384.9
+78.4,Walking,5,31.5
+94.2,HIIT,30,526.7
+93.4,Hiking,85,846.3
+65.4,Dancing,97,602.2
+67.7,Dancing,39,312.0
+86.8,Running,13,176.4
+87.7,Jump Rope,69,974.7
+65.2,Hiking,95,735.2
+66.4,HIIT,13,133.6
+95.5,Hiking,97,978.4
+91.8,Hiking,24,214.6
+50.8,Yoga,34,91.4
+75.3,Walking,77,471.1
+111.4,Yoga,10,51.3
+42.9,Cycling,40,180.7
+108.4,Running,21,440.7
+53.1,Running,29,209.5
+80.6,HIIT,94,1720.7
+73.9,Weight Training,31,177.6
+40.8,Weight Training,10,25.8
+113.2,Jump Rope,29,582.3
+76.4,Weight Training,15,81.9
+116.3,HIIT,77,1557.4
+62.9,Walking,117,450.2
+109.3,Hiking,24,310.4
+113.8,Yoga,89,558.9
+84.5,Running,47,723.1
+56.2,Hiking,13,89.0
+94.8,Jump Rope,84,1258.5
+83.9,Walking,29,195.2
+115.6,Running,64,1545.8
+75.1,Walking,63,340.1
+61.5,Cycling,74,466.9
+51.1,Walking,20,69.5
+95.9,Jump Rope,34,536.1
+117.9,Weight Training,90,1082.6
+42.3,Dancing,113,492.8
+99.2,Jump Rope,6,100.1
+114.2,HIIT,53,1230.4
+46.0,Weight Training,107,374.6
+48.8,Walking,38,150.4
+95.4,Walking,56,308.7
+91.8,HIIT,109,1197.1
+45.5,Walking,117,368.4
+106.8,Walking,81,569.0
+81.9,Cycling,85,781.5
+112.6,Hiking,76,983.0
+110.2,Yoga,37,174.4
+105.0,Jump Rope,107,1618.3
+81.3,Yoga,8,32.1
+60.1,Running,11,81.6
+80.5,Swimming,74,1045.0
+48.1,Walking,102,372.7
+92.7,Jump Rope,99,1601.3
+50.7,Running,83,681.7
+80.9,Swimming,48,585.2
+44.4,Dancing,46,205.5
+64.0,Weight Training,54,368.4
+58.6,Yoga,34,129.3
+89.6,Weight Training,53,386.9
+102.9,Jump Rope,17,342.9
+44.6,Cycling,42,304.4
+108.0,HIIT,114,1510.3
+108.9,Hiking,87,952.6
+67.4,Weight Training,21,118.0
+92.7,Yoga,38,171.7
+72.2,Running,35,379.0
+52.3,Cycling,37,235.1
+82.3,Dancing,85,500.1
+46.9,Weight Training,108,436.1
+110.3,Swimming,87,1525.5
+113.9,Yoga,61,376.2
+105.7,Weight Training,23,179.0
+85.0,Weight Training,21,119.3
+84.6,HIIT,99,1672.2
+118.8,Cycling,83,1494.2
+59.8,HIIT,64,674.5
+46.1,Yoga,71,143.4
+85.0,Dancing,103,650.7
+66.3,Running,99,1368.5
+65.8,Running,15,149.7
+40.6,Yoga,50,99.3
+87.7,Weight Training,9,89.3
+61.1,HIIT,49,568.5
+55.0,Yoga,78,248.9
+43.2,Dancing,29,130.8
+69.1,Yoga,22,69.7
+110.3,Running,61,1255.6
+66.9,Running,65,838.0
+94.3,Dancing,87,948.7
+100.5,Running,6,105.3
+66.2,Dancing,33,222.0
+105.7,Cycling,95,1071.5
+95.4,Walking,84,570.3
+84.7,Swimming,109,1416.5
+40.1,HIIT,99,613.9
+42.8,Yoga,102,220.1
+119.3,Jump Rope,64,1489.7
+102.6,HIIT,116,2449.6
+115.0,Yoga,53,391.9
+112.2,HIIT,109,2156.6
+41.6,Dancing,50,206.4
+103.3,Yoga,56,349.2
+76.1,Running,84,871.9
+103.2,Yoga,51,221.8
+40.5,Hiking,22,111.0
+63.1,Cycling,108,1085.7
+100.1,Dancing,57,608.5
+103.4,Weight Training,112,730.5
+89.6,HIIT,51,727.8
+64.1,Swimming,117,1234.1
+64.8,Dancing,74,437.4
+117.3,Walking,94,766.4
+75.1,Cycling,92,1052.8
+75.8,Yoga,28,114.6
+84.2,Yoga,99,537.1
+72.8,Yoga,114,366.2
+84.2,Running,81,1334.0
+74.6,Cycling,114,957.5
+106.1,Walking,103,790.7
+112.7,Weight Training,82,613.2
+114.6,Swimming,60,930.7
+85.1,Weight Training,104,837.7
+75.4,Weight Training,26,154.0
+96.4,Jump Rope,70,1167.8
+107.1,Weight Training,99,653.2
+85.0,HIIT,114,1365.2
+96.0,Weight Training,35,289.3
+100.0,HIIT,15,192.9
+94.1,HIIT,43,546.4
+99.7,Swimming,105,1860.5
+56.7,Cycling,65,431.8
+79.9,Jump Rope,11,194.4
+87.1,Swimming,18,245.6
+40.2,Weight Training,44,180.5
+108.5,Running,44,729.4
+88.8,Yoga,20,78.0
+50.3,Weight Training,62,347.0
+105.3,HIIT,60,1200.1
+97.4,Weight Training,28,184.4
+100.7,Swimming,31,446.8
+71.4,Dancing,82,558.1
+108.3,Weight Training,115,1435.6
+73.1,Hiking,120,1076.9
+85.6,Jump Rope,69,809.4
+40.1,Weight Training,9,34.3
+91.6,Hiking,109,1176.7
+97.5,Running,115,2153.1
+85.4,Dancing,37,239.5
+79.7,Hiking,51,572.6
+104.8,Weight Training,8,78.4
+94.5,Jump Rope,97,1616.7
+62.2,Weight Training,94,574.3
+116.7,Cycling,7,106.2
+96.6,Jump Rope,86,1615.8
+119.0,Cycling,52,833.8
+117.7,Swimming,68,1065.9
+113.5,Weight Training,30,344.3
+100.4,Hiking,99,1192.6
+88.8,Swimming,51,645.4
+53.8,Yoga,102,245.1
+83.5,Walking,22,109.3
+101.2,Running,73,1331.7
+81.7,Walking,40,233.5
+109.5,Walking,117,1168.4
+48.8,Hiking,69,414.9
+70.5,Hiking,88,783.6
+80.5,Hiking,14,123.3
+74.6,Walking,83,505.1
+48.7,Walking,16,50.8
+52.3,Cycling,46,403.7
+107.0,Weight Training,30,301.3
+78.8,Swimming,5,69.0
+43.9,Yoga,73,151.0
+41.3,Running,32,188.8
+77.9,Jump Rope,64,1029.6
+53.2,Swimming,93,643.8
+96.4,Walking,25,220.2
+103.6,Jump Rope,87,1773.8
+58.3,Dancing,39,232.6
+87.4,Walking,43,283.2
+52.4,Yoga,71,196.0
+64.3,Hiking,77,594.6
+111.1,Jump Rope,81,1835.9
+83.5,Hiking,27,235.7
+110.9,Yoga,72,425.4
+58.0,Swimming,35,231.8
+66.4,Jump Rope,37,524.9
+77.7,Running,114,1555.3
+78.4,Cycling,16,193.8
+119.8,HIIT,52,990.6
+49.2,HIIT,55,455.8
+108.2,Running,33,431.5
+109.1,Weight Training,96,760.2
+84.3,Swimming,61,628.5
+67.5,Weight Training,88,601.4
+81.5,Dancing,49,350.0
+63.4,Walking,109,547.9
+103.9,Dancing,89,1014.9
+79.9,Yoga,43,132.8
+114.1,Jump Rope,116,2075.4
+89.8,Yoga,105,565.2
+81.1,Swimming,73,663.6
+96.9,Jump Rope,6,103.5
+80.3,HIIT,73,1013.8
+112.4,Running,85,1214.1
+54.8,Jump Rope,47,407.6
+117.9,Jump Rope,21,406.4
+105.0,Swimming,70,904.8
+108.9,Dancing,97,1296.0
+78.6,HIIT,42,530.2
+107.0,Swimming,57,806.3
+64.5,Walking,5,25.0
+101.0,HIIT,86,1578.2
+51.2,Cycling,105,540.3
+64.6,Jump Rope,95,1391.0
+75.7,Weight Training,54,348.5
+65.8,Yoga,10,45.9
+71.0,Running,62,650.8
+105.6,Jump Rope,114,1820.5
+60.5,Running,14,146.4
+99.6,Yoga,29,128.9
+45.9,Hiking,102,576.2
+101.3,Dancing,70,789.1
+103.4,Dancing,24,271.6
+72.1,Dancing,7,41.9
+97.8,Weight Training,52,439.0
+113.2,Cycling,74,988.3
+104.1,Hiking,102,1342.0
+71.2,Hiking,107,834.7
+78.7,Dancing,58,407.7
+102.3,HIIT,54,1063.4
+63.4,Running,113,1187.7
+104.3,Weight Training,95,852.7
+66.2,Yoga,29,82.2
+104.5,Hiking,84,1042.0
+46.9,Swimming,87,525.8
+43.6,Swimming,32,141.0
+119.8,Walking,118,1240.4
+109.6,Hiking,39,381.0
+110.6,Jump Rope,68,1407.0
+116.1,Walking,62,464.4
+75.1,Yoga,85,280.7
+62.9,Yoga,109,379.9
+50.4,Yoga,50,90.7
+80.1,Dancing,49,403.9
+57.6,Running,92,946.3
+114.8,Swimming,115,2250.3
+40.3,Running,110,668.7
+51.5,Cycling,92,818.4
+59.7,Dancing,86,546.6
+55.9,Dancing,94,505.1
+58.1,Walking,113,482.1
+92.5,HIIT,6,83.8
+66.2,Cycling,73,701.4
+89.2,Running,8,89.1
+111.2,Cycling,71,918.8
+88.2,Running,50,848.6
+95.6,Yoga,40,167.8
+69.2,Dancing,108,606.3
+52.8,Weight Training,87,332.5
+65.6,Jump Rope,70,866.4
+117.1,Yoga,107,716.8
+89.7,Walking,16,126.4
+62.2,Walking,79,404.4
+76.1,Cycling,23,261.8
+106.8,Cycling,32,404.4
+93.5,Hiking,26,330.6
+84.9,Hiking,68,547.9
+110.8,Hiking,77,883.0
+93.8,HIIT,92,1212.3
+91.4,Weight Training,56,326.6
+55.2,HIIT,113,1056.7
+48.5,Yoga,48,98.8
+117.2,HIIT,23,358.4
+87.9,Jump Rope,9,100.5
+73.3,Jump Rope,19,294.6
+87.1,HIIT,56,881.6
+44.9,Walking,52,187.9
+105.8,Jump Rope,104,1790.3
+57.3,Swimming,19,172.5
+104.4,Jump Rope,35,641.5
+82.8,Weight Training,118,641.5
+62.1,Hiking,8,51.9
+42.4,Swimming,54,315.3
+105.3,Dancing,27,317.1
+54.1,Hiking,66,339.2
+44.1,Swimming,117,639.1
+100.5,Yoga,31,153.1
+68.0,Weight Training,47,219.6
+71.1,Jump Rope,57,623.4
+59.8,HIIT,97,742.6
+108.7,Hiking,119,1438.4
+63.8,Swimming,16,121.5
+56.8,Weight Training,61,210.1
+64.7,Yoga,92,225.7
+56.3,Dancing,6,35.2
+65.4,Swimming,98,786.9
+46.6,Weight Training,33,98.1
+52.7,Running,65,712.0
+73.4,Hiking,118,1019.6
+110.4,Swimming,78,946.2
+44.6,Swimming,119,679.9
+57.0,Weight Training,75,280.5
+112.7,Yoga,29,168.7
+111.2,Hiking,85,809.5
+94.4,Weight Training,76,746.7
+59.2,Weight Training,41,262.1
+73.6,Running,13,149.9
+56.9,Walking,80,299.9
+50.3,Swimming,71,593.4
+70.4,Dancing,94,627.6
+86.1,Dancing,19,170.8
+68.8,HIIT,67,553.9
+88.9,HIIT,99,1587.8
+63.7,Swimming,108,1142.4
+67.7,Running,113,1709.3
+103.3,Walking,29,206.2
+110.3,Swimming,25,374.4
+65.8,Swimming,71,590.2
+85.7,Running,58,805.0
+62.3,Cycling,32,338.7
+44.3,Walking,16,54.6
+99.0,HIIT,21,258.4
+53.7,Dancing,44,167.8
+74.1,HIIT,90,1078.8
+79.0,Yoga,12,54.7
+54.8,Yoga,17,37.3
+47.6,Swimming,35,228.5
+67.8,Running,106,1430.0
+116.2,Weight Training,119,1107.9
+89.2,Weight Training,56,355.8
+70.5,Walking,10,51.7
+43.1,Yoga,6,12.2
+88.0,Cycling,104,958.7
+47.4,Running,56,470.3
+83.4,Jump Rope,13,183.7
+100.2,Weight Training,101,860.0
+73.9,HIIT,66,900.7
+64.0,Jump Rope,45,431.0
+43.8,Dancing,57,198.9
+42.0,Hiking,31,136.1
+74.4,HIIT,113,1141.1
+110.7,Hiking,96,1251.1
+59.5,Yoga,28,58.1
+85.9,Dancing,90,894.2
+94.7,Jump Rope,25,384.4
+44.9,HIIT,57,382.8
+52.2,Dancing,91,429.6
+66.5,Weight Training,9,45.5
+93.6,Jump Rope,89,1446.8
+75.1,Cycling,31,298.2
+98.7,Dancing,86,693.3
+109.4,HIIT,62,1251.6
+100.7,Jump Rope,8,163.0
+119.4,Yoga,93,438.5
+100.3,Hiking,35,317.4
+108.2,Walking,115,823.6
+106.6,Running,102,1487.6
+98.4,Weight Training,27,270.9
+104.1,Jump Rope,74,1367.7
+114.8,Hiking,46,577.9
+78.0,Yoga,74,344.8
+91.1,HIIT,69,1017.4
+81.2,Weight Training,39,260.3
+108.1,Dancing,80,702.4
+74.5,HIIT,35,466.0
+105.6,Yoga,110,450.2
+103.9,Dancing,114,1002.8
+117.0,Running,24,456.3
+59.9,Dancing,89,508.4
+96.8,Running,112,2069.0
+100.6,Cycling,19,286.5
+114.9,Hiking,90,1004.3
+112.6,Jump Rope,113,2800.6
+85.9,Dancing,31,177.1
+86.3,Jump Rope,72,1229.7
+53.4,HIIT,97,1039.4
+118.0,Swimming,43,732.0
+60.4,Walking,32,134.5
+98.0,Running,51,870.2
+103.7,Cycling,43,720.0
+75.3,Walking,89,487.9
+56.9,Weight Training,48,222.7
+55.1,Jump Rope,48,462.4
+108.5,Dancing,114,1207.9
+80.9,Yoga,72,314.8
+47.2,Hiking,112,632.7
+97.4,Dancing,87,799.0
+60.0,Hiking,107,636.7
+110.1,Yoga,27,131.9
+64.8,Swimming,113,846.5
+56.0,Dancing,114,675.8
+46.8,Cycling,9,49.8
+80.9,Yoga,46,212.9
+76.1,Walking,52,260.4
+100.1,Jump Rope,53,770.7
+77.2,HIIT,95,1368.7
+67.5,Walking,86,339.0
+60.9,Cycling,29,185.9
+62.3,Weight Training,75,353.8
+114.2,Weight Training,118,1053.0
+53.2,Hiking,56,295.9
+119.1,Cycling,112,1893.2
+66.2,Dancing,80,625.1
+47.1,Yoga,112,257.7
+59.9,Hiking,109,621.1
+44.7,Cycling,6,28.3
+103.2,Walking,97,644.0
+81.0,Walking,26,154.5
+67.0,Swimming,100,1130.3
+93.0,Dancing,98,656.1
+90.5,Walking,34,219.0
+115.2,Swimming,12,191.1
+116.9,Running,53,997.5
+94.5,Dancing,40,476.8
+105.4,HIIT,69,1020.5
+103.4,Jump Rope,14,208.9
+79.3,Jump Rope,10,130.8
+96.4,HIIT,55,603.9
+46.3,Jump Rope,94,685.5
+100.6,Walking,41,301.8
+116.9,Hiking,42,524.1
+46.8,Jump Rope,24,164.0
+106.9,Jump Rope,37,776.5
+114.6,Swimming,39,565.9
+58.1,Hiking,35,169.7
+82.0,Swimming,44,493.3
+114.2,Walking,37,287.7
+116.8,Dancing,83,1104.8
+50.2,Cycling,44,350.9
+67.9,Running,92,1001.7
+95.9,HIIT,75,994.4
+57.7,Cycling,79,664.3
+66.0,Hiking,72,578.4
+41.9,Yoga,112,183.9
+52.3,Walking,34,124.5
+85.0,Dancing,118,914.8
+92.2,Weight Training,28,251.0
+91.9,Cycling,21,293.0
+102.3,HIIT,100,2223.1
+73.2,Weight Training,108,734.2
+61.9,Walking,15,81.9
+41.2,Jump Rope,74,530.4
+56.5,Yoga,64,226.9
+65.0,HIIT,30,431.3
+54.3,Hiking,65,476.7
+41.6,HIIT,84,726.2
+52.6,HIIT,71,633.9
+93.3,Cycling,65,707.5
+90.4,Cycling,107,1320.5
+114.9,Yoga,31,124.0
+103.9,Hiking,77,839.2
+85.4,Weight Training,41,293.7
+51.0,Swimming,117,866.1
+85.1,Jump Rope,34,596.3
+44.9,Hiking,106,440.9
+74.5,Dancing,78,416.7
+71.2,Cycling,29,227.2
+74.2,Jump Rope,93,1064.8
+62.4,Weight Training,32,128.9
+94.9,Yoga,35,180.2
+107.3,Swimming,44,602.3
+101.5,Running,84,1243.2
+90.2,Cycling,50,550.8
+83.1,Weight Training,71,418.2
+42.5,Hiking,69,376.6
+97.8,Hiking,27,250.0
+83.6,Running,31,357.2
+61.7,HIIT,40,448.5
+66.2,Walking,30,121.7
+114.8,HIIT,111,2793.5
+89.9,Swimming,49,702.7
+78.1,Yoga,51,207.6
+89.7,Jump Rope,82,1462.9
+73.1,Yoga,96,309.1
+77.6,Hiking,84,702.1
+63.2,Weight Training,68,279.0
+75.2,Dancing,118,637.4
+94.8,HIIT,109,1521.5
+43.2,Cycling,28,156.4
+103.6,Jump Rope,23,455.4
+62.6,Yoga,50,124.7
+94.6,Weight Training,101,835.6
+91.4,Running,116,1486.8
+92.2,Running,86,1193.7
+88.7,Weight Training,85,550.1
+116.7,Running,32,677.0
+80.7,Dancing,73,590.9
+98.6,Hiking,26,299.9
+96.4,Jump Rope,67,863.5
+58.9,Jump Rope,27,248.3
+62.7,Weight Training,13,74.5
+73.9,Walking,117,608.6
+62.2,Swimming,108,762.4
+69.3,Yoga,84,227.5
+71.3,Dancing,77,402.1
+88.3,Cycling,32,406.0
+57.6,Yoga,71,135.4
+104.3,Swimming,91,1319.2
+75.0,Running,67,1080.5
+96.5,Running,37,518.4
+46.5,Swimming,50,255.4
+77.6,Walking,102,567.0
+42.3,Walking,34,95.7
+94.1,Swimming,116,1997.6
+67.5,Cycling,92,729.2
+115.9,Weight Training,108,1104.7
+65.9,Walking,64,367.7
+85.1,Swimming,30,271.5
+60.6,Yoga,8,27.9
+89.6,Dancing,67,601.1
+77.4,HIIT,51,780.1
+69.7,Hiking,18,114.3
+56.3,Swimming,112,759.7
+48.9,Yoga,117,213.0
+49.6,Yoga,48,149.8
+119.9,Hiking,82,911.7
+73.0,Dancing,52,279.4
+40.2,Dancing,62,310.3
+116.2,Jump Rope,77,1443.7
+41.6,Weight Training,53,193.4
+73.5,Weight Training,97,508.7
+97.4,Dancing,26,281.2
+113.2,Cycling,82,1055.2
+97.0,Swimming,119,1521.1
+77.1,Hiking,103,788.5
+118.0,Swimming,10,163.2
+43.1,Cycling,18,85.4
+119.0,Weight Training,77,620.6
+108.0,Swimming,112,2175.6
+114.3,Hiking,102,1168.0
+60.4,Dancing,109,625.2
+51.4,Swimming,22,139.9
+93.1,Weight Training,65,527.8
+81.3,Dancing,89,774.8
+81.9,Jump Rope,77,1123.5
+114.0,Cycling,95,2037.9
+89.6,Weight Training,29,231.8
+64.9,HIIT,58,738.3
+72.0,HIIT,56,699.4
+50.7,Walking,114,400.0
+55.4,Cycling,28,258.2
+51.5,Hiking,42,282.6
+104.8,Cycling,7,91.7
+96.4,Cycling,22,240.6
+82.4,Swimming,118,1087.2
+69.9,Running,103,1293.2
+93.5,Running,35,507.7
+105.0,Swimming,86,1323.8
+110.5,Hiking,73,814.6
+83.8,Walking,110,647.7
+105.6,Cycling,39,484.2
+80.9,Walking,120,587.6
+78.0,Weight Training,47,232.3
+109.2,Cycling,88,1582.5
+70.9,Jump Rope,51,739.4
+71.7,Weight Training,82,603.3
+64.4,Jump Rope,43,541.8
+81.5,HIIT,102,1607.7
+83.6,Yoga,78,269.6
+92.8,Hiking,38,397.9
+74.4,Yoga,116,501.9
+57.4,Dancing,87,511.9
+109.3,Dancing,54,395.9
+67.7,Weight Training,20,128.8
+113.8,HIIT,117,1803.6
+56.6,Cycling,92,538.1
+84.8,Hiking,82,779.4
+82.9,HIIT,101,1646.4
+106.3,Dancing,75,647.1
+51.1,Cycling,31,158.7
+112.8,Jump Rope,32,780.9
+82.5,Yoga,14,42.0
+86.9,Running,12,131.5
+80.8,Running,89,1392.4
+42.9,Weight Training,103,472.0
+79.8,Swimming,24,295.2
+61.1,Running,71,730.2
+67.4,Yoga,19,56.3
+91.9,HIIT,53,676.4
+79.8,Swimming,96,1056.4
+47.5,Dancing,99,488.1
+45.8,Jump Rope,115,860.4
+54.9,Weight Training,41,163.6
+55.3,Dancing,115,587.4
+88.7,Yoga,95,334.3
+54.2,Running,44,328.3
+110.5,Walking,43,311.1
+56.8,Dancing,17,104.0
+47.3,Dancing,111,459.0
+110.1,Jump Rope,28,632.9
+63.6,Running,36,411.3
+74.0,Cycling,52,602.6
+116.7,Walking,20,216.1
+115.5,Walking,98,697.2
+97.2,Cycling,85,930.1
+45.5,Weight Training,23,98.2
+87.5,Walking,23,124.4
+119.1,Dancing,7,58.4
+115.8,Yoga,115,471.5
+48.5,Cycling,55,487.7
+71.7,Weight Training,81,346.4
+65.2,Jump Rope,22,269.3
+50.4,Swimming,31,210.9
+95.6,Walking,67,539.4
+61.9,Walking,29,125.3
+67.6,Hiking,76,603.8
+47.2,Running,112,957.1
+79.8,HIIT,40,569.1
+52.7,Swimming,75,532.0
+74.6,Jump Rope,111,1677.5
+51.5,Walking,108,522.5
+116.3,Hiking,5,66.0
+51.6,HIIT,17,141.3
+81.8,Yoga,119,358.4
+55.8,Cycling,112,674.5
+46.1,Dancing,42,148.5
+56.2,Swimming,65,330.2
+44.4,Yoga,71,126.4
+51.2,Swimming,82,684.9
+79.5,Cycling,92,1123.0
+92.1,Yoga,48,249.4
+47.0,Running,108,776.3
+75.3,Walking,11,56.2
+86.5,Cycling,8,79.8
+58.7,Running,116,1248.0
+69.8,Yoga,25,61.4
+45.7,Hiking,120,580.0
+57.6,Running,38,459.4
+77.3,Walking,47,299.6
+119.2,Running,8,146.0
+119.7,Weight Training,114,1369.3
+118.4,Cycling,46,514.8
+73.8,Yoga,24,62.6
+46.5,Walking,61,170.3
+65.9,Swimming,22,153.0
+59.0,Yoga,96,270.9
+41.1,Yoga,13,22.5
+47.6,Weight Training,62,174.6
+76.3,Jump Rope,50,847.4
+67.2,Yoga,9,31.8
+54.4,Hiking,11,64.9
+97.3,Weight Training,65,558.8
+68.6,Cycling,50,461.8
+108.1,Cycling,20,300.3
+59.3,Swimming,21,182.3
+83.1,Weight Training,98,789.2
+54.7,Cycling,89,661.8
+79.6,Dancing,75,477.5
+52.2,Yoga,101,160.8
+52.9,Hiking,13,88.3
+89.0,HIIT,84,1095.2
+61.1,Swimming,92,626.9
+53.8,Cycling,28,243.9
+114.4,Jump Rope,67,1333.6
+43.4,Swimming,93,487.2
+85.2,Cycling,75,812.2
+83.9,Dancing,33,273.3
+60.0,Yoga,82,266.2
+76.2,Walking,93,465.0
+47.0,Yoga,6,10.4
+97.7,Yoga,70,372.5
+57.7,Hiking,63,393.6
+55.5,Jump Rope,47,378.6
+65.2,Running,10,126.1
+112.2,Running,14,193.6
+103.7,HIIT,92,1768.2
+115.8,Walking,100,984.1
+92.2,Swimming,53,532.0
+93.0,Running,113,1727.7
+78.4,Walking,112,744.3
+112.4,Dancing,82,908.7
+80.9,Walking,72,452.2
+68.4,Walking,116,492.0
+91.2,Dancing,75,531.4
+83.7,Running,113,1726.5
+49.9,Hiking,118,508.9
+71.4,Walking,27,133.3
+65.1,Running,81,874.3
+107.7,Running,89,1344.6
+70.3,Jump Rope,100,1524.5
+105.7,HIIT,45,879.1
+75.4,Yoga,104,468.7
+100.3,Cycling,61,538.8
+50.8,Walking,49,178.9
+114.0,Weight Training,23,252.8
+78.4,Cycling,42,452.8
+60.8,Weight Training,118,650.6
+59.3,HIIT,88,947.0
+61.2,Hiking,89,490.4
+69.3,Yoga,108,308.5
+97.4,Walking,35,251.4
+116.0,Cycling,81,1177.1
+93.5,Hiking,48,535.4
+83.8,Weight Training,103,750.2
+75.9,HIIT,54,546.9
+106.3,Yoga,104,525.3
+108.0,Running,91,1481.0
+63.4,Hiking,94,591.0
+116.3,Jump Rope,112,2826.3
+71.6,Dancing,96,621.5
+104.0,Hiking,42,475.9
+117.3,Cycling,65,1332.4
+96.3,Cycling,59,822.7
+52.9,Cycling,12,90.3
+86.9,Dancing,73,472.2
+49.5,Weight Training,55,201.6
+103.1,Yoga,50,238.1
+62.5,Dancing,17,110.9
+95.6,HIIT,63,1124.5
+112.8,Dancing,72,648.5
+54.5,Dancing,17,99.3
+71.4,Walking,78,448.5
+91.8,Swimming,24,374.4
+73.6,Jump Rope,21,229.6
+54.0,Hiking,51,389.4
+42.3,Running,50,379.0
+72.5,Swimming,111,980.7
+91.9,Weight Training,12,81.1
+85.9,Jump Rope,45,568.4
+52.5,Running,90,902.3
+76.1,HIIT,33,427.4
+69.6,Cycling,118,1105.6
+61.9,Cycling,91,801.8
+98.3,Weight Training,114,822.6
+64.8,Yoga,115,345.8
+83.2,HIIT,17,254.9
+113.9,Swimming,58,1100.1
+83.1,Hiking,91,891.5
+89.4,Walking,5,30.1
+45.9,Hiking,57,266.9
+54.3,Walking,84,298.0
+48.1,Jump Rope,96,761.5
+101.2,Swimming,53,777.4
+106.9,Swimming,105,1829.3
+54.9,Walking,83,354.5
+57.5,Jump Rope,10,96.9
+65.9,Running,37,344.5
+87.3,HIIT,113,1545.4
+89.7,Jump Rope,5,84.7
+94.9,Hiking,17,197.0
+112.4,Jump Rope,44,782.0
+63.6,Swimming,120,1346.5
+92.7,Jump Rope,86,1213.7
+84.8,Hiking,22,189.5
+64.5,Swimming,50,606.6
+112.6,Running,113,1613.2
+47.6,Hiking,30,154.2
+97.0,Running,71,1147.2
+98.2,Weight Training,58,435.8
+113.2,Cycling,93,997.0
+81.5,Running,92,844.5
+65.7,Jump Rope,101,1036.5
+106.2,Running,18,362.6
+101.7,HIIT,57,794.4
+80.0,HIIT,85,1327.1
+101.4,Walking,53,457.1
+61.4,Running,82,721.4
+87.2,Jump Rope,78,1308.7
+109.2,Weight Training,48,392.4
+65.4,Running,16,149.3
+78.7,Dancing,117,788.3
+116.1,Cycling,100,1917.6
+103.9,Walking,108,788.0
+111.0,Dancing,39,383.8
+70.8,Walking,41,216.3
+119.7,Weight Training,42,528.1
+52.2,Dancing,8,39.0
+81.5,Weight Training,24,135.7
+78.3,Weight Training,40,331.9
+103.9,Swimming,119,1707.3
+112.7,Running,28,487.3
+98.5,Weight Training,63,546.5
+90.1,Hiking,68,769.1
+74.2,Walking,46,234.3
+80.8,Hiking,111,773.9
+80.7,Yoga,15,58.3
+41.6,Weight Training,105,391.3
+80.2,Running,91,1099.9
+108.5,HIIT,40,811.1
+96.7,Running,94,1720.3
+103.7,Cycling,54,856.0
+71.2,Jump Rope,117,1653.2
+82.3,Walking,9,46.4
+42.7,Yoga,8,15.6
+70.6,Weight Training,68,411.6
+78.0,Running,113,1382.9
+60.4,Cycling,12,72.0
+42.5,Swimming,95,560.2
+95.2,HIIT,113,1746.0
+74.8,Dancing,61,407.1
+73.3,Hiking,105,949.7
+60.0,Running,92,797.0
+83.0,Walking,29,176.0
+75.0,Walking,104,623.6
+77.9,Weight Training,86,595.7
+86.5,Running,6,69.9
+40.5,Cycling,70,332.4
+112.6,Hiking,80,876.6
+45.7,Hiking,97,497.5
+76.1,Hiking,94,628.9
+56.6,Cycling,60,575.6
+81.9,HIIT,39,641.7
+62.4,HIIT,27,267.2
+108.8,Running,15,255.2
+71.7,Weight Training,79,396.3
+91.1,Weight Training,116,959.8
+59.9,Swimming,14,109.4
+41.6,Jump Rope,86,677.8
+72.3,HIIT,72,966.3
+82.9,Weight Training,24,176.1
+76.8,Jump Rope,29,441.5
+117.0,Jump Rope,37,810.3
+96.5,Weight Training,84,701.1
+119.7,Cycling,39,579.3
+63.6,Jump Rope,101,1197.1
+103.1,Jump Rope,47,693.0
+84.4,Dancing,17,131.5
+88.9,Running,16,213.4
+118.9,Yoga,51,353.2
+92.3,Dancing,52,457.6
+111.9,Weight Training,90,775.7
+98.1,Dancing,60,613.1
+50.2,Walking,23,91.7
+96.0,Walking,29,238.2
+78.7,Jump Rope,70,1197.9
+113.5,Swimming,43,817.6
+104.5,Weight Training,82,869.5
+48.3,Yoga,112,211.3
+50.7,Yoga,46,92.3
+45.6,Dancing,69,341.7
+79.5,Walking,101,631.1
+46.5,Jump Rope,29,224.3
+97.9,Hiking,64,839.6
+84.2,HIIT,40,488.7
+106.9,Swimming,77,1041.3
+62.4,Running,91,1019.4
+81.5,HIIT,21,341.2
+49.4,Yoga,26,64.3
+110.8,Running,7,124.9
+54.0,Swimming,6,58.3
+48.2,Dancing,10,49.4
+56.4,Cycling,86,583.3
+104.5,Running,109,2258.6
+48.5,HIIT,52,347.7
+89.2,Running,107,1535.5
+99.7,Dancing,89,727.0
+100.1,Hiking,98,989.3
+55.2,Dancing,90,433.8
+44.9,Dancing,28,84.2
+75.9,Cycling,65,681.2
+56.2,Cycling,65,548.8
+95.9,Swimming,79,1066.8
+68.5,Yoga,97,222.4
+75.9,Hiking,18,122.9
+49.1,Jump Rope,83,736.7
+85.4,HIIT,101,1593.6
+54.8,Hiking,18,118.1
+94.3,HIIT,53,685.3
+45.7,Swimming,108,746.9
+118.1,Yoga,7,42.4
+94.8,Weight Training,23,261.0
+54.5,Walking,98,345.6
+41.1,Jump Rope,24,180.0
+66.8,HIIT,86,1062.1
+52.2,Jump Rope,109,980.0
+57.5,Weight Training,62,216.6
+109.8,Jump Rope,61,1120.7
+88.3,Dancing,54,446.6
+54.1,Weight Training,48,241.7
+84.5,Yoga,49,229.5
+60.5,Running,69,584.7
+118.1,Jump Rope,108,2930.1
+42.6,Dancing,118,432.8
+98.6,HIIT,105,2259.3
+101.8,Hiking,18,171.8
+45.4,Hiking,40,240.9
+53.7,Jump Rope,92,1029.3
+70.7,Weight Training,68,456.0
+109.5,Walking,43,408.3
+83.0,Walking,41,246.7
+92.4,Cycling,18,239.0
+102.6,Yoga,43,242.4
+106.2,Jump Rope,53,1026.2
+78.1,Yoga,53,251.5
+80.7,Walking,68,365.6
+97.4,Cycling,36,463.1
+61.1,Dancing,28,210.1
+108.4,Dancing,107,877.7
+41.7,Swimming,52,257.5
+55.7,Hiking,34,200.1
+104.0,Jump Rope,78,1353.9
+67.2,Dancing,67,525.5
+52.0,Hiking,71,358.1
+54.9,HIIT,30,303.2
+82.5,Swimming,88,1109.6
+107.7,HIIT,27,514.3
+45.7,Swimming,102,656.8
+42.4,Swimming,54,344.5
+77.2,HIIT,52,660.4
+116.5,Weight Training,50,454.5
+62.3,Weight Training,54,315.5
+116.7,Swimming,82,1226.8
+111.0,Yoga,62,344.8
+62.7,Walking,19,67.2
+105.4,HIIT,70,938.7
+94.9,Weight Training,35,342.4
+80.9,Dancing,17,105.9
+73.8,Weight Training,102,732.5
+105.2,Yoga,41,232.4
+103.4,Walking,74,442.5
+100.6,Running,24,316.4
+119.9,Swimming,44,659.8
+78.3,Swimming,49,622.8
+104.6,Swimming,20,284.0
+109.0,Swimming,117,2067.8
+56.9,Jump Rope,41,362.0
+43.4,Running,72,389.0
+72.4,Swimming,70,558.8
+108.5,Running,54,846.1
+63.1,Swimming,72,580.0
+96.0,HIIT,70,1315.8
+40.6,Walking,14,34.4
+68.4,Swimming,82,799.8
+89.2,Walking,18,115.6
+50.4,Dancing,55,301.7
+111.7,Jump Rope,47,1019.0
+52.5,Cycling,56,281.3
+112.8,Running,13,238.0
+57.3,Walking,86,346.1
+119.5,Yoga,53,337.8
+88.4,Jump Rope,12,164.8
+46.7,Weight Training,5,23.3
+45.2,Hiking,67,317.3
+46.0,Swimming,82,654.8
+87.2,Cycling,68,649.6
+104.8,Yoga,88,498.8
+72.2,Cycling,92,970.8
+75.6,Dancing,106,828.2
+87.1,Running,118,1521.0
+82.6,Yoga,107,338.4
+95.0,Weight Training,97,653.9
+77.7,Walking,54,334.7
+97.1,Yoga,63,288.0
+119.8,Yoga,76,492.5
+68.0,Cycling,24,251.5
+41.0,Running,83,567.8
+50.1,Walking,73,273.1
+84.3,Walking,65,409.8
+67.5,Yoga,101,342.1
+115.2,Walking,84,672.8
+90.2,Dancing,113,1229.4
+81.6,Cycling,118,1657.8
+103.8,HIIT,100,1740.8
+60.7,HIIT,39,477.6
+105.6,Yoga,26,147.5
+40.2,Hiking,39,168.0
+89.6,Running,87,1362.8
+114.8,Cycling,105,1642.5
+103.0,Cycling,107,1216.4
+108.3,Running,84,1159.0
+71.8,Cycling,83,724.0
+105.9,Swimming,115,1852.8
+84.1,Jump Rope,84,1296.7
+89.5,Swimming,21,266.8
+44.7,Hiking,63,322.9
+56.1,Jump Rope,46,461.6
+84.1,Dancing,78,528.3
+44.7,Running,78,548.5
+99.3,Dancing,39,286.7
+107.2,HIIT,39,626.6
+113.6,Dancing,15,139.4
+48.1,Swimming,39,226.2
+115.2,Dancing,101,1010.7
+45.4,Weight Training,80,284.3
+77.9,Walking,114,635.8
+107.2,Yoga,112,520.9
+45.6,Running,104,957.6
+41.5,Dancing,25,113.7
+42.0,Swimming,43,329.3
+80.9,Cycling,11,138.3
+104.9,Weight Training,15,115.4
+50.2,Yoga,31,92.4
+50.0,Walking,37,151.8
+85.5,Hiking,6,59.9
+58.7,Hiking,102,621.5
+98.4,Jump Rope,66,1146.3
+116.0,HIIT,81,1360.4
+101.3,Yoga,80,430.7
+110.2,Weight Training,117,1070.5
+81.6,Weight Training,22,132.0
+106.6,Running,44,642.4
+54.6,Walking,40,131.5
+45.5,Cycling,68,411.2
+92.5,Yoga,66,275.4
+44.2,Running,96,831.7
+111.4,Running,70,977.3
+95.3,Hiking,32,296.0
+116.2,Swimming,70,1053.1
+65.1,Weight Training,116,650.5
+78.9,Weight Training,72,505.1
+99.3,Jump Rope,73,1339.6
+59.4,Jump Rope,25,287.0
+83.3,Cycling,5,72.2
+92.8,Hiking,29,367.0
+118.3,Swimming,7,143.8
+99.6,Hiking,57,582.5
+49.5,Yoga,107,295.1
+78.0,Running,56,598.2
+87.1,Jump Rope,79,1293.9
+51.7,Walking,104,399.7
+74.6,Jump Rope,93,1133.8
+62.7,Walking,80,306.0
+49.5,Cycling,95,675.5
+81.0,HIIT,37,516.8
+53.3,Dancing,53,202.1
+87.2,Yoga,51,218.3
+53.6,Running,97,792.3
+97.9,Cycling,52,742.1
+55.6,Hiking,113,570.8
+111.7,Jump Rope,26,402.2
+42.1,Running,24,161.2
+81.8,Swimming,88,1147.4
+65.6,Cycling,93,1136.3
+58.0,Running,83,925.0
+77.7,Hiking,40,419.3
+107.4,HIIT,6,94.9
+113.2,Running,42,727.8
+64.3,HIIT,59,811.7
+52.3,Yoga,52,99.8
+97.6,Walking,111,972.1
+86.6,Yoga,105,275.3
+56.1,Running,94,830.5
+100.8,Cycling,7,80.7
+81.5,Hiking,19,165.6
+92.3,Jump Rope,55,1012.5
+68.7,Running,77,689.3
+75.1,Hiking,83,652.8
+54.4,Weight Training,39,147.1
+100.5,Hiking,17,152.5
+52.6,Jump Rope,43,359.4
+102.3,Swimming,96,1504.1
+103.8,Weight Training,119,728.0
+99.7,Weight Training,114,844.9
+41.6,Jump Rope,73,580.6
+61.9,Cycling,15,107.5
+77.5,Swimming,117,1131.3
+87.6,Cycling,22,274.3
+113.5,Cycling,36,618.3
+70.0,Running,117,1728.1
+110.0,Walking,63,467.2
+53.1,Dancing,27,163.7
+69.7,Walking,63,381.4
+44.2,Hiking,14,77.3
+99.4,Walking,41,357.8
+52.1,Jump Rope,115,992.1
+60.6,Swimming,39,464.6
+102.0,Weight Training,108,1107.1
+82.8,Cycling,67,914.6
+41.1,Yoga,81,169.7
+40.2,Yoga,86,222.6
+80.9,Weight Training,68,413.5
+64.4,Swimming,8,81.5
+54.4,Weight Training,111,666.4
+89.1,Hiking,60,527.0
+58.3,Yoga,81,262.7
+87.4,Swimming,69,727.3
+70.3,Running,81,840.4
+54.9,Swimming,46,329.7
+51.0,Running,102,949.7
+58.9,Running,31,320.9
+42.4,Dancing,80,391.8
+64.7,Walking,72,368.7
+112.2,Yoga,63,408.7
+106.5,Hiking,7,68.6
+69.8,Dancing,50,375.1
+86.1,Running,10,157.9
+85.4,Running,63,992.4
+106.3,Swimming,84,1574.3
+58.9,Weight Training,65,413.6
+63.7,Dancing,92,483.3
+64.1,Cycling,46,428.0
+43.3,Running,40,319.6
+65.2,Cycling,56,456.5
+110.2,Hiking,31,349.8
+113.0,Walking,98,700.2
+48.8,Swimming,98,603.9
+76.6,Running,53,665.6
+70.5,Running,96,843.8
+79.1,Dancing,7,48.7
+84.4,Walking,22,133.8
+41.6,Swimming,37,214.7
+107.4,Dancing,49,607.5
+117.9,HIIT,31,544.3
+92.3,Walking,64,373.9
+92.8,Yoga,97,505.5
+82.2,Dancing,57,560.0
+66.7,Yoga,57,210.5
+51.9,Weight Training,11,53.8
+86.7,Weight Training,37,218.6
+43.6,HIIT,98,909.1
+106.0,Running,99,1441.1
+73.7,Hiking,17,127.4
+73.2,Dancing,7,42.3
+66.2,Running,101,1119.5
+117.5,Hiking,25,284.4
+54.0,Hiking,71,362.1
+52.1,Jump Rope,100,736.2
+53.2,Swimming,96,780.0
+92.7,Yoga,68,286.6
+119.4,Hiking,48,680.3
+58.8,Running,94,875.0
+112.4,Hiking,85,1187.1
+62.3,Dancing,102,511.0
+91.8,HIIT,64,1004.8
+43.2,Swimming,114,644.0
+79.7,Weight Training,94,414.3
+92.4,Walking,12,64.8
+82.9,Dancing,39,236.2
+59.0,Swimming,97,803.3
+106.3,Walking,18,125.7
+117.6,Jump Rope,87,2377.0
+76.7,HIIT,44,584.4
+90.9,HIIT,29,370.2
+103.2,Walking,67,554.5
+59.3,Jump Rope,113,1155.7
+109.2,HIIT,109,1703.2
+62.4,Jump Rope,51,492.6
+102.1,Hiking,5,45.3
+49.0,Cycling,107,523.5
+63.1,Cycling,109,1166.6
+82.7,Dancing,75,603.4
+82.0,Weight Training,77,626.4
+108.0,Yoga,66,303.0
+119.7,Cycling,6,101.3
+48.6,HIIT,23,157.1
+61.7,Jump Rope,21,189.2
+68.6,Walking,111,624.9
+78.3,Weight Training,10,48.3
+79.5,Dancing,69,491.1
+108.5,Cycling,47,779.3
+101.6,Cycling,5,66.1
+41.5,Hiking,111,488.5
+76.4,Walking,7,37.2
+89.4,Swimming,104,1002.8
+76.8,Yoga,95,448.6
+50.5,Jump Rope,97,775.3
+71.8,Running,23,246.7
+72.9,Yoga,107,307.1
+55.0,Running,74,702.5
+100.5,Jump Rope,51,1117.1
+65.7,HIIT,84,921.1
+87.1,Yoga,44,214.9
+81.3,Swimming,37,333.3
+110.2,Running,38,868.1
+49.8,Dancing,71,290.0
+49.1,HIIT,74,579.4
+64.0,Swimming,32,239.3
+74.5,Yoga,33,137.8
+63.9,Jump Rope,114,1540.5
+101.1,Jump Rope,64,1175.6
+59.6,Yoga,104,258.4
+46.8,Swimming,43,278.5
+73.1,HIIT,38,457.4
+101.9,HIIT,37,531.0
+108.0,Weight Training,66,404.0
+98.7,Walking,95,820.6
+84.6,Yoga,63,282.2
+97.9,HIIT,39,794.0
+94.5,Dancing,116,1016.7
+58.7,Weight Training,71,324.1
+84.1,Swimming,50,551.2
+101.6,Weight Training,6,43.7
+65.4,Running,70,721.7
+92.3,Walking,77,564.4
+78.5,HIIT,112,1141.3
+80.3,Dancing,31,166.6
+47.2,Hiking,23,132.9
+93.3,Weight Training,120,874.6
+109.3,Walking,68,550.8
+51.3,Dancing,8,44.3
+69.3,Yoga,17,66.4
+43.9,Cycling,60,273.7
+42.4,Hiking,76,404.5
+119.2,Jump Rope,33,865.6
+79.5,Jump Rope,47,571.7
+68.4,Cycling,90,672.0
+62.0,Dancing,117,790.4
+118.4,Yoga,61,385.7
+60.2,Weight Training,53,206.6
+98.1,Jump Rope,46,943.8
+62.7,HIIT,20,256.5
+45.6,Running,11,82.6
+94.7,Swimming,101,989.5
+40.1,Swimming,9,43.6
+94.1,Dancing,100,833.0
+60.0,Jump Rope,33,436.8
+99.7,Swimming,85,1111.1
+101.6,Jump Rope,115,2271.7
+97.9,Jump Rope,91,1694.5
+42.0,Swimming,89,496.6
+96.3,Yoga,35,138.8
+119.2,Hiking,74,814.4
+59.4,Weight Training,79,425.7
+61.9,Running,54,641.1
+105.1,Jump Rope,9,185.9
+52.8,Weight Training,110,473.3
+92.8,Weight Training,27,186.8
+100.4,Jump Rope,117,1764.7
+43.0,Dancing,113,575.4
+84.3,Swimming,7,67.8
+86.1,Yoga,90,413.6
+64.3,Running,78,938.1
+110.1,HIIT,31,473.9
+53.0,Yoga,99,244.8
+69.1,Swimming,17,118.9
+107.9,HIIT,33,626.2
+55.3,Yoga,115,432.4
+105.7,Yoga,91,392.8
+46.3,Yoga,18,52.6
+79.1,Cycling,21,184.7
+46.0,Running,34,264.5
+94.2,Hiking,13,163.4
+103.2,Walking,26,227.7
+108.0,Swimming,71,1008.3
+118.5,HIIT,5,102.2
+93.8,Running,38,666.8
+101.5,HIIT,41,715.3
+80.5,Jump Rope,117,1970.5
+113.0,HIIT,118,1868.5
+91.5,Swimming,103,971.2
+110.7,Walking,44,384.1
+58.8,Hiking,66,459.0
+79.7,Swimming,63,653.3
+98.4,Hiking,104,959.9
+56.2,Running,91,612.3
+56.9,Running,110,1038.9
+118.2,Jump Rope,68,1287.1
+74.8,Dancing,111,782.7
+54.5,Hiking,91,489.6
+66.5,Jump Rope,90,1343.0
+71.8,Cycling,81,941.2
+89.8,Dancing,43,325.9
+113.8,HIIT,75,1528.9
+118.9,Running,46,931.5
+92.1,Running,80,1379.5
+96.0,Hiking,34,371.5
+65.7,Cycling,97,852.6
+108.6,Jump Rope,71,1764.5
+57.4,Running,87,655.3
+48.5,Cycling,30,190.0
+117.9,Cycling,96,1062.3
+109.1,Cycling,98,1507.2
+64.3,HIIT,21,179.2
+94.0,Dancing,45,446.0
+77.4,Dancing,83,502.6
+65.9,Jump Rope,106,1368.3
+62.9,Cycling,90,732.7
+50.9,Dancing,59,249.7
+83.9,Weight Training,39,317.4
+75.7,Weight Training,110,582.1
+81.0,Jump Rope,106,1669.3
+57.2,Jump Rope,109,1117.7
+115.1,Dancing,40,479.4
+91.1,Weight Training,55,319.4
+112.0,HIIT,33,856.4
+48.7,Jump Rope,115,1287.3
+89.8,Cycling,105,1513.3
+108.0,Swimming,25,301.6
+66.5,HIIT,33,370.5
+55.6,Walking,69,254.1
+61.2,Swimming,53,551.7
+61.8,Jump Rope,58,559.3
+75.8,Dancing,47,294.9
+66.1,Weight Training,83,369.1
+61.7,Swimming,109,1185.8
+91.9,Yoga,111,598.7
+44.2,HIIT,57,409.5
+67.2,Weight Training,101,597.0
+95.2,Walking,85,671.3
+54.1,Weight Training,27,155.5
+57.7,Yoga,97,310.0
+56.1,Jump Rope,45,434.0
+40.1,Hiking,77,349.8
+77.9,Dancing,88,802.9
+43.1,HIIT,114,746.4
+61.8,Swimming,115,906.3
+119.6,Yoga,98,447.0
+113.5,Running,63,1038.0
+57.2,Dancing,51,275.8
+64.8,Hiking,56,353.9
+77.1,Hiking,115,1011.6
+107.6,Swimming,28,321.6
+104.2,Swimming,65,1017.7
+50.1,Hiking,83,524.0
+50.0,Weight Training,7,30.0
+73.3,Jump Rope,78,1048.6
+109.6,Yoga,35,131.0
+110.6,Yoga,37,229.9
+48.6,HIIT,77,724.3
+85.9,Hiking,6,49.2
+52.5,Swimming,23,196.8
+94.9,Hiking,57,483.2
+113.3,Cycling,72,1262.8
+76.4,Yoga,17,47.1
+46.6,Dancing,46,232.0
+86.3,Dancing,40,278.3
+72.7,Dancing,66,324.5
+104.9,Swimming,39,608.6
+67.2,Hiking,5,49.0
+110.0,Dancing,66,604.1
+61.9,Dancing,103,635.7
+52.6,Walking,72,304.0
+64.5,Jump Rope,46,604.2
+42.8,Dancing,60,182.6
+62.5,Jump Rope,21,239.4
+92.8,Cycling,32,524.9
+51.4,Jump Rope,55,494.2
+48.9,Running,73,526.2
+50.6,Yoga,61,176.6
+46.2,HIIT,116,868.0
+110.0,Yoga,78,384.4
+115.5,HIIT,7,107.7
+43.7,Cycling,65,493.9
+100.8,HIIT,72,1457.7
+99.0,HIIT,10,189.4
+119.8,HIIT,49,937.9
+67.8,Cycling,106,904.7
+62.8,Swimming,46,316.8
+76.2,Cycling,57,474.6
+108.5,Yoga,30,116.0
+98.3,Weight Training,13,70.6
+77.7,Swimming,41,531.6
+59.6,Yoga,94,219.9
+98.2,Cycling,119,1301.9
+108.4,Cycling,81,1181.8
+72.0,HIIT,101,1093.1
+93.5,Hiking,80,686.4
+72.0,Cycling,81,650.0
+78.3,Hiking,54,459.2
+82.0,Weight Training,12,83.9
+102.1,Running,52,1096.1
+118.2,Swimming,105,1829.5
+75.5,Walking,67,363.5
+67.4,Walking,93,521.0
+69.9,Swimming,10,111.1
+50.7,Yoga,28,78.9
+63.8,Jump Rope,39,516.7
+46.9,Running,46,371.4
+74.2,Hiking,119,954.7
+53.4,Cycling,58,354.6
+67.7,Running,81,650.3
+103.5,HIIT,79,1736.0
+59.7,Jump Rope,53,408.8
+89.0,HIIT,117,2100.0
+112.1,Running,30,670.9
+85.4,Running,9,123.6
+55.5,Swimming,91,572.3
+67.6,Yoga,80,258.2
+87.2,Dancing,35,264.8
+80.5,Cycling,105,1616.2
+51.9,Running,23,231.8
+75.7,Dancing,34,280.7
+83.4,Running,22,286.7
+61.4,Walking,26,139.2
+89.0,Yoga,89,367.0
+45.6,Yoga,86,148.6
+66.9,HIIT,79,789.2
+104.3,Hiking,104,899.9
+60.7,Dancing,13,81.6
+88.4,Cycling,76,1108.0
+72.8,Dancing,18,128.6
+65.3,HIIT,115,1332.8
+113.3,Walking,78,698.6
+67.5,Dancing,93,526.4
+58.9,Running,71,462.4
+112.7,Weight Training,49,571.1
+99.7,Jump Rope,84,1773.3
+94.5,Cycling,101,1377.9
+44.0,Cycling,25,130.7
+50.5,Yoga,106,321.8
+91.1,Hiking,89,1053.3
+56.8,Cycling,14,123.4
+58.1,HIIT,113,961.8
+102.3,Yoga,25,126.5
+62.9,Running,74,842.9
+45.7,Jump Rope,20,185.9
+42.9,Hiking,27,132.1
+75.5,Weight Training,79,495.7
+89.4,Running,83,1419.1
+109.5,Running,84,1519.3
+48.9,Yoga,44,101.5
+55.7,Weight Training,100,326.4
+82.4,Weight Training,10,58.6
+69.1,Cycling,104,1076.3
+78.6,Weight Training,40,181.7
+113.9,Cycling,76,969.0
+83.6,HIIT,110,1945.0
+73.2,Jump Rope,34,519.7
+119.2,HIIT,52,785.8
+45.2,Walking,101,314.9
+114.6,Dancing,105,1298.6
+80.1,Walking,32,195.2
+80.3,Dancing,64,524.8
+113.8,Walking,43,356.9
+80.6,Weight Training,64,414.0
+75.1,Running,48,637.4
+61.8,Walking,5,17.8
+92.7,HIIT,112,1523.9
+85.6,Jump Rope,78,903.1
+57.1,Running,58,405.7
+96.8,Dancing,17,125.5
+91.5,Swimming,13,206.7
+71.8,Swimming,60,504.4
+40.4,Cycling,80,404.5
+75.7,Yoga,35,102.7
+40.5,Running,91,665.6
+46.0,Yoga,50,103.1
+74.4,Cycling,6,83.7
+46.6,Walking,67,219.3
+62.1,Swimming,26,234.4
+92.4,HIIT,6,98.5
+64.7,Jump Rope,20,195.4
+119.8,Swimming,38,779.8
+113.3,Swimming,64,1247.6
+86.8,Jump Rope,119,1639.5
+117.4,HIIT,30,686.0
+109.4,Hiking,11,115.9
+65.5,Dancing,27,198.7
+100.0,Hiking,42,518.8
+50.9,Dancing,28,170.3
+94.8,Yoga,42,173.0
+79.3,Swimming,117,1480.9
+41.3,Swimming,49,301.0
+61.9,Cycling,78,554.4
+116.4,Jump Rope,84,1854.3
+65.3,Jump Rope,20,255.9
+54.5,Hiking,33,222.8
+55.0,Running,53,603.1
+78.3,Yoga,58,164.8
+107.4,Cycling,6,80.2
+100.6,Hiking,79,767.9
+74.9,Cycling,39,374.5
+56.7,Running,42,378.2
+43.7,Weight Training,74,344.0
+77.0,Hiking,115,900.4
+105.2,Dancing,105,1274.7
+98.4,Walking,118,785.2
+72.7,Swimming,52,496.9
+87.6,Running,18,291.3
+74.9,Swimming,30,349.8
+86.3,Weight Training,44,286.1
+81.4,Cycling,39,504.6
+94.5,Walking,29,199.8
+80.6,Weight Training,22,136.5
+115.2,Walking,26,228.7
+74.2,Cycling,81,816.8
+41.3,Walking,61,192.3
+58.9,Walking,9,41.5
+80.0,Yoga,70,288.6
+83.2,Hiking,102,951.7
+84.2,Jump Rope,54,984.7
+97.2,Walking,41,330.5
+62.0,Walking,36,151.7
+93.2,Swimming,49,534.6
+96.3,HIIT,37,597.9
+72.9,Jump Rope,112,1335.4
+72.2,Hiking,120,783.4
+54.3,Swimming,44,342.2
+73.1,Running,112,1120.6
+102.9,Walking,104,647.4
+112.7,Running,13,253.6
+87.5,Walking,61,328.7
+63.9,Hiking,81,651.9
+94.6,Cycling,53,782.4
+99.2,Hiking,57,645.5
+66.6,Weight Training,62,281.3
+106.1,Weight Training,84,721.0
+45.9,Yoga,39,63.3
+40.9,Hiking,74,338.6
+49.8,Walking,33,131.7
+52.5,Walking,108,476.1
+110.3,Yoga,14,67.5
+74.0,Swimming,12,173.5
+62.0,Weight Training,9,39.9
+74.3,Jump Rope,45,689.8
+71.6,Weight Training,75,581.9
+64.1,Cycling,119,932.3
+51.0,Swimming,57,341.2
+92.5,Jump Rope,26,333.5
+50.9,Cycling,47,456.1
+102.0,Weight Training,19,122.5
+56.1,Weight Training,59,296.1
+98.5,Jump Rope,89,1504.8
+104.4,Jump Rope,9,181.0
+50.0,Yoga,95,259.8
+46.9,Swimming,31,176.0
+116.0,Swimming,82,1375.6
+77.0,Yoga,99,450.9
+90.4,Cycling,95,1016.9
+41.9,HIIT,82,778.6
+62.3,Cycling,85,908.3
+80.4,HIIT,26,251.3
+110.9,Jump Rope,20,416.6
+61.7,Dancing,49,251.3
+102.0,Running,75,1321.8
+93.0,Jump Rope,76,1648.5
+49.2,Walking,95,390.7
+63.5,Swimming,40,435.0
+59.0,Running,105,885.6
+75.4,Running,57,724.3
+90.8,Running,33,470.2
+74.7,Walking,90,585.3
+59.6,Hiking,19,106.2
+95.7,Walking,52,336.9
+86.8,Swimming,95,934.5
+81.5,HIIT,94,1117.9
+84.4,Dancing,34,241.0
+57.8,Hiking,24,112.9
+94.4,Running,8,119.0
+71.0,Dancing,15,128.7
+69.1,HIIT,100,1031.1
+52.0,Running,95,908.5
+87.7,Yoga,63,267.0
+88.2,Dancing,71,786.9
+67.2,Swimming,42,395.8
+108.8,Running,27,523.5
+107.6,Hiking,6,63.1
+48.7,Dancing,82,302.0
+95.6,Dancing,9,72.2
+71.5,Dancing,17,138.9
+120.0,Hiking,96,1495.2
+58.0,Yoga,72,200.6
+62.4,Running,61,651.2
+75.4,HIIT,30,423.6
+61.5,Cycling,22,130.7
+95.4,Yoga,59,195.6
+78.5,HIIT,46,554.8
+57.7,Dancing,66,289.9
+80.5,Cycling,24,272.8
+111.1,Cycling,31,324.4
+103.4,Jump Rope,18,342.5
+79.9,Walking,54,294.2
+63.1,Weight Training,37,228.5
+54.4,Jump Rope,30,312.0
+110.3,Weight Training,68,574.7
+96.8,Swimming,62,956.1
+85.8,Hiking,29,296.8
+110.4,Swimming,86,1296.3
+49.7,Jump Rope,44,338.5
+94.6,Yoga,44,246.3
+57.3,Walking,60,267.2
+49.6,Weight Training,21,98.5
+77.2,Walking,53,323.6
+71.0,Dancing,72,570.3
+115.3,HIIT,19,449.6
+65.9,Swimming,70,808.4
+105.2,Yoga,9,56.0
+99.9,HIIT,75,1553.7
+93.4,Cycling,9,76.4
+113.6,Cycling,25,335.7
+72.6,Yoga,45,122.5
+71.2,Cycling,76,754.4
+52.9,Jump Rope,88,792.5
+62.1,Running,59,655.8
+110.4,Hiking,20,189.5
+78.0,Swimming,49,387.8
+67.3,Weight Training,96,372.6
+57.3,Running,15,153.5
+78.8,Swimming,88,1179.1
+97.3,Jump Rope,49,1041.3
+62.9,Cycling,5,39.8
+100.6,Running,85,1303.1
+90.4,Weight Training,8,68.8
+103.0,Running,47,649.9
+60.1,Swimming,27,284.9
+90.5,Yoga,72,341.3
+52.3,Weight Training,11,45.0
+69.1,HIIT,15,131.7
+97.9,HIIT,66,907.0
+90.5,Hiking,120,1303.1
+55.0,Walking,9,38.2
+108.7,Swimming,58,977.0
+44.3,Walking,98,305.0
+87.6,Walking,38,260.2
+118.7,Cycling,62,892.5
+82.5,Weight Training,102,698.9
+104.1,Hiking,89,854.0
+87.6,Jump Rope,39,590.3
+102.6,HIIT,92,1757.2
+92.4,Jump Rope,83,1692.7
+95.3,Running,63,903.0
+58.2,Hiking,56,307.6
+99.3,Hiking,112,1500.0
+59.0,Walking,106,474.2
+118.5,Yoga,119,849.2
+58.2,Hiking,83,530.2
+58.9,Yoga,46,152.9
+108.7,Hiking,17,180.7
+59.4,Dancing,19,100.0
+68.9,Yoga,115,477.9
+97.2,Walking,47,314.1
+52.7,Swimming,17,155.8
+52.7,Cycling,30,198.6
+78.9,Yoga,7,20.5
+59.5,Weight Training,66,254.0
+58.9,Yoga,73,238.3
+40.7,Running,48,396.0
+69.6,Swimming,91,848.3
+65.5,HIIT,60,518.1
+42.5,Walking,116,312.3
+89.7,Cycling,93,1044.5
+90.1,Hiking,13,141.4
+45.7,Walking,36,109.1
+65.4,Yoga,92,271.3
+109.8,Cycling,67,700.8
+86.6,Running,92,1320.3
+73.0,Yoga,43,163.9
+77.2,Weight Training,9,56.7
+56.7,Running,96,930.6
+105.0,Walking,96,826.4
+113.1,Running,79,1370.1
+112.9,HIIT,51,1082.5
+57.9,Hiking,5,32.1
+64.9,Running,89,702.1
+52.8,Swimming,81,703.6
+64.6,Swimming,82,764.5
+66.6,Swimming,24,241.8
+90.6,Cycling,89,1037.3
+55.2,Walking,89,353.4
+113.6,Weight Training,104,1228.7
+48.2,Swimming,70,425.5
+40.6,Swimming,89,377.8
+108.4,Cycling,51,656.6
+96.3,Dancing,85,783.6
+68.4,HIIT,85,1146.0
+87.6,Yoga,95,414.1
+57.9,Cycling,104,980.3
+53.5,Hiking,5,28.8
+77.7,Hiking,95,665.5
+68.3,Walking,96,487.7
+89.2,Dancing,68,568.8
+57.5,HIIT,65,706.9
+93.0,Walking,88,542.7
+101.3,Jump Rope,57,988.3
+53.3,Running,53,492.8
+43.5,Walking,98,346.8
+75.2,Running,96,883.6
+101.9,Yoga,29,183.4
+92.1,HIIT,101,1531.5
+96.2,Yoga,42,246.8
+72.2,Running,20,251.3
+58.8,Running,106,883.4
+82.5,Hiking,32,245.6
+56.3,Dancing,28,142.4
+98.1,Jump Rope,36,720.0
+55.8,Running,62,578.5
+63.3,Hiking,24,185.5
+80.5,HIIT,23,295.4
+78.9,Weight Training,50,244.2
+88.1,Running,30,371.3
+75.0,Dancing,27,157.7
+113.6,Yoga,110,615.4
+107.2,Walking,74,615.5
+110.3,Cycling,6,122.1
+90.4,Yoga,16,63.1
+90.8,Walking,99,585.7
+88.7,Swimming,36,385.3
+74.8,Yoga,22,86.3
+65.8,Dancing,82,412.0
+87.4,Walking,102,728.5
+42.0,Weight Training,51,152.7
+40.6,Dancing,91,288.0
+108.1,Hiking,53,600.4
+43.7,Dancing,17,64.6
+82.0,Running,97,1109.6
+89.2,Hiking,111,958.8
+55.9,Dancing,119,716.8
+111.7,Swimming,16,201.5
+55.2,Yoga,70,191.8
+110.8,Weight Training,77,872.9
+101.0,Yoga,14,74.0
+59.3,Cycling,115,800.7
+52.1,Dancing,16,77.1
+65.3,Dancing,36,170.9
+71.8,Swimming,117,1133.7
+59.7,Hiking,69,436.3
+119.9,Swimming,83,1405.4
+58.4,Jump Rope,62,785.4
+106.5,Weight Training,92,658.5
+52.7,Yoga,14,28.1
+118.4,Running,83,1599.6
+58.0,HIIT,12,120.5
+73.7,Swimming,25,255.6
+84.7,Cycling,63,665.2
+49.6,Running,57,443.1
+105.3,Dancing,22,297.4
+62.0,Running,97,963.8
+83.9,Jump Rope,40,555.3
+84.0,Hiking,105,994.2
+88.2,Walking,6,41.7
+44.4,Weight Training,32,101.1
+53.5,Weight Training,39,142.1
+52.9,Swimming,74,487.3
+64.2,HIIT,51,597.3
+51.6,Yoga,23,67.9
+113.8,Yoga,71,334.1
+81.0,Yoga,116,387.7
+89.9,Hiking,20,213.0
+68.6,HIIT,34,380.9
+62.1,Swimming,60,634.8
+80.3,Dancing,89,722.2
+63.5,Hiking,20,152.5
+67.5,Dancing,31,246.2
+76.2,Jump Rope,32,458.8
+80.5,Swimming,76,738.7
+118.7,Jump Rope,14,326.4
+57.9,Swimming,81,630.5
+79.0,Cycling,54,524.3
+52.0,Yoga,43,128.4
+68.0,Dancing,105,617.2
+97.4,Weight Training,99,812.1
+54.0,Swimming,98,601.4
+86.5,Yoga,107,338.2
+73.3,Cycling,32,366.8
+44.1,HIIT,104,926.0
+114.6,Swimming,25,368.9
+73.1,Weight Training,43,260.1
+102.7,Swimming,69,762.3
+73.3,Swimming,91,932.2
+115.0,Dancing,72,862.5
+63.2,Swimming,69,773.3
+73.0,Walking,48,292.7
+100.7,Swimming,73,1240.8
+67.5,Weight Training,60,349.6
+69.1,Walking,60,252.1
+119.6,Swimming,72,1364.3
+84.4,Running,74,1239.0
+95.2,Weight Training,43,398.0
+91.5,Jump Rope,20,311.1
+106.2,Dancing,39,414.1
+108.9,Swimming,52,719.6
+85.1,Hiking,23,252.1
+63.6,Cycling,25,271.3
+41.8,Jump Rope,115,1004.6
+89.2,Weight Training,37,266.7
+106.0,Jump Rope,90,1339.4
+76.0,Jump Rope,19,299.1
+53.2,Weight Training,117,512.5
+63.0,Cycling,29,302.7
+80.8,Weight Training,50,306.1
+106.9,Hiking,95,1340.2
+53.7,Dancing,28,156.3
+89.0,Dancing,68,473.3
+100.3,Running,96,1250.5
+114.9,Weight Training,7,68.4
+49.3,Running,7,48.6
+114.1,HIIT,96,2144.6
+88.1,Dancing,35,315.4
+101.3,Walking,110,818.0
+44.3,HIIT,112,717.6
+80.5,Dancing,107,1134.1
+89.8,Hiking,120,1375.2
+64.5,Swimming,100,1130.4
+74.5,Running,49,685.6
+84.3,Dancing,120,1114.7
+84.2,Dancing,45,439.0
+43.3,Weight Training,73,270.5
+75.2,Dancing,5,39.6
+57.1,Walking,116,480.0
+113.3,HIIT,73,1192.3
+118.1,Walking,115,1014.4
+64.0,Dancing,45,248.6
+54.0,HIIT,41,392.6
+57.6,Dancing,65,503.6
+78.2,Weight Training,105,695.9
+110.0,Walking,68,451.7
+80.0,Walking,96,560.5
+44.4,Swimming,29,128.6
+43.2,Jump Rope,94,788.1
+58.2,Running,89,839.0
+107.4,Hiking,108,1362.0
+89.7,Cycling,11,129.8
+85.0,Yoga,49,234.6
+65.5,Cycling,15,111.7
+114.4,Yoga,51,222.9
+66.5,Yoga,93,317.4
+106.8,Walking,79,781.1
+111.7,Weight Training,92,681.5
+78.7,Jump Rope,90,1204.1
+111.5,Dancing,120,1102.2
+62.1,Swimming,107,904.9
+92.7,Hiking,73,574.3
+47.0,Hiking,106,497.2
+77.9,Dancing,10,55.3
+57.4,Swimming,88,862.9
+45.0,Hiking,65,327.9
+40.3,Weight Training,115,372.6
+66.0,Walking,63,258.0
+87.2,Cycling,25,341.7
+76.4,HIIT,88,1423.9
+64.1,Running,115,1075.1
+119.3,Yoga,6,35.4
+115.2,Jump Rope,12,279.6
+50.1,Running,81,728.9
+73.2,Yoga,69,266.1
+91.9,Cycling,68,664.4
+98.7,Weight Training,15,127.7
+69.3,Cycling,71,517.2
+99.7,Dancing,70,748.7
+49.9,Walking,103,382.9
+66.5,Dancing,50,385.3
+97.3,Jump Rope,45,727.4
+90.1,Hiking,14,169.5
+107.0,Hiking,70,718.5
+43.7,Running,80,607.5
+54.0,Dancing,37,188.9
+43.9,Weight Training,89,240.2
+55.4,Dancing,113,442.9
+40.3,Hiking,25,117.3
+80.3,Weight Training,71,386.6
+82.3,Swimming,85,986.9
+92.6,Running,7,141.1
+70.8,Running,25,258.1
+40.3,Swimming,50,188.8
+93.9,Hiking,20,170.8
+44.3,Weight Training,46,136.0
+109.3,Yoga,22,113.7
+41.8,Cycling,109,733.2
+82.4,Weight Training,74,467.6
+111.6,HIIT,43,642.8
+85.8,Dancing,95,774.2
+88.7,Jump Rope,7,98.5
+94.5,HIIT,74,1155.9
+49.8,Dancing,84,488.0
+94.0,Yoga,98,411.9
+110.4,Dancing,30,330.0
+117.9,Swimming,73,1469.9
+75.4,Running,94,1220.6
+67.6,Yoga,97,396.7
+100.3,Running,25,481.4
+83.4,Running,118,1636.7
+60.6,Hiking,36,252.3
+53.8,Jump Rope,50,503.9
+53.6,Cycling,27,186.5
+76.7,Hiking,22,188.7
+53.6,Walking,34,136.7
+41.6,Cycling,20,135.1
+44.2,Jump Rope,90,624.9
+114.4,Swimming,74,922.9
+45.8,Jump Rope,50,330.4
+45.9,Hiking,68,338.5
+76.1,Walking,75,442.4
+59.6,Walking,26,101.2
+117.0,Dancing,39,454.3
+112.9,Weight Training,107,1100.0
+72.4,Weight Training,6,31.3
+75.9,Yoga,115,340.0
+70.0,Yoga,116,427.6
+43.0,HIIT,34,270.1
+63.4,Weight Training,42,200.5
+49.8,Running,28,192.3
+48.2,HIIT,70,473.0
+84.9,HIIT,29,292.3
+47.9,Running,96,603.5
+48.2,Swimming,49,402.6
+78.4,Jump Rope,117,1412.3
+75.4,HIIT,103,1057.1
+51.0,Running,51,516.1
+40.4,Walking,74,201.5
+55.4,Weight Training,7,29.3
+58.9,Yoga,12,38.2
+104.0,Dancing,63,710.6
+113.2,Weight Training,59,449.6
+72.5,Dancing,51,276.3
+72.4,Cycling,15,178.3
+97.0,Yoga,102,610.9
+90.2,Running,52,992.9
+54.7,Weight Training,59,210.6
+48.6,Running,51,517.0
+75.0,Yoga,62,230.8
+85.2,Swimming,80,1263.8
+51.1,Running,93,942.9
+63.5,Walking,68,256.7
+64.5,Weight Training,24,112.1
+60.9,Dancing,106,721.3
+76.9,Running,38,544.9
+92.2,Yoga,6,22.0
+80.8,Cycling,9,111.7
+56.1,Hiking,94,554.7
+48.2,Yoga,49,89.1
+105.7,Dancing,7,60.7
+78.3,Cycling,99,1302.0
+45.0,Walking,40,113.5
+60.6,Weight Training,118,561.4
+104.3,HIIT,107,1458.9
+100.1,Dancing,10,121.6
+110.1,Hiking,85,1138.7
+88.2,Hiking,74,640.6
+73.8,HIIT,24,276.6
+74.1,Swimming,44,419.1
+55.5,Yoga,61,169.2
+92.1,Running,21,336.4
+86.8,Yoga,88,431.9
+52.4,Swimming,37,282.0
+110.9,Walking,113,979.2
+69.5,Cycling,97,873.9
+44.0,Weight Training,78,232.8
+66.2,Swimming,18,139.7
+109.6,Dancing,7,72.0
+113.4,Yoga,21,109.7
+79.2,Dancing,62,390.1
+116.5,HIIT,95,1608.7
+110.0,Walking,22,163.3
+106.0,Cycling,87,1534.4
+108.8,Jump Rope,10,139.4
+70.6,Weight Training,35,179.4
+100.5,Swimming,74,820.6
+86.2,Weight Training,101,723.2
+97.6,Dancing,95,671.6
+54.2,Swimming,66,427.3
+98.5,Walking,9,63.6
+116.6,Swimming,39,512.9
+64.2,Dancing,95,607.7
+118.9,Jump Rope,14,312.6
+70.3,Hiking,86,671.6
+56.0,Dancing,86,471.9
+49.0,Running,92,756.8
+102.8,Cycling,30,488.8
+84.4,Walking,33,246.9
+64.6,Walking,28,157.3
+88.7,Hiking,50,435.7
+66.6,Dancing,65,445.5
+75.9,Running,18,179.5
+109.0,Jump Rope,70,1431.0
+93.5,Weight Training,32,175.2
+101.0,Walking,70,525.6
+86.7,Dancing,40,339.1
+119.3,Hiking,115,1751.2
+59.3,Weight Training,42,155.4
+61.0,Jump Rope,106,1152.1
+47.4,Swimming,25,204.2
+84.3,Jump Rope,14,244.1
+89.1,Yoga,26,118.3
+98.1,Dancing,53,373.8
+66.8,Walking,109,475.4
+41.0,Running,25,175.6
+90.6,Dancing,95,645.1
+119.9,Cycling,85,1674.7
+63.6,Swimming,44,494.4
+54.7,Jump Rope,44,553.9
+62.5,Running,114,1038.9
+74.0,Weight Training,87,598.7
+60.1,Cycling,32,278.3
+67.8,Running,110,901.6
+91.1,Dancing,52,372.1
+67.6,Running,14,117.0
+71.7,Walking,99,479.1
+43.2,HIIT,105,993.0
+113.4,Hiking,56,767.1
+72.6,Running,86,887.1
+66.3,Jump Rope,32,375.7
+46.9,Weight Training,103,365.8
+90.7,Hiking,47,397.1
+109.1,Running,36,511.0
+43.3,Dancing,63,281.6
+51.6,HIIT,35,326.6
+51.7,Hiking,76,496.3
+88.2,Swimming,91,1337.8
+113.7,Dancing,52,489.3
+75.0,HIIT,95,1333.3
+67.5,Running,55,554.5
+101.3,Dancing,117,1065.5
+99.4,Jump Rope,35,553.4
+59.7,Swimming,86,581.8
+52.9,Weight Training,67,248.0
+68.6,Swimming,114,971.8
+102.0,Weight Training,30,200.8
+95.6,Dancing,27,261.8
+93.3,Hiking,105,847.1
+106.4,Cycling,109,1755.5
+62.2,Dancing,91,664.0
+67.2,Yoga,60,214.7
+43.4,Jump Rope,52,345.4
+109.5,Jump Rope,82,1774.2
+86.6,Yoga,91,337.1
+63.8,Yoga,37,93.1
+45.6,Yoga,5,11.6
+97.9,Hiking,13,135.0
+99.9,Swimming,44,696.5
+93.3,Cycling,84,743.1
+56.3,Swimming,56,428.3
+113.1,Running,76,1684.6
+100.3,Swimming,59,1136.3
+92.6,Running,34,391.1
+92.1,Walking,91,523.7
+112.3,Jump Rope,88,2057.9
+114.3,Walking,116,1056.2
+87.7,Weight Training,100,544.7
+73.3,Jump Rope,49,543.1
+69.1,Jump Rope,86,1195.4
+105.5,Yoga,45,235.0
+91.6,Running,106,1895.7
+46.2,Dancing,75,387.8
+51.4,Hiking,101,567.4
+112.0,HIIT,37,623.1
+110.8,Walking,6,53.2
+116.1,Walking,21,178.1
+74.2,Swimming,66,606.5
+102.7,Running,116,2022.9
+106.3,Hiking,77,771.8
+65.3,Cycling,98,650.3
+51.6,Cycling,59,536.1
+119.8,Dancing,116,1131.8
+42.4,Hiking,114,463.1
+87.8,Cycling,30,403.2
+92.0,Swimming,105,1166.0
+94.5,Weight Training,7,53.3
+60.5,HIIT,73,954.6
+97.7,Dancing,55,429.0
+57.3,Hiking,39,267.3
+106.3,Dancing,113,1021.5
+57.5,Walking,81,287.5
+95.7,Cycling,21,316.2
+102.7,Weight Training,21,161.0
+55.1,Walking,18,85.7
+59.0,Swimming,40,413.8
+102.3,Running,12,238.1
+46.9,Dancing,35,148.3
+55.3,Walking,93,326.2
+76.4,Running,106,1461.5
+114.4,Running,96,1731.9
+85.0,Running,62,938.1
+71.0,Weight Training,85,566.5
+118.3,Swimming,114,1706.5
+77.1,Dancing,11,68.8
+74.7,Cycling,109,1282.8
+72.9,Weight Training,88,613.8
+65.0,HIIT,49,422.6
+66.1,HIIT,57,601.0
+95.0,Jump Rope,55,1035.3
+43.3,Cycling,23,124.0
+94.5,Weight Training,31,207.0
+56.1,Hiking,39,250.7
+70.7,Hiking,5,42.2
+51.7,HIIT,63,693.7
+84.2,HIIT,60,620.4
+98.3,Hiking,43,621.9
+68.4,HIIT,25,324.4
+53.1,Dancing,117,712.7
+58.1,Running,83,680.8
+105.4,Swimming,60,700.9
+61.4,Running,88,884.0
+102.0,Walking,48,356.8
+66.5,Yoga,30,83.8
+55.1,Cycling,83,858.2
+98.2,Yoga,94,322.5
+77.5,Yoga,80,393.6
+42.5,HIIT,70,499.7
+116.8,Dancing,5,61.8
+51.8,Hiking,78,458.8
+68.3,Swimming,76,875.7
+70.8,Swimming,52,453.1
+79.2,Jump Rope,33,563.0
+102.8,Running,118,1739.1
+40.5,Weight Training,48,140.7
+114.6,Yoga,36,273.4
+91.7,Running,86,1120.9
+116.1,HIIT,60,1263.2
+105.4,Swimming,69,921.1
+114.2,Running,80,1251.6
+88.1,HIIT,47,705.8
+68.6,Running,22,240.7
+75.4,HIIT,24,339.6
+92.6,Running,113,1579.3
+74.2,Yoga,63,247.4
+98.5,Hiking,53,671.9
+47.3,Cycling,42,240.2
+106.4,Jump Rope,88,1528.4
+56.3,Jump Rope,110,930.1
+115.5,Dancing,94,1292.3
+52.4,Running,66,503.8
+50.3,Jump Rope,60,665.8
+105.0,Dancing,105,1051.7
+105.5,Jump Rope,104,2244.1
+99.1,Running,50,971.6
+116.8,Hiking,116,1627.4
+61.6,Running,100,1024.4
+106.1,Weight Training,103,810.1
+68.2,Yoga,11,39.2
+83.0,Weight Training,20,141.7
+75.6,Weight Training,39,283.9
+40.5,Walking,93,284.1
+86.0,Weight Training,14,80.5
+99.8,Dancing,14,119.5
+54.0,Yoga,8,21.2
+114.5,Cycling,27,442.0
+82.4,Dancing,111,773.6
+54.3,Walking,88,348.6
+91.7,Yoga,88,348.8
+55.4,Weight Training,38,232.1
+45.1,Yoga,77,201.1
+94.8,Dancing,95,691.8
+48.9,Yoga,66,175.4
+48.5,Dancing,104,589.6
+99.2,Walking,71,590.3
+44.4,Jump Rope,42,356.5
+104.8,Weight Training,79,783.2
+103.7,Cycling,114,1487.6
+51.3,Cycling,100,559.9
+81.5,Jump Rope,62,637.6
+47.7,HIIT,74,571.7
+90.6,HIIT,118,1453.4
+45.0,Walking,91,312.6
+115.6,Weight Training,63,734.5
+56.6,Dancing,37,255.6
+94.6,Walking,110,575.3
+50.3,Yoga,118,216.9
+56.8,Yoga,13,35.0
+76.1,Hiking,8,64.9
+85.8,Cycling,18,185.7
+119.9,Yoga,49,355.1
+42.1,Jump Rope,23,159.1
+40.0,Walking,107,267.5
+68.0,Hiking,111,844.8
+69.3,Hiking,25,200.3
+110.7,Jump Rope,101,2061.3
+113.0,HIIT,21,447.0
+110.4,Jump Rope,96,1995.3
+51.5,Jump Rope,47,347.9
+73.0,Dancing,9,58.6
+99.7,Yoga,54,231.6
+65.0,Yoga,100,293.4
+93.1,HIIT,113,1535.3
+59.0,Running,19,181.6
+65.9,Hiking,101,662.8
+108.8,Jump Rope,39,876.3
+60.0,HIIT,58,625.0
+117.1,Swimming,17,347.4
+64.5,Swimming,117,935.5
+41.9,Yoga,96,237.8
+60.4,HIIT,79,795.6
+53.7,Jump Rope,89,886.4
+80.5,HIIT,106,1601.8
+49.0,Dancing,21,117.6
+90.1,Dancing,33,254.9
+110.0,Jump Rope,9,172.5
+69.0,Swimming,61,609.7
+53.5,Weight Training,62,267.4
+72.0,Yoga,8,26.2
+102.9,HIIT,81,1621.6
+87.3,Hiking,6,55.0
+48.1,Swimming,96,568.9
+83.0,Weight Training,86,614.3
+77.4,Walking,99,646.0
+66.2,Jump Rope,18,193.9
+48.8,Yoga,105,211.8
+118.5,Yoga,68,310.2
+54.1,Weight Training,105,502.9
+55.4,Cycling,85,622.7
+51.6,Weight Training,81,349.1
+85.6,Jump Rope,8,109.0
+75.5,Swimming,85,1181.2
+60.0,Running,57,581.0
+74.4,Swimming,103,1249.1
+93.9,Running,84,1135.4
+62.5,Swimming,13,101.5
+113.2,HIIT,108,1443.0
+64.5,Running,12,122.5
+55.9,Jump Rope,39,419.4
+116.4,Cycling,30,442.9
+104.8,Hiking,118,1202.7
+67.5,Jump Rope,22,218.2
+107.3,Cycling,102,1363.2
+81.5,Weight Training,30,183.5
+67.7,Running,80,648.5
+107.2,Walking,15,93.4
+100.2,Dancing,50,466.2
+63.8,Hiking,77,636.4
+88.5,Running,87,1529.2
+69.6,Cycling,106,763.6
+40.1,Running,99,801.3
+116.9,Swimming,65,1367.5
+84.0,Cycling,40,443.7
+87.9,Swimming,35,355.1
+88.0,Weight Training,120,1006.7
+84.1,Running,75,1176.2
+63.2,Hiking,110,839.6
+117.7,Jump Rope,55,1288.1
+89.7,Jump Rope,61,1096.1
+93.7,Running,100,2039.3
+76.4,Jump Rope,88,1003.0
+63.0,Hiking,28,170.0
+45.1,Running,65,579.8
+68.0,Jump Rope,29,286.2
+54.1,Swimming,93,633.8
+93.0,Jump Rope,8,119.6
+110.3,Yoga,100,415.8
+64.2,Hiking,112,655.4
+66.6,Running,7,83.6
+93.6,Swimming,78,923.3
+51.9,Cycling,14,104.6
+114.4,Cycling,46,604.8
+69.1,Swimming,44,482.6
+48.1,Swimming,65,523.6
+54.0,Running,111,1104.6
+114.6,Jump Rope,58,1014.0
+59.8,Weight Training,51,189.9
+93.0,Hiking,15,172.9
+52.5,Jump Rope,107,1206.3
+55.5,Running,41,329.8
+110.3,Walking,58,469.8
+51.8,Yoga,15,39.0
+41.5,Yoga,38,68.1
+80.1,Cycling,69,823.2
+109.0,Jump Rope,109,1996.8
+66.1,Weight Training,43,168.9
+50.3,Jump Rope,70,791.1
+118.6,Running,106,2140.8
+94.1,Hiking,46,533.8
+108.1,Cycling,39,619.3
+100.2,Yoga,10,61.7
+95.9,Yoga,110,547.1
+70.8,Hiking,17,118.0
+65.9,Cycling,29,213.7
+97.4,Cycling,21,284.5
+97.3,Swimming,87,1143.0
+116.0,Swimming,47,849.6
+85.5,Running,86,1181.5
+63.6,Running,75,653.9
+79.2,Cycling,6,78.3
+89.1,Yoga,40,206.1
+74.1,Swimming,5,50.1
+103.3,Swimming,12,167.7
+86.8,Jump Rope,59,984.2
+40.8,Cycling,35,210.1
+85.6,Dancing,15,112.6
+90.7,Jump Rope,52,879.7
+113.2,Running,57,815.5
+73.1,Swimming,120,1063.5
+86.0,Running,81,1294.9
+78.0,Cycling,50,482.6
+82.5,Swimming,59,579.0
+45.4,Running,15,97.0
+111.8,Walking,49,403.1
+112.8,Yoga,72,458.5
+83.8,Jump Rope,7,94.0
+84.5,Swimming,111,1698.5
+44.6,Hiking,64,329.7
+87.8,Swimming,96,1094.9
+74.3,Dancing,36,293.6
+96.7,Cycling,102,1024.1
+43.8,Weight Training,47,158.3
+96.9,Jump Rope,112,1516.2
+63.0,Walking,65,277.8
+92.1,Dancing,78,482.7
+90.2,Swimming,28,303.2
+58.1,Yoga,120,415.0
+75.2,HIIT,27,336.1
+106.9,HIIT,8,182.2
+88.4,Walking,56,369.0
+45.5,Hiking,101,487.8
+75.4,HIIT,111,1071.8
+64.9,Dancing,104,694.5
+91.3,Yoga,69,296.2
+89.2,HIIT,111,2054.1
+40.8,Yoga,62,146.4
+88.6,Hiking,60,504.5
+98.8,Hiking,25,276.7
+101.5,Dancing,96,885.2
+44.7,Weight Training,41,158.0
+64.3,Jump Rope,27,269.6
+73.7,Swimming,47,524.8
+54.4,Yoga,74,253.2
+73.7,Jump Rope,36,412.4
+45.7,Walking,46,149.9
+49.1,Jump Rope,43,317.9
+93.5,Walking,74,602.9
+61.0,Weight Training,87,303.8
+96.9,Yoga,83,339.2
+43.8,Yoga,21,40.1
+85.0,Yoga,45,184.6
+71.3,Yoga,80,302.1
+103.8,Yoga,30,103.4
+102.7,Yoga,13,51.5
+70.0,Weight Training,42,250.7
+89.8,Jump Rope,83,1317.8
+58.2,Weight Training,82,334.5
+86.4,HIIT,20,364.1
+46.5,Hiking,83,308.3
+74.8,Dancing,27,199.4
+54.6,Running,90,688.5
+110.7,Jump Rope,70,1416.6
+75.6,Cycling,19,231.7
+87.3,Running,45,641.3
+68.8,Jump Rope,99,1245.6
+63.1,Walking,55,261.4
+56.2,Hiking,84,499.5
+112.9,Jump Rope,91,1691.4
+104.0,Dancing,8,76.7
+50.7,HIIT,113,1105.0
+99.7,Hiking,43,363.3
+73.5,Running,97,921.4
+41.2,Hiking,59,242.2
+82.3,Running,71,1112.0
+50.4,Swimming,46,283.6
+56.8,Running,103,809.1
+95.7,Yoga,18,81.9
+60.6,Jump Rope,108,974.3
+111.4,Cycling,29,372.0
+92.6,Hiking,107,915.8
+106.6,HIIT,7,102.2
+89.2,HIIT,6,120.7
+109.5,Dancing,15,136.3
+68.9,Yoga,68,278.4
+83.9,Swimming,35,408.7
+81.3,Dancing,74,508.8
+112.3,Weight Training,100,690.7
+53.2,HIIT,8,66.0
+86.2,Cycling,66,761.5
+100.4,Cycling,90,1038.7
+69.6,Running,54,709.3
+109.4,Cycling,112,1689.3
+69.8,Running,81,1072.2
+53.9,Jump Rope,9,69.8
+86.7,Walking,67,360.5
+73.6,HIIT,49,644.0
+41.2,Dancing,20,70.4
+45.6,Jump Rope,115,896.6
+55.6,Yoga,30,61.3
+101.5,Walking,14,87.9
+111.4,Hiking,30,443.1
+83.7,Walking,100,614.3
+48.4,HIIT,74,752.9
+82.8,HIIT,100,1021.6
+108.4,Running,58,891.9
+100.0,Jump Rope,18,282.6
+63.3,Running,49,503.4
+49.9,Cycling,28,222.1
+112.1,Hiking,69,1066.9
+108.3,Dancing,36,244.7
+44.3,Cycling,117,611.8
+105.9,Dancing,48,586.7
+47.8,Dancing,41,142.2
+45.1,Jump Rope,119,800.0
+100.7,Running,65,821.9
+82.9,Cycling,24,251.4
+73.2,HIIT,60,765.9
+112.3,Dancing,34,391.5
+107.1,Hiking,88,1157.9
+44.6,Yoga,71,153.6
+89.3,Cycling,89,1252.7
+101.8,Dancing,114,1310.8
+84.0,Cycling,89,1025.4
+118.6,Swimming,44,792.3
+94.9,Dancing,28,239.9
+48.3,Weight Training,66,292.6
+55.9,Cycling,57,354.0
+106.1,Walking,41,409.5
+119.7,Yoga,99,578.6
+47.9,Dancing,110,469.7
+48.0,Yoga,49,111.3
+101.1,HIIT,83,1407.0
+45.1,Cycling,119,696.9
+45.5,Jump Rope,6,53.2
+111.1,Jump Rope,47,848.1
+104.0,HIIT,90,1835.0
+110.5,Jump Rope,62,1043.2
+92.0,Weight Training,96,827.4
+65.8,Swimming,60,604.2
+112.5,Jump Rope,12,215.7
+63.9,Hiking,55,390.9
+62.0,Hiking,51,314.6
+110.9,Cycling,103,1606.3
+94.5,HIIT,22,379.4
+111.7,Walking,23,193.5
+52.5,Weight Training,21,113.0
+116.2,Weight Training,70,555.7
+89.0,Swimming,120,1044.3
+93.4,Dancing,76,734.6
+113.1,Hiking,99,1132.2
+70.5,Walking,103,477.8
+97.6,Cycling,74,787.8
+91.2,Cycling,75,913.3
+103.0,Hiking,33,410.2
+111.8,Weight Training,116,857.4
+94.4,Jump Rope,96,1642.1
+45.4,Hiking,106,530.3
+54.7,Jump Rope,119,1399.8
+116.3,Walking,45,382.3
+117.5,Running,21,513.6
+117.4,Swimming,104,1465.5
+42.9,Swimming,59,419.9
+70.6,Jump Rope,116,1070.8
+100.8,Running,85,1451.2
+100.2,Swimming,34,381.7
+46.9,Cycling,46,301.1
+88.8,Running,75,846.7
+51.4,Running,50,394.8
+79.5,Running,37,529.3
+59.2,Weight Training,29,111.9
+44.3,Yoga,80,233.4
+46.4,Yoga,9,19.1
+112.9,Yoga,15,63.7
+99.6,Jump Rope,9,148.1
+114.5,Hiking,90,993.1
+77.6,Weight Training,8,46.2
+73.1,HIIT,53,650.6
+68.7,Jump Rope,19,254.8
+89.3,HIIT,73,915.4
+68.1,Running,8,71.7
+99.7,Dancing,8,79.3
+104.1,Running,52,888.2
+110.1,Yoga,85,441.9
+59.4,HIIT,17,213.0
+82.2,Yoga,62,198.7
+57.9,Cycling,98,809.3
+43.0,Dancing,77,395.3
+96.6,Walking,92,744.8
+83.9,Cycling,41,620.1
+97.9,Dancing,114,988.9
+47.0,Jump Rope,21,198.6
+119.6,Walking,75,595.1
+119.5,Jump Rope,55,991.0
+77.2,Dancing,8,80.3
+109.3,Walking,114,894.1
+59.5,Yoga,86,306.4
+99.0,Yoga,31,155.1
+110.3,Running,11,220.7
+105.2,Cycling,83,1420.4
+104.9,Running,68,1116.2
+77.0,Running,10,158.9
+105.6,Yoga,119,681.9
+95.3,Yoga,88,421.2
+50.6,Cycling,58,448.7
+49.1,Cycling,32,162.3
+101.8,Running,36,417.6
+90.0,Jump Rope,57,808.8
+81.6,Cycling,11,110.8
+112.6,Dancing,47,407.1
+92.8,Weight Training,30,260.8
+71.7,Hiking,18,134.0
+73.1,HIIT,19,285.2
+88.4,Cycling,45,676.3
+100.8,HIIT,49,1093.3
+85.1,Cycling,45,675.9
+80.7,Running,85,1226.1
+98.2,Cycling,65,801.3
+96.4,Cycling,27,410.3
+106.4,Running,117,1677.8
+45.0,Walking,89,245.6
+100.4,Dancing,59,452.5
+81.1,Weight Training,10,66.8
+46.0,Yoga,111,305.4
+94.3,Dancing,91,599.3
+97.3,Cycling,58,1012.4
+81.9,Yoga,23,85.5
+103.5,Hiking,17,213.8
+64.0,HIIT,38,415.3
+56.2,Swimming,31,260.4
+68.1,Cycling,29,315.4
+72.8,Walking,52,239.7
+95.7,Walking,10,64.9
+107.6,Running,42,561.5
+97.7,Jump Rope,106,2106.4
+53.9,HIIT,105,1242.6
+69.3,Yoga,5,17.5
+52.7,Jump Rope,83,737.0
+94.9,Running,119,2246.7
+59.9,Cycling,72,477.4
+82.0,Swimming,50,431.0
+103.3,Dancing,61,603.7
+93.7,HIIT,29,384.5
+63.9,Hiking,51,376.6
+66.6,Cycling,113,983.2
+92.3,Hiking,76,769.5
+84.0,Walking,54,340.6
+47.7,Cycling,19,113.7
+109.9,Weight Training,110,809.1
+81.0,Walking,23,142.3
+77.9,Hiking,88,829.3
+55.9,Hiking,40,211.6
+70.2,Weight Training,37,184.2
+66.6,Swimming,24,161.7
+61.7,Walking,48,166.4
+85.4,HIIT,83,870.9
+77.0,Weight Training,53,305.0
+111.1,Jump Rope,7,163.3
+115.3,HIIT,35,744.1
+57.6,Running,23,219.2
+48.0,Running,51,398.4
+102.8,Jump Rope,109,2091.0
+119.6,Running,116,2670.5
+109.1,Dancing,120,1636.0
+41.9,Running,18,125.9
+60.1,Jump Rope,61,764.1
+43.5,Dancing,10,51.0
+105.7,Yoga,62,298.2
+86.5,Walking,71,408.1
+81.1,Hiking,94,711.8
+84.4,Running,44,584.1
+60.2,Weight Training,9,31.1
+88.1,Dancing,57,399.8
+42.5,Jump Rope,54,340.1
+91.7,Walking,77,542.1
+98.8,Hiking,16,195.8
+93.8,Running,76,1044.5
+66.6,Jump Rope,51,532.1
+106.1,HIIT,90,1537.6
+97.2,Cycling,119,1397.2
+50.3,Yoga,31,85.6
+55.6,Running,92,812.7
+91.0,Dancing,19,126.9
+63.2,Cycling,119,973.4
+49.6,Swimming,60,316.8
+52.4,Weight Training,91,485.2
+53.2,HIIT,95,931.9
+78.2,Weight Training,75,580.5
+88.6,Weight Training,49,277.8
+54.1,Weight Training,92,471.6
+97.0,Hiking,60,763.4
+62.5,Swimming,81,847.8
+64.9,Hiking,76,483.6
+57.9,Jump Rope,58,644.2
+102.8,Dancing,18,154.5
+116.8,Dancing,38,334.5
+79.4,Jump Rope,113,1807.9
+43.4,Cycling,65,293.4
+60.8,Jump Rope,78,752.5
+52.6,Jump Rope,34,341.8
+107.4,Cycling,86,1177.0
+46.8,HIIT,61,659.9
+117.3,Cycling,30,543.9
+87.1,Weight Training,21,205.6
+81.4,Jump Rope,50,737.1
+107.8,Running,70,912.4
+42.2,Swimming,37,180.2
+102.2,Jump Rope,33,698.1
+49.3,Yoga,36,70.0
+107.3,Dancing,39,375.9
+82.3,Walking,90,566.6
+44.9,Jump Rope,62,426.9
+106.7,Hiking,59,620.6
+42.2,Dancing,23,95.8
+51.1,Running,68,583.7
+103.8,Dancing,116,1252.5
+77.2,Swimming,91,753.2
+110.5,Swimming,56,829.9
+90.8,Swimming,40,469.5
+89.9,HIIT,45,744.7
+63.4,HIIT,8,58.3
+50.7,Yoga,8,14.1
+116.9,Walking,95,861.4
+48.4,Dancing,102,413.1
+82.3,Cycling,117,1482.2
+61.8,Walking,77,337.3
+61.1,Weight Training,112,483.5
+87.6,Yoga,53,218.4
+103.8,HIIT,34,742.4
+102.2,Hiking,33,355.6
+109.5,Walking,32,256.0
+63.4,Cycling,91,706.9
+77.3,Weight Training,6,36.0
+40.7,Jump Rope,114,947.3
+99.7,HIIT,94,2042.9
+64.2,Swimming,49,392.7
+84.9,HIIT,86,1161.5
+53.5,Dancing,20,96.8
+105.6,Yoga,55,363.4
+105.4,Hiking,17,210.8
+110.2,Jump Rope,18,321.8
+43.7,Swimming,5,37.6
+119.4,Cycling,97,2085.2
+59.8,Jump Rope,91,935.2
+64.8,Cycling,108,874.4
+59.9,Swimming,118,1138.8
+61.4,Cycling,116,1146.8
+84.2,HIIT,120,1721.0
+59.2,Cycling,6,46.4
+71.5,HIIT,95,1061.6
+92.4,Dancing,88,769.8
+106.9,Hiking,23,265.0
+95.4,Dancing,20,222.0
+87.5,Walking,118,639.5
+51.8,Yoga,107,261.0
+105.3,Cycling,43,757.6
+43.0,Dancing,13,53.2
+61.1,Jump Rope,43,473.7
+44.6,Swimming,5,33.7
+93.4,Weight Training,84,579.5
+69.5,HIIT,49,769.0
+92.2,Yoga,10,35.1
+67.8,Yoga,118,382.1
+76.5,Walking,100,585.3
+76.6,Yoga,109,373.5
+43.6,Swimming,120,781.6
+74.4,Hiking,6,45.0
+91.3,Hiking,94,1013.3
+83.7,Jump Rope,96,1263.2
+46.0,Walking,95,381.6
+93.4,Hiking,35,389.9
+64.7,Swimming,50,416.6
+41.2,Yoga,112,177.9
+52.4,Dancing,12,68.4
+79.8,Hiking,79,705.7
+64.8,Walking,96,469.0
+95.6,Swimming,97,1322.8
+59.3,Jump Rope,74,639.5
+101.8,Weight Training,93,636.4
+62.9,Cycling,110,1170.9
+89.7,Weight Training,93,629.5
+103.9,Hiking,18,182.5
+70.8,Cycling,33,372.9
+43.7,Jump Rope,40,384.9
+82.8,Jump Rope,44,523.6
+119.6,Hiking,46,516.5
+117.5,Cycling,30,486.9
+57.7,Cycling,84,651.9
+100.5,Weight Training,17,139.6
+67.6,Weight Training,96,668.4
+52.8,Yoga,81,226.4
+93.3,Jump Rope,116,2463.4
+80.1,Jump Rope,5,69.6
+83.1,Cycling,39,349.5
+106.2,Jump Rope,109,1890.2
+66.9,Cycling,62,502.5
+93.4,Yoga,70,308.0
+69.3,Walking,8,49.0
+43.4,Swimming,93,580.3
+70.2,Dancing,34,182.0
+116.0,Yoga,116,607.5
+78.7,Jump Rope,48,925.9
+48.7,Running,26,175.5
+95.0,HIIT,73,1404.2
+117.1,Swimming,60,1081.7
+112.6,Jump Rope,59,1171.0
+85.8,Dancing,115,934.0
+70.1,Weight Training,47,265.3
+86.5,Running,51,602.9
+105.3,Yoga,77,351.5
+108.9,Running,24,332.6
+105.5,Yoga,101,479.1
+76.4,Walking,31,180.7
+49.5,HIIT,33,257.4
+85.5,Swimming,6,76.0
+52.5,Cycling,44,244.7
+44.9,Walking,72,216.8
+79.9,Hiking,86,751.5
+92.4,Hiking,109,987.9
+108.3,Hiking,95,1242.1
+102.6,Walking,42,288.0
+108.6,Swimming,100,1751.3
+100.8,Dancing,27,286.7
+96.3,Weight Training,29,204.6
+40.8,Running,46,346.2
+90.1,Running,67,1035.8
+49.6,Cycling,28,145.2
+44.7,Dancing,109,496.3
+52.5,Running,36,270.3
+105.9,Dancing,50,420.4
+99.5,HIIT,75,1157.4
+115.9,Dancing,54,616.6
+118.3,Hiking,51,732.8
+111.5,Swimming,119,2046.9
+50.6,Hiking,55,307.5
+110.3,Running,18,248.7
+107.1,Cycling,89,1138.9
+109.7,Cycling,86,998.8
+52.1,Running,30,297.8
+49.3,Walking,103,299.1
+113.9,Running,50,956.3
+53.9,Running,22,183.0
+69.5,Swimming,25,273.2
+76.5,Walking,87,464.3
+50.0,Walking,30,97.6
+41.7,Dancing,59,262.0
+119.5,Walking,90,781.3
+110.1,Walking,103,737.1
+113.0,Walking,61,506.9
+62.8,Running,110,1400.0
+57.6,Weight Training,40,150.7
+74.1,Hiking,106,1018.9
+76.3,Jump Rope,34,386.1
+40.4,Weight Training,12,48.6
+102.3,Walking,89,606.6
+119.7,Jump Rope,92,1656.3
+82.3,Walking,112,622.6
+71.1,HIIT,111,1447.4
+71.4,Yoga,16,67.6
+47.7,Hiking,77,356.0
+61.3,Swimming,86,706.2
+80.2,HIIT,74,905.1
+74.5,Yoga,7,16.6
+83.6,Weight Training,10,81.4
+107.9,Dancing,82,568.5
+58.0,Jump Rope,104,1273.0
+42.2,Yoga,25,62.1
+43.1,Yoga,10,16.0
+50.7,Jump Rope,51,486.3
+85.6,Swimming,41,643.3
+104.7,Running,119,2234.9
+110.9,Yoga,112,630.0
+90.8,Walking,69,386.5
+72.3,Running,115,948.4
+52.4,Yoga,31,87.7
+72.1,Jump Rope,120,1606.3
+66.6,Jump Rope,56,642.7
+109.6,Cycling,60,991.5
+78.9,Yoga,10,34.9
+58.1,Running,25,221.6
+63.1,Jump Rope,27,279.5
+50.9,Cycling,61,494.6
+113.5,Jump Rope,27,472.2
+44.0,Hiking,16,63.6
+41.0,HIIT,75,646.8
+54.6,Swimming,106,828.7
+104.9,Dancing,13,143.5
+81.9,HIIT,70,1139.4
+90.1,HIIT,116,1755.1
+68.6,Hiking,51,446.4
+45.5,Hiking,26,150.4
+108.5,Walking,14,102.7
+55.4,Hiking,113,715.7
+42.6,Jump Rope,52,361.1
+85.8,Cycling,17,216.3
+46.7,Swimming,105,710.8
+47.7,Jump Rope,98,816.2
+104.0,Cycling,86,1566.8
+79.3,Yoga,14,55.6
+59.3,HIIT,14,151.0
+67.9,HIIT,30,370.1
+98.3,Dancing,23,222.6
+45.3,Running,66,385.6
+49.3,Cycling,50,321.3
+89.3,Dancing,93,805.8
+88.6,Weight Training,16,85.5
+117.8,Cycling,89,1670.1
+70.0,Cycling,113,985.9
+45.2,Swimming,20,111.4
+83.0,Weight Training,80,592.0
+91.1,Cycling,64,698.5
+51.2,HIIT,15,125.2
+84.2,Yoga,38,172.6
+55.8,HIIT,96,703.8
+107.6,Running,105,1778.7
+106.8,HIIT,47,697.7
+74.4,Dancing,17,87.3
+117.3,Running,33,652.2
+118.4,Swimming,102,1209.6
+50.3,HIIT,71,753.1
+69.4,HIIT,54,614.3
+88.0,HIIT,6,80.3
+46.8,Weight Training,95,491.2
+70.6,HIIT,58,649.1
+60.9,HIIT,68,698.7
+116.2,Walking,102,1010.9
+72.9,Jump Rope,70,1077.0
+101.0,Yoga,112,426.9
+70.9,Walking,69,350.2
+50.5,Yoga,44,141.2
+109.1,Yoga,112,424.8
+40.0,Walking,79,240.2
+44.5,Dancing,93,461.7
+69.2,Cycling,31,304.2
+95.0,Swimming,82,1248.6
+67.3,Yoga,69,296.9
+45.3,Hiking,17,73.2
+65.4,Jump Rope,34,435.0
+59.6,Jump Rope,110,1367.6
+40.4,Cycling,71,356.1
+82.8,Hiking,94,1023.3
+49.3,Hiking,24,120.7
+63.0,Yoga,30,83.7
+91.3,Weight Training,114,937.9
+98.0,Walking,53,456.4
+61.1,Jump Rope,107,876.1
+66.3,Dancing,98,706.3
+59.8,Yoga,44,102.7
+116.6,Weight Training,115,833.1
+55.2,Yoga,95,224.7
+54.7,Walking,19,81.2
+75.6,HIIT,16,162.8
+55.1,Jump Rope,19,172.7
+52.5,Dancing,90,466.9
+47.7,Dancing,21,86.0
+91.2,Yoga,37,139.2
+89.0,Dancing,55,403.9
+92.0,Weight Training,20,178.5
+101.9,HIIT,43,831.2
+66.1,HIIT,83,979.7
+113.5,Dancing,117,961.5
+98.7,Jump Rope,59,979.2
+104.4,Running,91,1717.3
+97.7,Walking,66,481.2
+68.7,Yoga,59,140.8
+62.6,Weight Training,65,290.7
+73.8,HIIT,116,1174.3
+47.8,Yoga,11,23.0
+76.1,Weight Training,64,480.0
+43.5,Dancing,10,40.5
+40.3,Swimming,106,559.1
+114.5,Yoga,74,317.5
+95.1,Weight Training,10,88.7
+84.9,Yoga,77,329.8
+67.3,Dancing,55,436.9
+85.6,Dancing,10,69.9
+111.3,Weight Training,118,1225.0
+92.2,Yoga,48,192.2
+88.2,Weight Training,7,49.7
+76.8,Running,76,1193.4
+67.7,Yoga,48,177.4
+95.9,Cycling,81,1138.9
+118.5,Running,23,548.4
+74.0,Walking,101,634.4
+71.4,Weight Training,53,287.6
+74.2,Walking,53,298.3
+74.0,HIIT,98,1142.9
+119.2,Yoga,68,522.2
+96.5,Swimming,5,73.4
+68.7,Jump Rope,72,765.6
+69.7,Weight Training,79,447.9
+74.5,Jump Rope,41,424.9
+42.9,Jump Rope,25,163.6
+82.2,Walking,11,57.4
+104.9,Cycling,103,1048.9
+92.8,Weight Training,5,45.6
+55.9,Dancing,72,304.0
+98.2,Running,101,1254.8
+97.6,Running,45,748.7
+61.0,Dancing,28,154.3
+89.8,Dancing,87,655.6
+88.9,Running,78,1061.8
+107.2,Yoga,6,24.7
+50.9,HIIT,71,658.1
+55.6,Running,5,33.9
+78.9,Swimming,51,513.9
+43.5,Swimming,40,230.7
+73.2,HIIT,101,1050.6
+103.1,Swimming,118,1417.7
+51.9,Yoga,86,211.9
+76.8,Cycling,90,804.1
+119.2,Jump Rope,7,106.1
+80.5,Running,12,190.3
+79.9,Cycling,95,850.7
+84.7,Cycling,54,432.3
+54.9,Dancing,63,296.1
+51.8,Dancing,85,364.8
+94.2,Weight Training,45,379.5
+71.7,Running,84,784.9
+63.2,Jump Rope,89,1033.5
+42.5,Yoga,32,82.2
+107.7,Hiking,84,872.3
+42.6,Swimming,24,125.0
+100.0,Dancing,41,420.3
+70.6,Hiking,95,827.9
+87.9,Cycling,119,1245.9
+59.8,Jump Rope,12,136.1
+52.4,Cycling,80,449.8
+82.7,Swimming,71,906.6
+95.6,Cycling,75,897.0
+55.6,HIIT,96,962.9
+74.9,Cycling,13,94.8
+75.6,HIIT,90,971.1
+57.3,Weight Training,37,143.7
+85.2,Jump Rope,22,328.9
+51.7,Dancing,56,300.1
+80.8,Walking,8,54.9
+49.1,Dancing,78,470.4
+78.8,Running,70,989.1
+64.9,Weight Training,64,389.0
+76.2,Swimming,8,73.5
+74.7,HIIT,93,1471.3
+112.6,Jump Rope,9,205.5
+79.2,Hiking,35,286.3
+105.5,Yoga,50,226.4
+58.1,Dancing,86,531.4
+68.2,Swimming,52,578.8
+46.0,Cycling,99,696.0
+73.7,Swimming,113,1090.0
+93.5,Weight Training,93,693.5
+107.1,HIIT,9,183.9
+85.3,Hiking,94,824.9
+91.2,Cycling,28,327.2
+54.2,Swimming,108,845.7
+43.0,Dancing,118,486.7
+103.3,Yoga,14,76.4
+53.4,Cycling,16,124.5
+47.3,Dancing,85,484.9
+115.0,Yoga,21,132.6
+117.1,Dancing,117,1160.6
+89.3,Dancing,67,452.7
+70.3,Dancing,71,523.5
+106.7,Weight Training,104,1042.1
+56.4,Jump Rope,30,314.2
+74.4,Dancing,69,649.8
+68.6,Cycling,120,955.8
+113.0,Walking,7,52.6
+113.6,Swimming,25,519.3
+92.1,HIIT,21,388.7
+48.9,Weight Training,43,180.0
+78.6,Walking,20,109.4
+59.6,Weight Training,24,98.2
+110.8,Running,103,1685.7
+51.1,Weight Training,58,227.6
+44.3,Weight Training,46,130.7
+96.4,HIIT,53,812.8
+76.3,Yoga,117,533.6
+107.1,Yoga,61,329.2
+46.0,HIIT,59,519.0
+104.1,Jump Rope,112,2184.3
+43.0,Hiking,9,40.1
+42.2,Swimming,60,327.6
+76.9,Yoga,91,412.4
+57.7,Swimming,64,508.3
+87.5,Weight Training,105,855.7
+42.1,Running,107,761.1
+42.8,Yoga,44,112.5
+98.2,Running,99,1468.2
+56.8,Weight Training,33,133.6
+92.5,Hiking,32,391.3
+100.0,Dancing,118,842.5
+44.7,Yoga,6,14.2
+101.6,Walking,45,345.4
+61.5,Cycling,78,767.5
+71.2,Running,52,635.6
+46.9,Jump Rope,103,781.3
+107.1,Dancing,34,413.1
+84.9,Weight Training,69,493.0
+80.4,Running,19,268.9
+117.5,Walking,29,217.4
+66.8,Dancing,25,112.5
+111.3,Swimming,90,1546.7
+97.6,Running,28,401.9
+114.3,Running,82,1824.2
+112.6,Cycling,45,558.7
+119.3,HIIT,70,1562.5
+50.5,Hiking,106,533.4
+103.7,Cycling,105,1304.8
+104.4,HIIT,6,81.5
+91.5,Walking,95,609.2
+62.3,Walking,115,518.0
+117.2,Walking,82,762.0
+56.4,Dancing,26,133.8
+80.0,Weight Training,82,592.2
+81.7,Hiking,78,556.9
+52.9,Walking,81,324.4
+97.8,Walking,54,395.5
+47.1,Hiking,65,296.2
+95.4,Running,80,946.3
+107.9,Running,58,839.8
+68.0,Weight Training,94,529.3
+96.8,HIIT,87,1858.6
+52.5,Cycling,40,214.6
+107.7,Yoga,75,425.1
+116.2,HIIT,92,2102.8
+52.2,Yoga,61,156.7
+95.3,Swimming,87,987.0
+80.5,Walking,19,124.6
+82.5,Yoga,49,198.0
+96.5,Hiking,86,1012.5
+79.1,HIIT,108,1107.0
+88.0,Hiking,79,914.2
+58.5,Running,81,963.2
+70.3,Walking,44,270.5
+109.2,Weight Training,86,720.7
+48.8,Running,46,386.0
+87.8,Weight Training,11,64.5
+54.7,Dancing,33,202.7
+107.7,Swimming,75,1124.7
+86.3,Weight Training,116,947.2
+72.2,HIIT,62,735.3
+60.0,Running,104,675.3
+74.9,Hiking,95,693.9
+116.6,Cycling,70,758.4
+80.7,Hiking,98,915.2
+77.6,HIIT,51,837.1
+99.7,Running,56,941.3
+70.3,Jump Rope,90,1274.7
+74.2,Running,79,1109.7
+67.0,Weight Training,66,364.4
+52.1,Dancing,55,244.3
+97.1,Dancing,118,936.5
+109.8,Hiking,12,122.1
+112.4,Yoga,11,51.6
+110.5,Weight Training,60,621.8
+76.1,Swimming,8,93.7
+62.7,Dancing,44,327.2
+91.0,Yoga,70,232.2
+116.4,Jump Rope,51,1200.4
+98.2,Swimming,28,343.8
+79.6,Jump Rope,38,580.3
+95.1,Cycling,75,876.9
+101.8,Jump Rope,115,2132.7
+113.5,Walking,95,764.5
+101.1,Running,68,997.5
+74.7,Swimming,21,202.4
+61.9,Yoga,33,85.9
+80.0,Jump Rope,56,807.4
+66.3,Swimming,33,375.4
+115.4,Walking,84,645.0
+80.6,Swimming,47,497.5
+77.8,Yoga,101,458.2
+67.9,Weight Training,36,185.7
+91.2,HIIT,62,1165.8
+81.6,Cycling,87,971.5
+50.3,HIIT,28,214.6
+109.5,HIIT,93,1408.4
+68.7,Jump Rope,72,701.2
+74.6,Weight Training,80,466.2
+56.5,Hiking,57,381.7
+84.3,Cycling,113,1014.9
+96.2,Jump Rope,94,1984.0
+110.5,Walking,27,213.1
+44.1,Running,69,504.8
+117.9,Hiking,109,1515.6
+96.3,Yoga,37,203.0
+62.7,HIIT,67,789.0
+56.4,HIIT,92,658.4
+63.7,HIIT,36,305.4
+110.1,Cycling,65,778.7
+63.3,Running,69,792.6
+77.0,Walking,25,130.2
+96.5,Hiking,25,296.4
+109.8,Cycling,70,873.3
+92.7,Weight Training,25,173.1
+100.2,Yoga,115,488.8
+53.9,Running,65,568.1
+110.2,Yoga,86,498.0
+62.1,Walking,51,323.4
+50.3,Running,39,398.0
+118.1,Running,61,1186.8
+56.1,Hiking,87,456.9
+50.9,Weight Training,51,266.7
+90.1,Dancing,37,375.4
+65.5,Yoga,21,82.8
+50.7,Cycling,67,382.7
+88.1,HIIT,83,1043.9
+100.7,Dancing,66,704.2
+103.5,Weight Training,34,273.2
+52.4,Walking,33,134.0
+84.5,Swimming,48,489.4
+105.1,Dancing,45,478.9
+52.9,Weight Training,28,118.6
+56.6,Dancing,114,693.6
+40.2,Weight Training,43,137.4
+82.0,Walking,34,227.7
+55.6,Hiking,75,369.2
+97.9,Jump Rope,97,1954.9
+117.0,Jump Rope,58,1144.6
+56.7,Dancing,82,423.5
+91.9,Running,16,213.5
+56.9,Dancing,66,338.7
+41.4,Cycling,12,71.1
+100.7,Dancing,20,149.1
+74.7,Running,73,1080.9
+115.7,Weight Training,28,237.2
+82.7,Jump Rope,9,160.4
+52.6,Walking,25,96.5
+76.0,Walking,94,403.7
+56.2,Hiking,73,530.5
+110.2,Walking,49,395.2
+95.3,HIIT,117,2184.4
+67.3,Dancing,49,404.5
+82.2,HIIT,106,1591.9
+93.6,Yoga,45,176.5
+102.6,Yoga,7,41.6
+46.4,HIIT,17,141.4
+41.8,Weight Training,36,116.6
+49.2,Weight Training,26,99.9
+71.6,Running,23,256.0
+77.3,HIIT,49,630.7
+50.9,Jump Rope,118,1141.9
+72.9,Jump Rope,28,456.6
+75.3,Walking,32,187.7
+48.7,Jump Rope,120,1080.4
+113.3,Jump Rope,28,537.0
+87.9,Running,101,1715.0
+71.1,Hiking,77,530.8
+80.6,Weight Training,112,904.5
+65.1,Yoga,69,196.1
+108.3,Jump Rope,73,1659.2
+86.0,Weight Training,31,256.5
+79.6,Weight Training,71,517.6
+112.9,Swimming,82,1090.3
+107.0,Dancing,119,1405.2
+105.0,Dancing,16,131.8
+58.0,Running,23,159.3
+52.2,Jump Rope,7,70.0
+95.2,Walking,96,782.0
+77.5,Swimming,14,106.7
+94.7,Dancing,111,1169.5
+100.9,Running,47,794.4
+63.6,Swimming,38,402.2
+62.8,Cycling,118,1251.7
+79.3,Jump Rope,88,1434.9
+61.9,Yoga,68,239.4
+93.4,Weight Training,108,1059.1
+99.7,Dancing,92,1036.8
+77.8,Weight Training,78,471.5
+97.9,Jump Rope,42,758.4
+80.8,Walking,119,744.4
+97.0,Cycling,88,863.1
+58.0,Dancing,114,827.5
+99.1,Hiking,117,1226.5
+97.2,HIIT,68,1423.4
+61.3,Swimming,46,391.9
+84.5,Running,114,1910.3
+108.4,Hiking,120,1771.4
+60.0,Jump Rope,19,199.6
+98.9,Cycling,79,1196.5
+116.3,Weight Training,74,616.7
+109.3,HIIT,91,1809.7
+72.1,Yoga,118,457.8
+88.6,Dancing,34,244.9
+119.3,Running,118,1555.2
+85.5,Cycling,79,888.3
+49.2,Walking,14,45.1
+43.6,HIIT,64,570.6
+103.2,HIIT,20,326.5
+73.9,Dancing,115,1110.1
+59.7,Weight Training,93,633.3
+67.8,Running,109,1358.2
+100.6,Yoga,74,339.9
+77.2,Walking,51,286.3
+109.5,HIIT,54,1252.5
+98.8,HIIT,114,2296.8
+117.9,Hiking,22,349.3
+111.1,Swimming,107,1343.8
+60.4,Swimming,53,358.2
+92.7,Walking,73,614.8
+41.6,Yoga,82,211.5
+119.3,Yoga,14,75.0
+60.9,Jump Rope,22,281.0
+93.2,Jump Rope,23,287.9
+107.9,Running,95,1583.1
+52.8,Cycling,13,88.9
+107.8,Weight Training,75,595.1
+41.0,Swimming,17,93.9
+75.4,Walking,94,427.4
+77.8,Hiking,118,1025.0
+69.9,Jump Rope,53,604.3
+86.9,Weight Training,29,202.8
+113.2,Swimming,56,862.1
+66.2,Hiking,85,571.1
+86.3,Walking,89,584.4
+110.2,Yoga,78,342.7
+101.8,Hiking,72,704.8
+43.3,Dancing,78,363.0
+115.4,Cycling,30,589.1
+43.7,HIIT,28,231.7
+87.1,Running,112,1997.2
+86.0,Running,72,900.4
+102.9,Swimming,104,2056.6
+51.9,Hiking,77,423.8
+54.3,HIIT,57,476.5
+100.2,Yoga,71,405.9
+52.0,Cycling,85,659.5
+77.6,Running,26,298.8
+98.5,Cycling,58,701.5
+92.1,Running,88,1124.2
+56.8,Running,15,121.6
+64.3,HIIT,13,149.2
+117.5,Running,23,508.0
+75.9,Walking,73,407.3
+43.6,Weight Training,32,126.6
+57.6,Cycling,55,399.1
+67.4,Yoga,20,61.6
+120.0,Running,34,621.9
+64.2,Cycling,7,62.7
+42.1,Yoga,98,220.0
+81.0,HIIT,59,915.9
+46.7,Yoga,25,65.3
+61.9,Weight Training,66,296.5
+119.4,Weight Training,113,1337.0
+96.4,Cycling,100,1092.9
+44.1,Cycling,107,705.7
+75.9,Yoga,52,204.4
+53.7,Walking,46,222.8
+49.8,HIIT,41,447.0
+87.0,HIIT,40,527.4
+80.5,Swimming,111,1392.7
+99.4,Swimming,20,239.7
+111.4,Swimming,103,1709.6
+59.7,HIIT,111,1304.9
+113.8,Jump Rope,102,2191.8
+81.4,Running,77,1263.3
+60.7,Yoga,104,356.9
+107.7,Walking,8,62.5
+42.8,Yoga,99,241.1
+84.8,Cycling,64,987.4
+97.7,Swimming,116,1585.0
+62.4,Yoga,14,34.3
+109.1,Swimming,112,1648.2
+59.2,Swimming,71,683.3
+107.2,Jump Rope,17,387.1
+46.3,Hiking,64,412.9
+52.8,Walking,9,33.4
+70.5,Swimming,14,113.2
+108.3,Hiking,66,766.3
+51.6,Weight Training,99,345.3
+110.0,Cycling,17,181.1
+58.4,Weight Training,35,138.5
+76.2,Running,50,537.8
+68.2,Walking,67,313.3
+49.5,HIIT,5,50.4
+115.5,Weight Training,79,730.7
+75.1,Jump Rope,62,768.0
+95.2,Swimming,116,1689.6
+86.0,Hiking,39,439.5
+80.1,Yoga,62,261.5
+89.3,Jump Rope,14,246.5
+111.9,Running,111,2261.6
+95.9,Walking,101,743.3
+82.6,Jump Rope,46,729.3
+91.6,Hiking,58,637.7
+88.5,Dancing,104,1006.9
+74.6,Swimming,39,404.7
+90.0,Walking,32,207.1
+75.5,Dancing,33,188.8
+100.6,HIIT,87,1506.0
+117.5,Cycling,29,475.1
+116.8,Jump Rope,15,342.3
+105.7,Dancing,24,205.3
+88.1,Cycling,119,1101.3
+99.9,Jump Rope,106,1750.3
+54.2,Jump Rope,115,1107.8
+78.3,Weight Training,37,258.6
+60.6,HIIT,56,506.2
+40.3,Cycling,61,248.5
+117.3,Dancing,65,536.7
+109.1,Dancing,8,80.5
+81.1,Dancing,74,486.0
+60.3,Jump Rope,9,106.2
+95.4,Walking,36,277.0
+74.8,Swimming,38,520.6
+104.3,Yoga,83,454.0
+120.0,Dancing,108,1025.5
+67.9,Weight Training,86,399.5
+59.6,Weight Training,55,359.1
+61.4,Running,65,656.8
+47.5,Jump Rope,64,667.7
+71.5,Swimming,22,236.4
+41.4,Walking,116,305.0
+49.2,Dancing,111,444.9
+61.7,Running,32,366.4
+52.8,Walking,18,82.7
+98.6,Walking,24,206.3
+48.4,Yoga,77,166.6
+109.3,Running,8,182.3
+57.7,Hiking,16,90.4
+48.7,Weight Training,80,272.5
+40.8,Swimming,21,146.9
+97.2,Walking,12,92.5
+60.5,Yoga,7,18.9
+80.8,Running,86,1143.9
+48.9,Dancing,47,192.9
+118.8,Cycling,37,505.7
+50.0,Yoga,79,137.2
+73.0,Walking,24,131.6
+108.1,Running,65,911.7
+59.6,Cycling,61,590.8
+61.4,Walking,83,318.9
+104.7,Jump Rope,77,1530.7
+61.9,Dancing,83,464.0
+40.2,Dancing,29,101.2
+74.2,Cycling,21,186.9
+41.0,Jump Rope,66,476.8
+112.8,Weight Training,11,121.7
+91.3,Walking,57,403.4
+86.6,Walking,77,506.6
+56.1,Weight Training,100,525.1
+96.0,Yoga,80,330.7
+94.2,Walking,120,863.0
+44.8,Dancing,69,385.2
+110.5,Jump Rope,56,1191.8
+86.4,Weight Training,33,231.4
+103.4,Dancing,83,950.5
+61.0,Dancing,99,645.7
+49.8,Dancing,42,244.6
+96.2,Cycling,13,200.6
+103.5,Hiking,6,58.6
+70.9,Weight Training,78,549.6
+41.9,Jump Rope,81,660.4
+105.5,Hiking,18,153.5
+56.5,Running,7,68.9
+67.1,Yoga,80,289.3
+90.3,Running,51,666.7
+48.0,Cycling,53,374.0
+45.8,Yoga,35,68.7
+42.1,Hiking,88,474.2
+113.3,Hiking,91,1278.9
+64.9,Swimming,11,118.0
+92.9,Swimming,15,184.4
+119.1,Weight Training,69,665.0
+93.6,Dancing,74,775.4
+82.0,Dancing,21,123.5
+81.7,Cycling,23,252.4
+70.2,Running,84,1163.1
+88.0,Jump Rope,57,985.7
+116.7,Swimming,18,323.3
+103.0,Running,75,1428.9
+73.9,Walking,13,85.5
+66.6,Yoga,31,107.8
+110.7,Swimming,87,1364.1
+50.9,Weight Training,30,143.1
+108.0,Cycling,12,206.7
+60.4,Jump Rope,116,1007.6
+97.3,HIIT,31,451.7
+104.5,Yoga,64,360.2
+78.2,Running,100,1286.2
+55.4,Weight Training,119,641.3
+107.6,HIIT,98,1923.0
+69.4,Swimming,44,530.0
+65.7,Cycling,104,794.2
+80.8,Weight Training,6,43.6
+74.8,Swimming,42,444.1
+94.6,Yoga,28,115.0
+51.0,Swimming,66,457.5
+74.9,Swimming,108,1113.5
+111.3,Jump Rope,94,2409.5
+42.9,Yoga,120,243.0
+76.6,Yoga,20,54.2
+92.8,HIIT,92,1262.8
+111.0,Swimming,89,1827.9
+87.5,Running,57,803.1
+106.0,Hiking,16,196.9
+57.8,Walking,17,86.3
+68.2,Weight Training,110,515.7
+115.4,Cycling,39,555.6
+110.9,Cycling,78,1305.7
+84.6,Walking,114,658.2
+78.0,Dancing,62,559.0
+76.1,Yoga,29,79.1
+44.7,Swimming,61,431.0
+111.4,Jump Rope,31,686.5
+105.5,Walking,26,228.1
+76.5,Weight Training,99,772.3
+62.4,Yoga,45,155.3
+67.4,Weight Training,84,357.7
+49.9,Running,89,671.3
+97.7,Dancing,68,831.3
+84.5,Cycling,67,780.8
+58.7,HIIT,25,281.5
+89.8,Jump Rope,66,1374.7
+118.3,Swimming,92,1915.6
+49.8,Running,27,255.8
+76.7,Cycling,31,394.9
+79.5,Hiking,85,674.9
+53.3,Dancing,118,766.3
+82.5,Dancing,50,526.0
+88.5,Cycling,101,859.1
+52.6,HIIT,26,193.7
+52.4,Running,71,716.0
+108.5,Jump Rope,114,2369.5
+64.9,Yoga,56,134.7
+90.4,Jump Rope,63,881.1
+90.1,HIIT,22,332.2
+107.1,Dancing,66,567.9
+99.2,Yoga,72,387.2
+107.2,Swimming,118,1736.6
+90.0,Weight Training,28,219.8
+76.0,Running,47,479.9
+71.5,Running,80,973.4
+70.3,Weight Training,114,599.2
+73.5,Hiking,32,303.7
+50.3,Weight Training,85,440.0
+73.9,Jump Rope,107,1256.3
+71.2,Running,78,1277.6
+42.8,Yoga,54,89.6
+62.0,HIIT,32,307.0
+100.2,Swimming,38,570.0
+86.2,Walking,11,66.0
+104.5,Walking,22,186.9
+83.4,Dancing,55,376.3
+108.3,HIIT,21,446.4
+103.7,Cycling,6,68.1
+47.9,Cycling,85,408.7
+118.2,Walking,13,128.8
+41.2,Dancing,21,105.2
+87.7,Running,74,1129.2
+103.4,Jump Rope,111,2116.3
+66.6,Cycling,89,512.2
+87.9,Swimming,8,76.2
+69.0,Cycling,24,164.3
+44.8,Hiking,90,522.1
+40.7,Walking,89,259.9
+47.6,Swimming,50,321.0
+47.9,Cycling,115,849.8
+88.9,Cycling,108,1538.1
+82.1,Running,91,1188.3
+76.4,Dancing,91,525.8
+95.4,Swimming,96,1293.1
+41.3,Yoga,22,42.9
+61.7,Swimming,86,637.6
+102.2,Dancing,114,1173.0
+112.8,Swimming,31,376.9
+75.1,Swimming,6,71.7
+46.5,Swimming,46,382.4
+103.9,Swimming,36,420.4
+110.8,Walking,115,1012.2
+73.1,HIIT,56,723.3
+59.5,Walking,81,354.6
+43.5,Cycling,118,652.8
+87.3,Cycling,96,1458.2
+112.8,Cycling,91,1233.1
+94.2,Jump Rope,117,1635.2
+65.4,Weight Training,84,504.0
+91.4,Dancing,31,289.5
+106.6,Swimming,89,1339.3
+78.1,Dancing,42,354.8
+105.6,Walking,43,350.6
+71.4,Weight Training,79,454.4
+67.9,Jump Rope,41,566.0
+86.6,Weight Training,7,68.8
+77.2,Dancing,120,1058.7
+118.2,Swimming,71,1494.7
+81.3,Walking,82,487.1
+70.8,Jump Rope,98,1419.4
+71.6,Walking,78,428.1
+83.8,Jump Rope,75,1050.4
+68.4,Jump Rope,96,1287.2
+97.8,Hiking,39,368.7
+70.5,Yoga,101,330.9
+70.7,Hiking,88,586.3
+89.4,Running,26,414.6
+44.9,Yoga,21,52.1
+92.4,Running,107,1697.8
+80.4,Jump Rope,108,1370.7
+76.2,Jump Rope,120,1721.0
+97.5,Hiking,16,144.2
+100.7,Jump Rope,108,1540.2
+107.7,Swimming,105,1562.9
+70.0,Walking,94,574.6
+66.2,Dancing,62,350.9
+97.1,Yoga,63,316.3
+86.5,Walking,54,411.2
+90.5,Dancing,8,72.3
+84.4,Dancing,63,641.0
+101.8,Yoga,32,128.5
+55.2,Jump Rope,28,278.1
+84.5,Walking,11,58.0
+52.6,Walking,58,238.5
+72.6,Cycling,10,119.2
+93.1,HIIT,103,1860.1
+79.4,Running,108,1307.2
+70.4,Walking,97,494.9
+110.8,HIIT,39,882.5
+101.8,Jump Rope,23,442.8
+82.1,Jump Rope,63,787.4
+116.0,Jump Rope,83,2110.0
+73.9,Hiking,7,55.1
+103.0,HIIT,104,1710.9
+53.4,Weight Training,55,170.9
+62.9,Hiking,100,626.1
+67.0,Swimming,14,132.0
+48.5,Walking,54,184.5
+80.1,Jump Rope,58,890.4
+55.4,Cycling,10,60.3
+90.7,Dancing,87,830.1
+55.2,Yoga,113,346.9
+49.9,Hiking,67,422.9
+117.5,Walking,50,431.8
+92.7,HIIT,78,1305.0
+114.9,Yoga,46,282.0
+79.2,Yoga,46,208.8
+42.7,Cycling,93,532.0
+85.9,Dancing,73,676.3
+84.7,Swimming,35,429.8
+41.2,Hiking,52,229.6
+108.9,Yoga,101,446.3
+89.6,Walking,66,524.1
+99.6,Hiking,13,126.5
+79.5,Running,104,1137.2
+89.5,Cycling,90,874.7
+60.6,Hiking,35,213.5
+117.9,Hiking,117,1167.9
+72.1,Dancing,115,598.0
+53.0,Yoga,120,239.4
+44.5,Jump Rope,48,350.9
+90.9,Swimming,112,1687.9
+118.7,Jump Rope,98,1935.8
+111.7,Weight Training,106,899.2
+96.2,Walking,68,509.0
+119.2,Yoga,37,188.9
+97.8,Yoga,31,149.7
+67.1,Cycling,117,901.2
+88.1,Swimming,63,675.3
+46.4,Weight Training,112,427.3
+57.7,Walking,69,234.0
+73.4,Running,66,872.6
+56.1,Jump Rope,13,151.7
+116.3,Swimming,51,974.0
+119.6,HIIT,69,1008.2
+69.7,Weight Training,17,109.9
+96.7,Weight Training,23,178.2
+72.6,Yoga,73,209.3
+51.2,Yoga,33,109.8
+67.0,Hiking,86,606.3
+58.7,Dancing,58,235.6
+66.2,Cycling,51,622.1
+57.2,HIIT,18,152.6
+49.0,Dancing,52,203.5
+57.4,Walking,67,266.0
+112.5,Jump Rope,71,1351.8
+46.8,Yoga,36,95.6
+66.0,Dancing,8,58.7
+82.3,Weight Training,113,666.7
+68.4,Hiking,116,985.0
+81.4,Running,109,1612.9
+43.5,Running,38,344.5
+91.9,Dancing,74,856.4
+85.1,Weight Training,21,202.0
+94.5,Weight Training,110,1020.8
+85.4,Running,5,63.8
+75.0,Cycling,59,911.3
+68.0,Hiking,104,718.8
+58.1,Swimming,89,626.9
+80.0,Weight Training,105,626.9
+42.1,Swimming,62,291.0
+66.3,Cycling,16,138.0
+94.2,Running,5,85.3
+48.7,Dancing,22,112.5
+45.0,Dancing,11,50.7
+92.2,Running,56,770.0
+71.8,Swimming,10,109.9
+104.1,Weight Training,26,174.5
+115.0,Swimming,53,697.7
+116.6,Jump Rope,90,1876.2
+74.0,Cycling,83,870.7
+61.1,Walking,11,49.4
+88.7,Swimming,109,1167.5
+90.3,Weight Training,68,433.4
+89.8,Running,45,696.9
+65.7,Hiking,49,317.3
+45.1,Walking,103,359.0
+56.8,Walking,58,280.1
+52.4,Weight Training,33,166.3
+49.9,Weight Training,54,175.1
+114.1,Cycling,12,214.2
+41.1,Cycling,22,111.1
+88.1,Walking,41,218.5
+115.8,HIIT,30,658.6
+68.8,Swimming,45,333.0
+82.2,Running,12,169.4
+95.7,Swimming,75,1309.4
+65.4,Dancing,18,130.6
+78.2,Cycling,30,363.4
+105.4,Hiking,118,1459.8
+99.6,Cycling,5,63.3
+104.7,Running,37,603.8
+119.0,Cycling,63,857.1
+69.6,Swimming,40,428.4
+99.8,Running,42,634.4
+88.2,Weight Training,19,105.5
+93.3,Swimming,54,544.8
+99.2,Jump Rope,92,1949.8
+100.0,Yoga,73,255.2
+110.9,Yoga,112,657.8
+67.9,Yoga,86,340.9
+92.3,Running,96,1670.0
+62.4,Jump Rope,55,641.2
+87.6,Running,76,895.4
+100.1,Jump Rope,72,1461.7
+103.3,Dancing,99,899.4
+73.6,Jump Rope,63,684.5
+80.7,Yoga,51,242.8
+66.7,Swimming,13,103.3
+53.5,Hiking,104,549.3
+60.8,Cycling,55,329.1
+113.0,Yoga,97,464.3
+64.7,Jump Rope,83,976.8
+118.0,Dancing,5,57.4
+59.3,Dancing,80,403.6
+97.8,Walking,61,486.9
+85.9,Hiking,32,322.6
+95.7,Running,35,605.5
+91.5,Weight Training,79,446.1
+96.5,Dancing,15,172.3
+112.4,HIIT,75,1235.6
+85.1,Dancing,103,886.8
+45.4,Swimming,15,92.1
+61.7,Swimming,5,47.7
+96.7,Swimming,12,129.4
+79.5,Swimming,89,1040.3
+83.9,HIIT,103,1051.4
+87.7,Yoga,119,445.3
+70.6,Jump Rope,8,118.0
+101.9,Yoga,60,260.3
+97.9,Swimming,10,144.2
+97.1,Running,48,883.1
+97.2,Weight Training,40,373.2
+111.2,Hiking,75,918.6
+87.6,Hiking,110,1165.6
+117.4,Cycling,98,1925.2
+49.5,Yoga,12,20.9
+90.6,Jump Rope,32,550.9
+97.4,HIIT,36,627.0
+78.2,Walking,34,171.3
+63.1,Weight Training,45,205.2
+84.0,Walking,75,385.2
+69.2,Running,90,893.4
+112.7,HIIT,114,2113.1
+68.5,Running,86,977.2
+54.1,Swimming,39,358.2
+86.1,Weight Training,26,229.3
+71.7,HIIT,48,479.9
+47.7,Yoga,97,296.9
+85.2,Walking,120,857.2
+83.0,Jump Rope,50,595.5
+53.9,Dancing,25,88.9
+87.8,Hiking,5,46.3
+85.4,Jump Rope,13,237.8
+101.9,Yoga,78,356.7
+68.9,Hiking,73,437.4
+59.9,Yoga,79,168.5
+116.1,Running,7,98.6
+84.9,Hiking,55,515.2
+42.2,Swimming,25,165.4
+105.7,Dancing,44,424.5
+55.7,Swimming,77,627.5
+102.9,Hiking,36,334.0
+96.4,Weight Training,81,589.0
+117.5,Yoga,38,264.5
+117.2,Cycling,64,1062.9
+62.0,Hiking,58,439.5
+101.3,Walking,49,391.2
+65.3,Yoga,19,58.5
+90.3,Swimming,71,946.8
+87.8,Weight Training,119,746.4
+44.4,Cycling,79,492.6
+40.4,HIIT,91,598.8
+44.6,Swimming,98,521.4
+50.2,Running,9,85.6
+60.6,Running,96,790.8
+112.6,HIIT,33,729.0
+81.5,Cycling,82,1013.6
+103.8,Swimming,119,1658.8
+107.1,HIIT,108,2218.3
+98.8,Swimming,53,940.9
+71.3,Swimming,102,813.0
+109.1,Cycling,76,1222.6
+99.4,Swimming,20,329.2
+99.5,HIIT,32,471.7
+112.1,Weight Training,115,1337.5
+87.9,Dancing,111,966.1
+82.3,Jump Rope,108,1809.2
+111.2,Walking,49,464.2
+76.4,Swimming,42,508.5
+104.9,Cycling,98,1778.4
+44.3,Weight Training,7,20.2
+40.1,Cycling,109,634.7
+82.3,Dancing,75,762.0
+45.9,Cycling,78,676.2
+118.1,Weight Training,55,720.9
+40.4,Running,118,834.4
+97.5,Dancing,91,797.0
+59.5,Dancing,11,68.5
+117.4,Jump Rope,65,1289.1
+70.5,Swimming,104,1086.7
+42.2,Walking,13,33.9
+42.2,Jump Rope,90,502.9
+84.3,Yoga,33,146.3
+118.9,Dancing,63,745.6
+118.4,HIIT,107,1844.8
+67.0,Weight Training,62,305.1
+78.6,Dancing,9,92.3
+48.0,Hiking,7,46.2
+81.8,Yoga,90,361.9
+88.0,Walking,112,862.4
+60.1,Walking,38,199.4
+89.0,Yoga,113,450.6
+112.0,Weight Training,57,470.8
+40.1,Walking,11,23.8
+58.3,Running,66,470.5
+56.8,Jump Rope,117,1229.4
+49.9,Jump Rope,34,255.7
+53.3,Walking,116,390.4
+90.1,Weight Training,80,602.7
+48.2,Walking,50,170.3
+99.1,Jump Rope,85,1765.1
+111.0,Hiking,51,680.4
+114.1,Hiking,14,194.8
+92.8,Weight Training,106,965.9
+55.8,HIIT,48,538.9
+46.8,Dancing,70,364.5
+58.6,HIIT,91,1068.2
+117.0,Yoga,14,56.4
+117.0,Jump Rope,88,1741.8
+70.6,Weight Training,47,272.1
+66.1,Hiking,68,431.9
+80.8,Weight Training,58,287.3
+63.3,Hiking,95,554.1
+118.4,Walking,26,213.7
+57.7,Walking,17,70.0
+69.5,Walking,52,268.6
+74.3,Weight Training,18,123.1
+50.0,Jump Rope,33,326.8
+70.6,Cycling,81,899.9
+108.5,Running,99,1305.2
+51.2,Hiking,85,496.6
+86.7,Jump Rope,41,558.8
+72.5,HIIT,99,1074.1
+53.6,Yoga,52,121.0
+41.0,Yoga,26,64.5
+61.9,Walking,92,475.8
+44.9,Running,64,473.0
+70.1,Hiking,47,383.7
+104.8,Swimming,81,1313.1
+97.6,Jump Rope,89,1812.8
+115.8,Jump Rope,30,560.7
+74.2,Swimming,18,168.5
+96.6,Cycling,64,1119.3
+93.2,HIIT,10,195.4
+57.4,Walking,79,291.7
+64.3,Yoga,56,139.4
+82.4,Hiking,29,223.2
+103.7,Jump Rope,74,1501.5
+76.9,Jump Rope,48,625.7
+58.2,Walking,50,210.6
+119.5,Running,30,462.0
+49.2,Cycling,83,414.4
+116.5,Cycling,109,1482.9
+104.7,Running,76,1407.1
+107.1,Dancing,32,327.4
+103.6,Running,101,1667.5
+56.7,Jump Rope,19,209.7
+90.6,Weight Training,38,334.8
+100.5,HIIT,9,125.4
+99.7,Cycling,103,1591.5
+61.7,Swimming,10,82.9
+54.5,HIIT,68,731.3
+66.2,Cycling,27,216.6
+78.4,HIIT,29,413.7
+85.9,Walking,75,563.1
+107.0,Walking,98,921.8
+101.5,Jump Rope,7,154.5
+94.1,HIIT,23,304.8
+61.1,Walking,38,164.8
+78.3,Hiking,114,824.1
+66.8,Walking,11,42.6
+58.8,Dancing,25,141.8
+40.8,Jump Rope,51,350.3
+67.2,Dancing,42,332.9
+60.5,Dancing,10,77.6
+85.8,Swimming,67,836.8
+45.0,Jump Rope,75,642.6
+61.6,Cycling,25,262.6
+43.6,Yoga,84,237.1
+91.3,Cycling,11,118.6
+85.5,Yoga,89,403.4
+67.0,Hiking,35,271.2
+51.8,Yoga,31,91.4
+116.6,Walking,27,192.8
+86.8,Swimming,105,1008.5
+94.3,Jump Rope,63,1149.1
+82.5,Weight Training,85,523.1
+104.5,Weight Training,28,301.1
+111.7,Yoga,11,43.0
+70.6,Cycling,9,70.6
+95.2,Weight Training,56,541.7
+58.4,HIIT,42,357.3
+92.1,Hiking,94,831.9
+71.9,HIIT,96,1252.1
+40.5,Dancing,41,162.6
+116.4,Hiking,55,789.3
+109.5,Walking,49,429.5
+63.3,Swimming,83,853.5
+119.8,Swimming,78,1165.5
+65.4,Walking,80,442.1
+76.7,Running,11,139.8
+108.1,Jump Rope,44,895.7
+64.4,Swimming,117,1190.8
+76.0,Running,44,423.1
+93.2,Cycling,25,207.5
+50.4,Cycling,28,227.7
+73.8,Running,8,108.2
+64.8,Running,95,896.9
+94.1,Jump Rope,5,93.8
+50.9,Hiking,74,452.1
+58.6,Yoga,51,153.5
+96.9,HIIT,15,225.8
+52.5,Dancing,107,749.2
+73.8,Hiking,91,790.2
+97.0,Walking,100,740.4
+101.2,Dancing,113,1208.6
+47.6,Walking,110,342.9
+108.2,Walking,86,604.0
+97.9,Yoga,66,411.9
+67.1,Jump Rope,85,965.9
+101.1,Walking,57,489.5
+98.3,Cycling,26,445.2
+88.1,Cycling,49,686.1
+84.7,Swimming,59,807.2
+98.8,Dancing,10,77.2
+119.9,Swimming,103,1636.8
+86.3,Cycling,110,1148.9
+104.7,Running,53,764.5
+99.5,Running,62,839.1
+108.5,Running,102,2245.3
+116.4,Weight Training,57,478.6
+55.4,Yoga,84,219.5
+53.2,Yoga,64,139.1
+86.9,Hiking,36,361.3
+75.9,Weight Training,97,601.0
+85.7,Running,27,440.9
+103.8,Swimming,31,416.9
+114.5,Swimming,85,1073.1
+73.4,Hiking,87,658.6
+97.4,Swimming,115,1160.8
+55.7,Running,87,965.5
+82.8,Jump Rope,7,80.3
+41.7,Yoga,103,185.6
+80.3,Walking,53,314.3
+83.6,HIIT,6,61.9
+98.8,Cycling,72,1081.0
+92.0,Hiking,24,242.9
+68.7,Hiking,53,483.3
+40.5,Swimming,59,284.4
+49.2,Weight Training,13,61.1
+117.8,Weight Training,103,1141.4
+113.8,HIIT,64,1015.6
+66.0,Walking,116,612.3
+60.7,Swimming,58,568.7
+74.9,Running,74,909.4
+95.2,HIIT,99,1954.7
+68.5,Walking,29,174.6
+45.4,Weight Training,110,408.0
+72.2,Jump Rope,26,369.1
+60.8,Dancing,120,642.9
+66.0,Cycling,79,725.5
+53.0,Walking,65,239.2
+92.7,Jump Rope,29,601.0
+82.1,Walking,71,464.4
+61.7,Walking,69,303.9
+84.3,Dancing,119,1171.8
+79.4,Hiking,101,761.0
+103.7,Jump Rope,61,1314.7
+116.5,Hiking,50,805.0
+50.5,Walking,49,174.8
+110.7,Walking,48,449.0
+96.4,Swimming,6,95.5
+95.4,Walking,9,65.4
+69.9,Hiking,92,870.0
+67.5,Walking,34,168.3
+40.5,Weight Training,52,161.7
+118.6,Hiking,85,871.6
+88.5,Jump Rope,75,1036.2
+72.2,Cycling,46,334.1
+83.5,Yoga,92,302.7
+43.2,Weight Training,23,79.3
+53.9,Jump Rope,59,544.4
+89.9,Yoga,17,84.6
+81.1,Cycling,66,629.4
+103.0,Jump Rope,16,300.3
+92.7,Hiking,114,1257.6
+88.1,Yoga,81,315.2
+105.2,Walking,33,289.4
+45.5,Weight Training,76,221.0
+95.3,Hiking,45,523.7
+97.2,Dancing,65,692.2
+62.0,Yoga,24,51.1
+55.7,Running,63,485.5
+57.1,Weight Training,17,96.0
+55.9,Hiking,22,126.2
+81.9,Dancing,72,698.5
+50.9,Walking,63,248.4
+92.7,Cycling,39,428.1
+48.4,Yoga,11,28.6
+42.2,Walking,54,162.0
+65.5,Hiking,112,615.9
+55.3,Running,87,915.4
+119.1,HIIT,11,197.6
+64.2,Dancing,113,902.9
+57.8,HIIT,54,455.4
+55.7,Jump Rope,71,592.4
+69.9,Cycling,5,60.6
+88.5,Hiking,40,376.4
+102.6,Yoga,96,411.6
+69.2,Walking,43,274.2
+90.1,Swimming,24,300.4
+78.6,Swimming,15,178.7
+107.7,Weight Training,112,1217.6
+85.5,Cycling,99,1337.9
+63.2,Yoga,10,33.4
+96.3,Yoga,112,596.4
+105.6,Swimming,100,1459.9
+77.2,HIIT,46,720.8
+119.0,Swimming,81,1456.0
+110.3,Jump Rope,34,627.9
+55.8,Cycling,33,244.6
+102.9,Hiking,87,1295.2
+88.1,Swimming,28,430.8
+82.8,Walking,46,294.1
+81.1,Running,46,456.3
+108.3,Hiking,22,225.5
+88.9,Hiking,101,1103.1
+83.0,Cycling,83,1288.0
+43.9,HIIT,104,873.1
+75.9,Weight Training,65,324.5
+112.6,Running,25,532.2
+96.9,Yoga,37,117.8
+44.1,HIIT,45,285.6
+110.7,Dancing,114,1292.2
+106.1,Hiking,32,367.3
+83.7,Walking,85,547.0
+41.8,Cycling,19,90.0
+85.0,Yoga,115,387.7
+44.4,Running,79,613.3
+65.6,Weight Training,54,223.8
+90.3,Walking,45,308.6
+113.0,Running,46,786.2
+68.6,Walking,31,157.9
+108.8,Cycling,74,869.6
+113.5,Jump Rope,105,2494.9
+41.7,Running,32,218.4
+59.2,Dancing,91,441.6
+96.8,Cycling,70,1109.8
+100.5,Walking,94,623.9
+71.4,Swimming,94,1068.3
+92.5,Jump Rope,9,137.3
+89.0,Running,7,114.0
+99.2,Walking,111,770.3
+97.5,Hiking,23,217.0
+46.9,Weight Training,71,306.5
+52.7,Swimming,92,723.1
+50.6,Jump Rope,63,680.2
+114.6,Hiking,5,50.3
+113.1,Swimming,6,98.4
+103.8,Weight Training,82,836.6
+49.3,Walking,109,416.8
+85.9,Swimming,44,488.2
+55.0,Weight Training,68,323.2
+69.5,Running,113,1274.2
+61.4,Dancing,100,767.0
+106.3,Dancing,67,891.6
+51.6,Cycling,81,767.0
+91.7,Swimming,116,1597.3
+118.7,Running,97,1950.3
+95.0,Weight Training,53,389.6
+46.3,Running,85,421.4
+112.6,Swimming,43,764.5
+91.4,Weight Training,111,998.3
+76.5,HIIT,15,137.9
+92.8,Weight Training,31,257.6
+110.3,Cycling,45,565.6
+78.2,Jump Rope,28,326.8
+82.5,HIIT,74,1168.4
+76.2,Jump Rope,87,1169.2
+45.8,Yoga,108,217.6
+103.0,Hiking,63,628.6
+50.1,Swimming,77,589.6
+71.6,Hiking,74,456.7
+70.9,Cycling,5,67.2
+62.4,Cycling,87,576.0
+72.2,Weight Training,7,53.5
+89.4,Weight Training,68,373.8
+64.9,Jump Rope,120,1198.8
+53.8,Cycling,96,567.0
+109.5,Hiking,63,817.4
+117.7,Swimming,41,867.6
+76.7,Weight Training,102,654.6
+66.2,Dancing,104,664.1
+43.8,Weight Training,47,141.2
+42.9,HIIT,17,118.1
+71.4,Dancing,72,489.1
+114.4,Dancing,78,977.5
+98.5,Yoga,113,531.8
+67.9,Yoga,108,422.6
+117.4,Running,31,648.6
+74.3,Weight Training,34,174.7
+62.1,Dancing,120,669.6
+74.1,Yoga,42,174.5
+56.9,Swimming,58,466.6
+110.9,Running,40,697.5
+68.9,Swimming,50,536.7
+92.6,Cycling,70,796.7
+71.1,Dancing,38,318.4
+112.1,Weight Training,52,411.6
+91.4,Running,45,737.6
+79.1,Walking,17,91.3
+50.6,Hiking,96,484.3
+112.2,Dancing,108,725.2
+83.7,Jump Rope,62,800.8
+62.8,Running,28,256.4
+110.2,Walking,79,556.7
+44.4,Running,66,523.5
+65.1,Jump Rope,68,668.7
+82.9,Jump Rope,73,876.1
+67.2,Hiking,88,608.2
+78.1,Walking,9,58.5
+61.1,Running,16,151.8
+50.4,Dancing,16,67.5
+42.9,Dancing,22,97.8
+52.6,Jump Rope,117,1184.1
+116.2,Running,89,1817.8
+86.0,Walking,82,498.0
+79.1,Walking,86,519.1
+70.7,HIIT,8,94.2
+96.7,Hiking,29,288.7
+51.3,HIIT,97,713.8
+62.1,Cycling,58,417.8
+92.5,Jump Rope,63,986.5
+78.3,Walking,92,514.1
+101.6,Hiking,13,144.0
+111.8,Hiking,97,1042.4
+105.9,Jump Rope,83,1408.7
+54.7,Hiking,51,279.7
+47.3,Weight Training,62,185.0
+53.6,Yoga,13,33.0
+102.7,Swimming,28,286.1
+113.1,Dancing,33,362.5
+114.0,HIIT,106,1813.8
+63.9,Running,18,198.4
+107.2,Dancing,38,496.0
+82.9,Walking,20,142.0
+105.8,Weight Training,38,321.4
+83.9,Running,6,80.4
+51.7,HIIT,36,354.9
+46.3,Yoga,88,253.0
+116.6,Yoga,94,498.0
+74.1,HIIT,49,506.9
+68.0,Jump Rope,86,1063.5
+68.5,Swimming,76,533.8
+70.3,Dancing,109,827.7
+115.6,Yoga,98,384.5
+45.0,Running,31,178.9
+49.5,Walking,73,300.1
+103.2,Cycling,96,1300.9
+84.0,HIIT,40,560.9
+50.3,Weight Training,71,304.5
+42.8,Swimming,51,410.6
+57.9,Yoga,40,110.5
+60.9,Hiking,28,225.5
+41.1,Weight Training,9,28.9
+57.3,Walking,91,357.4
+99.1,Walking,99,874.9
+108.4,Yoga,80,354.5
+111.9,Yoga,32,226.6
+71.2,Hiking,7,48.9
+65.6,Weight Training,78,336.7
+120.0,Jump Rope,28,477.1
+101.5,Weight Training,68,473.2
+83.0,Swimming,117,1447.1
+60.4,HIIT,5,49.4
+65.7,HIIT,71,659.6
+81.2,Jump Rope,120,1735.0
+83.4,Running,43,534.8
+41.1,HIIT,99,825.6
+116.8,Cycling,101,1863.8
+86.0,Jump Rope,61,755.6
+87.1,Jump Rope,40,695.2
+56.9,HIIT,83,779.3
+101.2,Dancing,76,576.7
+99.0,Weight Training,60,455.8
+47.6,Walking,27,94.1
+87.6,HIIT,91,1225.4
+92.7,Jump Rope,29,404.3
+106.8,Running,20,298.4
+56.5,Running,12,124.4
+110.2,Cycling,56,717.7
+76.9,Hiking,18,143.0
+47.7,Weight Training,43,149.8
+48.4,Dancing,33,147.4
+55.8,Hiking,58,369.1
+62.6,Weight Training,95,456.5
+79.7,HIIT,57,715.3
+99.9,Swimming,69,770.4
+54.9,Walking,21,82.5
+119.4,Swimming,18,279.9
+52.9,Weight Training,118,675.6
+88.0,Running,76,1174.1
+114.3,Cycling,6,92.1
+106.6,Walking,70,459.2
+91.8,Jump Rope,6,87.6
+97.2,Hiking,13,160.7
+50.7,Hiking,48,223.5
+40.8,Swimming,81,533.5
+74.7,Weight Training,76,345.4
+47.2,Dancing,96,421.7
+68.6,Weight Training,25,100.6
+57.9,Cycling,27,270.0
+113.3,Swimming,66,951.2
+110.4,Jump Rope,105,2096.8
+105.5,Yoga,88,561.8
+97.1,Hiking,82,948.0
+52.3,Hiking,15,87.0
+43.9,Walking,106,405.7
+92.3,Jump Rope,119,2031.8
+91.4,Swimming,72,698.9
+69.6,Weight Training,44,245.1
+77.8,Cycling,81,1107.5
+79.1,Swimming,79,882.8
+59.2,Swimming,112,987.3
+65.1,Walking,17,91.1
+73.5,Jump Rope,64,876.3
+88.3,Running,87,969.9
+116.5,Swimming,45,764.3
+83.1,Running,102,1317.2
+98.5,Running,12,139.0
+104.6,Swimming,17,198.6
+49.1,Dancing,96,536.6
+92.2,Dancing,19,153.8
+78.6,Swimming,53,525.0
+85.8,Weight Training,37,236.6
+43.1,Dancing,84,265.4
+112.5,Cycling,6,113.8
+116.2,Dancing,46,476.8
+40.3,Running,119,839.8
+57.0,Cycling,47,441.8
+54.4,Swimming,74,549.5
+102.5,Walking,119,1021.5
+87.8,Hiking,75,885.9
+54.2,Hiking,92,651.6
+105.1,Swimming,116,1897.5
+68.3,Hiking,76,605.2
+76.9,Jump Rope,101,1520.5
+71.0,Hiking,63,406.7
+81.7,Hiking,99,940.3
+78.4,Weight Training,79,503.9
+62.0,Running,44,423.4
+74.0,Dancing,69,583.4
+112.7,HIIT,43,739.5
+80.2,Dancing,51,303.9
+113.3,Dancing,38,505.3
+84.0,Running,61,1066.5
+101.5,Yoga,45,250.3
+63.5,Running,77,985.3
+103.2,Walking,47,421.9
+61.1,Dancing,61,447.9
+41.6,Dancing,21,80.6
+52.9,Dancing,49,234.7
+41.7,Hiking,46,235.7
+115.8,HIIT,116,2728.9
+120.0,Weight Training,56,444.1
+101.0,Dancing,7,50.1
+48.7,Weight Training,40,136.0
+111.9,HIIT,89,1921.7
+99.5,Cycling,24,419.4
+66.6,Jump Rope,23,284.6
+80.2,Hiking,48,424.8
+92.9,HIIT,46,596.1
+41.9,Yoga,60,149.0
